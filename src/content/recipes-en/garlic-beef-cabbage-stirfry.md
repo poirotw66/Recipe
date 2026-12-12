@@ -46,12 +46,12 @@ tags:
 - Stir-fry
 intro: High heat and short time keep cabbage crisp and beef from drying out.
 steps:
-- Cut 120 g beef into small cubes against the grain; slice 200 g cabbage; mince 3 garlic cloves. Mix 1 tbsp soy sauce with a pinch of salt and set aside.
-- "Heat 1 tbsp olive oil in a skillet over medium; stir-fry garlic about 20 seconds until fragrant."
-- Add beef over high heat; stir-fry 1–2 minutes until color changes and no red remains in the center; set aside.
-- In the same pan, add cabbage over high heat; stir-fry about 2 minutes until leaves soften slightly and edges turn translucent.
-- Return beef; drizzle in the soy sauce and salt mixture; toss over high heat about 1 minute until evenly seasoned.
-- When beef is cooked through and cabbage still has some crunch, serve.
+- "Wash and drain 200 g cabbage, slice thick ribs thinly on the diagonal and tear leaves into bites. Mince 3 garlic cloves. On a separate board slice 120 g beef against the grain, 3 mm thick, and pat dry."
+- "Heat 2 tsp olive oil over medium-high. Spread beef in a single layer in batches if needed. Flip when edges change color."
+- "Stir-fry for 1–2 minutes. When the beef is cooked through and above 70°C inside, transfer to a clean plate with clean tongs."
+- "Add remaining 1 tsp oil over medium. Sauté garlic until fragrant, then cook cabbage stems for 1 minute. Add leaves and stir-fry on high for 2 minutes until translucent at the edges."
+- "If water collects, lift out cabbage, reduce to a thin film and put cabbage back. Drizzle up to 1 tbsp soy sauce around the edge in stages."
+- "Return the beef and its juices and toss quickly. Taste, add a little salt if needed and serve at once."
 tips:
   - "Do not overcook cabbage—some crunch is the point."
   - "Set the beef aside while the cabbage cooks over high heat until just softened. Return the beef for only the final minute so the cabbage stays crisp and the beef does not overcook."

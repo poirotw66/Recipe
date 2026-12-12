@@ -63,10 +63,10 @@ seasonings:
   unit: ''
 intro: Leftover rice makes fast congee; add tofu and egg at the end so they stay tender.
 steps:
-- Set aside 1 bowl chilled or day-old rice; cut 100 g tofu into small cubes; beat 1 egg; slice 1 scallion.
+- "Prepare 1 bowl of cooked rice. Use chilled rice only if cooled and refrigerated within 1 hour of cooking, never reheated and refrigerated no longer than 24 hours. Dice 100 g tofu, beat 1 egg and chop 1 scallion."
 - Combine 700 ml water and rice in a stockpot; bring to a boil over high heat, then simmer over medium, stirring, 10–12 minutes until creamy (grains break down and the broth thickens slightly).
 - Add tofu and simmer over low heat 2 minutes until heated through—stir gently so tofu does not break.
-- Over the lowest heat, slowly drizzle in beaten egg along the pan edge; rest 5 seconds, then gently swirl once to form egg ribbons.
+- "At a simmer drizzle egg along the edge. Let ribbons form and gently stir once around. Cook until fully set and hot throughout. If using chilled rice, check that the center reaches 74°C."
 - Season with a pinch of salt and white pepper; scatter scallions, taste, and serve.
 storage: Refrigerate 1 day; thin with water and stir over low heat when reheating.
 faqs:

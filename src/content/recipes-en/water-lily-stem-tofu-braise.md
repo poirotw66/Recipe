@@ -1,7 +1,7 @@
 ---
-title: Braised Water Dropwort with Tofu
+title: Braised Water Lily Stems with Tofu
 recipeId: water-lily-stem-tofu-braise
-description: Soy-braised tofu finished with water dropwort—meatless dinner or bento side.
+description: Soy-braised tofu finished with water lily stems—meatless dinner or bento side.
 coverImage: /images/recipes/water-lily-stem-tofu-braise.webp
 servings: 1
 prepTime: 6
@@ -22,14 +22,14 @@ equipment:
 tags:
 - Meatless
 - Tofu
-intro: Sear tofu golden, simmer in soy and water, then water dropwort at the end.
+intro: Sear tofu golden, simmer in soy and water, then water lily stems at the end.
 steps:
-- Rinse water dropwort (180 g) under running water, rub off root mud, trim tough stems, cut into about 2-inch pieces, and drain well.
+- Rinse water lily stems (180 g) under running water, rub off root mud, trim tough stems, cut into about 2-inch pieces, and drain well.
 - Cut tofu (1 box) into about 1-inch cubes and gently press with paper towels to absorb surface moisture. Peel garlic (2 cloves) and mince.
 - Heat a skillet over medium-high, add olive oil (1 tbsp), lay tofu in a single layer, and pan-fry until lightly golden on both sides; transfer out.
 - In the same pan, sizzle garlic about 10 seconds, return tofu, and add soy sauce (1.5 tbsp), sugar (1/2 tsp), and water (100 ml).
 - Cover (or leave uncovered) and simmer over low heat about 3 minutes so tofu absorbs the sauce.
-- Uncover, add water dropwort, stir-fry over medium-high about 1 minute until sauce thickens slightly and color is even; serve.
+- Uncover, add water lily stems, stir-fry over medium-high about 1 minute until sauce thickens slightly and color is even; serve.
 tips:
 - Firm tofu handles flipping; soft tofu needs a gentle hand.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.
@@ -52,7 +52,7 @@ featured: false
 publishedAt: "2026-06-03"
 updatedAt: "2026-07-30"
 ingredients:
-- name: Water dropwort
+- name: Water lily stems
   amount: "180"
   unit: g
   isCore: true

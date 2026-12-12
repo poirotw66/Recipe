@@ -71,11 +71,11 @@ seasonings:
   unit: tsp
 intro: Cook steak and shrimp separately, then compose—juicy meat and snappy shrimp; tomato and eggs balance the fat.
 steps:
-- Bring beef 120 g to room temperature 15 minutes; pat dry; season both sides with a pinch of salt and black pepper. Rinse shrimp 80 g, drain, and devein; cut tomato 1/2 into thick slices; mince 2 garlic cloves.
-- "Heat 1 tbsp olive oil in a skillet over medium-high; sear steak 2 minutes on the first side until deep brown, then flip and cook 2 minutes more (center 55–60°C for pink, or extend to 65°C for medium)."
-- Rest steak 3 minutes, then slice against the grain; add 1 tsp olive oil to the same pan and sauté garlic 15 seconds until fragrant.
-- Add shrimp over high heat and stir-fry 1–2 minutes until orange-pink and curled; squeeze 1 tsp lemon juice and remove.
-- Pan-fry tomato slices in the remaining oil 1 minute per side until slightly softened; in another pan, scramble egg 1 over low heat until softly set.
+- "Thickly slice ½ tomato, mince 2 garlic cloves and beat 1 egg. Pat a 120 g steak dry and season with salt and pepper. Devein 80 g shrimp and pat dry. Wash hands."
+- "Heat 1 tbsp olive oil over medium-high. Sear steak 2 minutes per side. Insert a thermometer sideways into the thickest part. If below 63°C, cook over medium-low and recheck."
+- "At 63°C transfer steak to a clean plate and rest at least 3 minutes. Sear tomato slices in the remaining oil for 1 minute per side and remove."
+- "Wipe out the pan and add 1 tsp olive oil. Add the beaten egg over medium-low. Stir from edges to center until set at 71°C and plate."
+- "Heat the remaining 2 tsp oil over medium. Sauté garlic for 15 seconds. Cook shrimp until pearly and opaque throughout. Remove and toss with 1 tsp lemon juice."
 - Arrange steak, shrimp, tomato, and eggs on a plate; drizzle a little olive oil and black pepper; serve immediately.
 storage: Best fresh; reheated steak and shrimp lose texture.
 faqs:

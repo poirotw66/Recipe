@@ -70,7 +70,7 @@ steps:
 - In a small bowl, whisk 2 Tbsp honey, 1 Tbsp soy sauce, and the remaining paprika, garlic powder, and chili powder into a glaze.
 - Remove wings, brush glaze on both sides, and return to the oven.
 - Roast 8–10 minutes more until caramelized and juices tighten—watch the last 2 minutes to avoid burning.
-- Rest 2 minutes before serving.
+- "Use a clean thermometer to check the thickest meat on the largest wing, avoiding bone. Bake until it reaches 74°C. Continue cooking and recheck as needed. Rest 2 minutes before serving."
 storage: "Refrigerate for up to 2 days. Reheat in an air fryer or oven at 180°C (350°F) for 4-5 minutes."
 featured: false
 publishedAt: '2026-06-03'

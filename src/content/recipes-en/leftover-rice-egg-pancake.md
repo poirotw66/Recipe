@@ -55,7 +55,7 @@ steps:
 - Mix rice into the beaten eggs until every grain is coated.
 - Heat 1 Tbsp olive oil in a skillet over medium-high; pour in the rice-egg mixture and press flat into a round cake with a spatula.
 - Reduce to medium heat and cook 4 minutes until the bottom is golden and set (edges curling up signal it is ready to flip).
-- Flip and cook 3 minutes more, pressing lightly to compact grains—both sides should be golden with a slight crisp and a rice-grain center.
+- "Flip and fry 3 minutes more. Once both sides are golden, check the thickest part for fully set egg and a center temperature of 74°C."
 - Cut into wedges and serve (soy paste or sweet chili sauce on the side works well).
 storage: Best fresh; re-crisp in a skillet 1 minute next day.
 faqs:

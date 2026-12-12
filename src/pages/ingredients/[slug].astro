@@ -1,4 +1,5 @@
 ---
+import IngredientPoster from "../../components/IngredientPoster.astro";
 import { getCollection } from "astro:content";
 import guides from "../../data/kitchen-guides.json";
 import JsonLd from "../../components/JsonLd.astro";
@@ -92,10 +93,9 @@ const relatedRecipeListJsonLd =
         <span>{ingredient.name}</span>
       </nav>
 
+      <IngredientPoster item={ingredient} locale="zh-TW" />
       <section class="recipe-hero">
         <div>
-          <p class="eyebrow">{ingredient.category}</p>
-          <h1 class="page-title">{ingredient.name}</h1>
           <p class="page-copy">{ingredientIntro}</p>
           <div class="chip-row">
             {ingredient.aliases.map((alias) => <span class="chip note">{alias}</span>)}

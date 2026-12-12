@@ -45,10 +45,8 @@ intro: This chilled fruit bowl is built on plain yogurt, with fruit and oat
   clusters for texture. It contains no olive oil or salt.
 steps:
   - Rinse the mango, banana, and pineapple under running water and dry with a clean paper towel. Using a clean knife and cutting board, cut the mango and pineapple into bite-size pieces and slice the banana. Refrigerate the cut fruit promptly, or assemble the bowl and eat it right away.
-  - Spoon the plain yogurt into a bowl and arrange the mango, banana, and
-    pineapple on top.
-  - Add the oat clusters and a little honey just before serving so the oats stay
-    crisp.
+  - "Spoon 180 g plain unsweetened yogurt into a bowl. Drain excess juice and arrange 100 g mango, 80 g pineapple and ½ sliced banana in sections."
+  - "Just before serving, drizzle 1 tsp honey over fruit and scatter 25 g oat clusters on the other side. Eat while crisp."
 tips:
   - Oat clusters soften if left on the yogurt and fruit. Add them right before
     eating.

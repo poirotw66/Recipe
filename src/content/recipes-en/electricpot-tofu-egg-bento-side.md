@@ -33,6 +33,12 @@ ingredients:
   unit: stalk
   isCore: false
 seasonings:
+- name: Cold water
+  amount: '2'
+  unit: tbsp
+- name: Water in outer pot
+  amount: '0.8'
+  unit: cup
 - name: Soy sauce
   amount: '1'
   unit: tsp
@@ -45,12 +51,12 @@ tags:
 intro: Crumbled tofu baked into eggs yields a texture between steamed egg and scramble—great in a box.
 steps:
 - "Press 3/4 block tofu with paper towels for 5 minutes to drain; crack 2 eggs into a bowl; chop 1 scallion into rounds."
-- "Crumble tofu in the bowl with a fork (leave some small lumps for texture); add beaten eggs, 1 tsp soy sauce, and a pinch of salt."
-- "Add 2 Tbsp cold water and whisk until the surface is lightly foamy (steamed egg will be silkier)."
-- "Fold in half the scallions, pour into a heatproof steaming bowl, and cover the rim with vented plastic wrap (2–3 small holes for a smoother surface)."
-- "Add 0.8 cup water to the outer pot, place the steaming bowl in the inner pot, cover, and start steaming."
-- "When the switch pops up, rest 3 more minutes; insert a skewer—the center should be set with no runny egg."
-- "Remove, scatter the remaining scallions on top, and cut or scoop into 2 bento side portions."
+- "Slowly beat 2 eggs with 1 tsp soy sauce, a pinch of salt and 2 tbsp cold water until there are no strands of white."
+- "Crumble tofu with a fork in another bowl and stir in the egg mixture and scallions."
+- "Pour into a wide shallow heatproof bowl and skim off foam. Divide between two bowls if nearly full."
+- "Measure 0.8 rice cup water for the outer pot separately from the 2 tbsp in the eggs. Fit the rack and bowl per cooker instructions. Cover and start."
+- "After the cooker switches off, rest for 3 minutes. Part the thickest section with a spoon. Check that no liquid egg remains and the center reaches 71°C. Add water to the outer pot as directed and steam longer if needed, then check again."
+- "Scoop large pieces from the edge and divide into two bento portions."
 tips:
 - Strain the egg mixture for silkier texture if you like.
 - Spread chilled rice or cooked noodles before cooking so they separate instead of clumping and take on sauce evenly.

@@ -60,7 +60,7 @@ for (const [slug, expected] of [
   const schema = [...recipe.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
     .map(match => JSON.parse(match[1])).find(item => item["@type"] === "Recipe");
   assert.equal(schema.recipeYield, "1 人份");
-  for (const step of schema.recipeInstructions) assert.ok(recipe.replace(/<script[\s\S]*?<\/script>/g, "").includes(step.text));
+  for (const step of schema.recipeInstructions) assert.ok(recipe.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<\/?mark>/g, "").includes(step.text));
   assert.ok(!html(`/en${path}`).includes('name="batch"'));
 }
 assert.ok(!html("/recipes/ten-minute-udon-soup/").includes('name="batch"'));

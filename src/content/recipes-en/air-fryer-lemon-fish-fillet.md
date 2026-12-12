@@ -60,11 +60,11 @@ seasonings:
 intro: Fish dries out quickly, so use the thickest part as your doneness check and remove it as soon as it turns opaque and flakes easily.
 steps:
 - Pat cod fillet thoroughly dry on both sides with paper towels; mince garlic (1 clove). Cut broccoli (80 g) into small florets; rinse, drain, and press dry with paper towels.
-- In a bowl, mix lemon juice (1.5 tbsp), olive oil (1 tbsp), garlic, a pinch of salt, and black pepper. Rub half of the mixture on both sides of the fish; rest 5 minutes to marinate.
+- "Mix 1½ tbsp lemon juice, 1 tbsp olive oil, minced garlic, salt and pepper. Set aside 1 tsp for the broccoli. Coat both sides of the cod with the rest and refrigerate for 5 minutes."
 - Preheat air fryer to 180°C for 3 minutes.
-- Place fillet flat in the basket; brush remaining marinade on top in a single layer without stacking. Air-fry at 180°C for 6 minutes; flip gently, then air-fry 4–5 minutes more until lightly browned on the surface.
-- Flake the thickest part with a fork—it should be opaque and separate easily. Remove fish and keep warm.
-- Spread broccoli in the basket; air-fry at 180°C for 3–4 minutes until stems are slightly tender but still crisp (or blanch 1 minute in boiling water).
+- "Drain the cod and discard the used marinade. Lay flat in the basket, cook at 180°C for 6 minutes, flip gently and cook for another 4–5 minutes."
+- "Insert a thermometer sideways into the thickest part of the cod. Cook and recheck until the center reaches 63°C, then lift onto a plate with a clean spatula."
+- "Toss broccoli with the reserved lemon oil. Air-fry at 180°C for 3–4 minutes until the stems are fork-tender."
 - Plate fish with broccoli; drizzle a little more lemon juice if desired and serve hot.
 storage: For leftovers, refrigerate in a covered container within 2 hours, use within 3–4 days, and reheat to an internal temperature of at least 75°C (167°F).
 faqs:

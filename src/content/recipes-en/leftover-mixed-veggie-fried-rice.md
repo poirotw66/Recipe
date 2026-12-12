@@ -52,10 +52,10 @@ ingredients:
 seasonings:
 - name: Olive oil
   amount: '1'
-  unit: Tbsp
+  unit: tbsp
 - name: Soy sauce
-  amount: '1.5'
-  unit: Tbsp
+  amount: '2'
+  unit: tsp
 - name: Salt
   amount: pinch
   unit: ''
@@ -66,8 +66,8 @@ steps:
 - Add shredded cabbage and stir-fry 1 minute until wilted but still green; push to the side.
 - Pour in egg and quickly scramble into soft curds (about 30 seconds); set aside.
 - Add rice to the same pan; stir-fry over medium 2 minutes until grains separate and smell wok-toasted.
-- Splash 1.5 Tbsp soy sauce from the pan edge; return scrambled egg and toss; season with a pinch of salt.
-- Stir-fry on high heat 30 seconds until grains are dry and lightly smoky; serve.
+- "Drizzle 2 tsp soy sauce down the pan edge and toss. Return the egg and mix well."
+- "Stir until the pan is dry, the egg is cooked through and the chilled rice reaches 74°C inside."
 storage: Refrigerate 1 day; reheat in a skillet over low heat.
 faqs:
 - question: What vegetables can I swap in?

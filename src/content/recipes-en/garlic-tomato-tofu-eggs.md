@@ -53,7 +53,7 @@ steps:
 - "Add the remaining 1 tsp olive oil to the same pan; sauté garlic for 30 seconds, then cook tomato over medium heat for 2 minutes until slightly soft and juicy."
 - Return tofu and gently toss so tomato juices coat the cubes.
 - "Push ingredients to one side; pour in eggs; when half-set, gently fold into soft curds over about 1 minute."
-- "Drizzle 1 tsp soy sauce down the pan edge, toss quickly, and serve while eggs stay moist and garlicky."
+- "Drizzle 1 tsp soy sauce around the edge and fold from the bottom. Cook until the egg sets and reaches 71°C in the center."
 tips:
 - Do not overcook the eggs—slightly soft curds taste best.
 - Pat firm tofu dry before frying so it browns more readily and stays intact when folded with the tomato and egg.

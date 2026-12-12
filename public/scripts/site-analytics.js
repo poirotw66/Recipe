@@ -42,8 +42,8 @@
 
       const guide = window.location.pathname.match(/^\/guides\/([^/]+)\/$/);
       const recipe = link.pathname.match(/^\/recipes\/([^/]+)\/$/);
-      if (link.origin === window.location.origin && link.pathname === "/weekly-menu/" && link.searchParams.has("recipe")) {
-        const source = link.closest("[data-fridge-results]") ? "fridge" : "recipe";
+      if (link.origin === window.location.origin && /^\/(?:(?:en|ja|ko)\/)?weekly-menu\/$/.test(link.pathname) && new URL(link.href).searchParams.has("recipe")) {
+        const source = link.closest("[data-fridge-results]") ? "fridge" : link.closest("[data-dinner-picker]") ? "dinner" : "recipe";
         window.bloomTrack("weekly_menu_open", { source });
       }
       if (guide && link.origin === window.location.origin) {

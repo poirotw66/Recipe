@@ -1,5 +1,7 @@
 import { localePath, t, type Locale } from "./i18n";
 
+export const weeklyLabel = { "zh-TW": "一週菜單", en: "Weekly menu", ja: "週間献立", ko: "주간 식단" };
+
 export interface NavLink {
   href: string;
   label: string;
@@ -11,7 +13,7 @@ export function getPrimaryNavLinks(locale: Locale): NavLink[] {
     { href: localePath(locale, "/recipes"), label: t(locale, "nav.recipes") },
     { href: localePath(locale, "/ingredients"), label: t(locale, "nav.ingredients") },
     { href: localePath(locale, "/scenarios"), label: t(locale, "nav.scenarios") },
-    ...(locale === "zh-TW" ? [{ href: "/weekly-menu/", label: "一週菜單" }] : [])
+    { href: localePath(locale,"/weekly-menu"), label: weeklyLabel[locale] }
   ];
 }
 

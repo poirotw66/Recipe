@@ -31,6 +31,9 @@ ingredients:
   unit: cloves
   isCore: true
 seasonings:
+- name: Water
+  amount: '2'
+  unit: tbsp
 - name: Olive oil
   amount: '1'
   unit: tsp

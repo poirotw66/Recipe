@@ -64,7 +64,7 @@ steps:
 - Fold vegetable shreds into the egg mixture until evenly coated.
 - "Heat 1 tbsp olive oil in a skillet over medium-high heat; pour in batter and spread flat; when edges set, reduce to medium heat."
 - Cook over medium heat 4 minutes until the bottom is golden and the top is mostly set.
-- Flip and cook 3 minutes more until both sides are golden and the center is cooked through.
+- "Flip and cook 3 minutes more. Check for 71°C at the thickest part and no wet batter or runny egg. If browned but not done, cover and cook on low."
 - Cut into pieces and serve with dipping sauces from custom additions if desired.
 storage: Refrigerate 1 day; re-crisp in a skillet 1 minute.
 faqs:

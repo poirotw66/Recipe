@@ -52,9 +52,9 @@ steps:
 - Microwave broccoli florets 1 minute or blanch 30 seconds until half tender; drain and set aside.
 - "Heat 1 tbsp olive oil in a skillet over medium heat; stir-fry tomato 1–2 minutes until slightly soft and juicy."
 - Add broccoli and stir-fry 1 minute until brighter green.
-- "Push vegetables to the side, pour in eggs; quickly scramble into half-set soft curds (about 30 seconds); set aside."
+- "Push vegetables aside. Pour eggs into the space and scramble until set. Remove together with the vegetables."
 - "Add 1 tsp olive oil to the same pan; add rice and stir-fry over high heat 2–3 minutes until grains separate and lightly toast."
-- "Return eggs and vegetables; drizzle with 1 tsp soy sauce and stir-fry over high heat 1 minute until evenly mixed; rice should be dry with half-set egg curds."
+- "Return eggs and vegetables. Add 1 tsp soy sauce and stir-fry until cooked through and evenly colored. If using chilled rice, check that the center reaches 74°C."
 tips:
 - Let tomato release juice briefly so rice stays dry.
 - Spread chilled rice or cooked noodles before cooking so they separate instead of clumping and take on sauce evenly.

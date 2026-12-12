@@ -22,14 +22,14 @@ tags:
   - Rice & pasta
 intro: "Cook the ginger and vegetables first, then simmer the tomato juice, vodka, cream, and hot sauce as the base. Add the cooked rice last and work in hot water gradually."
 steps:
-  - "Prep: dice 100 g seasonal vegetables, julienne 5 g ginger, and loosen 220 g cooked jasmine rice. Measure the tomato juice, heavy cream, vodka, hot sauce, and spices from the ingredient list."
+  - "Dice 100 g seasonal vegetables, shred 5 g ginger and loosen 220 g cooked rice. Away from heat mix 2 tbsp each of tomato juice and vodka and put the bottle away."
   - "Heat 1 tbsp olive oil in a skillet over medium heat. Cook the ginger for about 30 seconds, then add the vegetables and stir-fry for 2 minutes."
-  - "Add 2 tbsp tomato juice, 2 tbsp vodka, 30 ml heavy cream, and 1 tbsp hot sauce. Reserve a pinch each from the 1/4 tsp black pepper and 1/2 tsp chili flakes for plating; add the rest with 1/3 tsp sea salt. Simmer over low heat for 1 minute."
-  - "Add the 220 g cooked rice and stir-fry for about 1 minute."
-  - "Add hot water in 2 tbsp portions, 2–3 times, stirring until absorbed between additions; continue for about 4 minutes. The recipe does not specify a total amount, so adjust to the rice’s absorption."
-  - "Stir to combine and taste. If needed, adjust the salt or heat using the listed seasonings."
-  - "Plate in a deep dish and finish with the reserved black pepper and chili flakes."
-  - "Serve hot."
+  - "Turn off the burner and move the pan away from heat. Once the oil stops spattering, slowly add the tomato mixture. Never pour alcohol straight from the bottle into a hot pan."
+  - "Return to low heat. Add 1 tbsp hot sauce and half the chili flakes and pepper. Cook until small bubbles appear."
+  - "Reduce to very low heat. Gradually stir in 30 ml cream. Once smooth, stir in the cooked rice and break up clumps."
+  - "If dry, add hot water 1 tbsp at a time, up to 90 ml, waiting for each spoonful to absorb. If wet, reduce uncovered."
+  - "Stir until evenly coated and heated through. Refrigerated rice should reach 74°C in the center. Taste and adjust with sea salt and remaining chili."
+  - "Serve hot in a deep dish with the remaining pepper."
 tips:
   - "Julienne the listed 5 g ginger and measure the listed 30 ml cream and 1 tbsp hot sauce before cooking."
   - "Start with cooked, loosened rice. Add hot water in about 2 tbsp portions, 2–3 times, waiting for the rice to absorb each addition so it does not become too wet."
@@ -86,6 +86,9 @@ seasonings:
   - name: chili flakes
     amount: 1/2
     unit: tsp
+  - name: Hot water
+    amount: '90'
+    unit: ml
 faqs:
   - question: "How much hot water should I add?"
     answer: "The recipe does not set a total. It specifies about 2 tbsp at a time for 2–3 additions; add gradually and check how the rice absorbs it. The final amount needs a kitchen test."

@@ -31,9 +31,12 @@ ingredients:
   unit: ''
   isCore: true
 seasonings:
+- name: Water
+  amount: '1'
+  unit: tsp
 - name: Garlic
   amount: '1'
-  unit: clove
+  unit: cloves
 - name: Salt
   amount: pinch
   unit: ''
@@ -52,7 +55,7 @@ steps:
 - "Heat 1 tbsp olive oil in a skillet over medium heat; sauté garlic 30 seconds until fragrant."
 - "Add onion and cook 2 minutes until slightly translucent; add cabbage and stir-fry over high heat 2 minutes until slightly softened but still crisp."
 - "Push vegetables to one side; pour in eggs; when edges set, gently push into soft curds over about 1 minute."
-- "Fold everything together; drizzle 1 tsp soy sauce and taste; eggs should coat the vegetables with a moist finish."
+- "Once curds form, drizzle 1 tsp soy sauce down the pan by the onion. Cook until the egg sets and reaches 71°C in the center. Taste and serve."
 tips:
 - Use high heat early so cabbage does not water out; lower heat to set the eggs.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

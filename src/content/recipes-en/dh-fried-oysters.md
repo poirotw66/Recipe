@@ -32,10 +32,8 @@ steps:
     of salt and black pepper into the flour."
   - Coat each oyster lightly in flour, egg, then breadcrumbs, pressing gently so the coating
     adheres. Rest on a plate for 2 minutes.
-  - Add enough neutral oil to a heavy pot and use a food thermometer to bring it to 175°C (350°F).
-    Fry oysters in batches without crowding.
-  - Fry each batch for about 2–3 minutes until the oyster flesh is milky white and firm and the
-    coating is golden. Drain; continue frying and recheck if the oysters are not fully cooked.
+  - "Heat neutral oil in a deep pot to 375°F (about 191°C), checking with a thermometer. Fry oysters in uncrowded batches."
+  - "Maintain oil temperature and fry each batch at least 3 minutes. The oysters should be firm and opaque inside with golden crumbs. Continue cooking and recheck as needed. Lift out to drain."
   - Drain on a wire rack for about 1 minute. Transfer with clean utensils and serve hot with lemon
     wedges.
 tips:

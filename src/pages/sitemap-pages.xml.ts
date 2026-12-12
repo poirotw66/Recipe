@@ -31,6 +31,7 @@ const localizedShellPages = [
   "/ingredients/",
   "/scenarios/",
   "/tools/fridge-recipe/",
+  "/weekly-menu/",
   "/about/",
   "/contact/",
   "/privacy-policy/",

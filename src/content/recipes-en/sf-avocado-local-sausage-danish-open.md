@@ -26,9 +26,9 @@ tags:
 - Open sandwiches
 intro: Danish pastry, avocado, pork sausage, and fully cooked poached eggs make two portions. Check the sausage temperature before assembling.
 steps:
-- Split the Danish pastries and brush the cut sides with butter. Toast at 180°C for 4–5 minutes until warm and crisp.
-- Cook the raw pork sausages over medium-low heat for about 8–10 minutes, turning. Verify at least 71°C in the thickest center with a thermometer; continue cooking and recheck if needed. Do not rely on color. Slice after cooking.
-- Pit and slice the avocado.
+- "Preheat the oven to 180°C. Pan-fry whole raw pork sausages over medium-low heat for 8–10 minutes, turning often."
+- "Insert a thermometer sideways into the thickest part. If below 71°C, cook over low heat, clean the probe and recheck. At 71°C cut diagonally with a clean knife and board."
+- "Spread 5 g unsalted butter over 2 Danish slices and toast for 4–5 minutes. Meanwhile wash, pit and slice the avocado."
 - Bring water to a boil, add vinegar, then lower the heat. Slide in the eggs one at a time and cook until both whites and yolks are firm. Drain.
 - Layer avocado, sausage, and fully cooked poached eggs on the warm Danish pastries.
 - Drizzle with olive oil and season with salt, pepper, and chili powder. Serve while the pastry is crisp.

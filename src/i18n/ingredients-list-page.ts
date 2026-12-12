@@ -1,6 +1,7 @@
 import type { Locale } from "../lib/i18n";
 
 export interface IngredientsListPageContent {
+  empty: string;
   title: string;
   description: string;
   eyebrow: string;
@@ -15,20 +16,22 @@ export interface IngredientsListPageContent {
 }
 
 const zhTW: IngredientsListPageContent = {
+  empty: "找不到符合的食材，試試其他名稱。",
   title: "食材列表",
-  description: "從台灣常見食材開始找食譜，先用分類、熱門食材與情境入口建立長尾 SEO 的起點。",
+  description: "從冰箱裡的食材找台灣家常料理，看看常見搭配、保存方法和食譜。",
   eyebrow: "Ingredients",
-  pageCopy: "這裡已接上食材資料檔，先從分類、熱門食材與相關情境開始找，再慢慢縮小到適合今晚的料理方向。",
+  pageCopy: "點選手邊的食材，看看怎麼保存、怎麼搭配，還有今晚能煮的料理。",
   searchLabel: "搜尋食材",
   searchPlaceholder: "搜尋食材，例如 雞蛋",
   searchSubmit: "搜尋食材",
-  categoriesEyebrow: "分類區塊",
+  categoriesEyebrow: "依種類找食材",
   popularEyebrow: "熱門食材",
   relatedScenariosEyebrow: "相關情境入口",
   featuredRecipesEyebrow: "熱門食譜"
 };
 
 const en: IngredientsListPageContent = {
+  empty: "No ingredients found. Try a different name.",
   title: "Ingredient index",
   description: "Start with common Taiwanese ingredients—categories, popular picks, and scenario entry points.",
   eyebrow: "Ingredients",
@@ -43,6 +46,7 @@ const en: IngredientsListPageContent = {
 };
 
 const ja: IngredientsListPageContent = {
+  empty: "食材が見つかりません。別の名前で検索してください。",
   title: "食材一覧",
   description: "台湾の身近な食材からレシピを探す。分類、人気食材、シナリオ入口から始められます。",
   eyebrow: "Ingredients",
@@ -57,6 +61,7 @@ const ja: IngredientsListPageContent = {
 };
 
 const ko: IngredientsListPageContent = {
+  empty: "재료를 찾을 수 없어요. 다른 이름으로 검색해 보세요.",
   title: "재료 목록",
   description: "대만 흔한 재료부터 레시피를 찾아보세요. 분류, 인기 재료, 상황별 입구가 있습니다.",
   eyebrow: "Ingredients",

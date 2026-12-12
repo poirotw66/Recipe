@@ -34,9 +34,7 @@ steps:
     scorch.
   - Add the broth and soy sauce and bring to a boil. Add the kimchi and squid,
     cover, and simmer gently for about 3 minutes until the squid is opaque.
-  - Add the clams and shrimp and cover. Remove clams as soon as they open and
-    discard any that remain closed; remove shrimp when the flesh is opaque to
-    avoid overcooking.
+  - "Add clams and shrimp and cover. Boil clams another 3–5 minutes after opening, then remove and discard closed ones. Lift shrimp out once opaque to avoid overcooking."
   - Lower the heat. Scoop large pieces of soft tofu into the stew and gently
     move the broth around them without stirring vigorously. Heat about 2 minutes
     until piping hot.

@@ -56,13 +56,13 @@ seasonings:
   unit: ''
 intro: Dry wings before marinating; drain marinade before the basket so skin crisps.
 steps:
-- Rinse 4 chicken wings; score two shallow cuts on each wing to help seasoning penetrate; pat thoroughly dry with paper towels.
+- "Do not rinse the 4 wings. Pat the skin dry and discard the paper towel. Wash hands and utensils that touched raw chicken."
 - Mince garlic (3 cloves) and slice ginger (3 slices) thinly; mix with soy sauce (2 tbsp), rice wine (1 tbsp), salt, and black pepper into a marinade.
-- Toss wings with the marinade until evenly coated; rest 15 minutes to absorb flavor.
+- "Coat wings in marinade, cover and refrigerate for 15 minutes. Discard the used marinade before air-frying."
 - Preheat air fryer to 190°C for 3 minutes.
 - Drain excess marinade from the wings (pat lightly with paper towels if needed). Arrange in the basket in one layer without stacking, skin side up for a crisper finish.
 - Air-fry at 190°C for 10 minutes; open, flip, then air-fry 8 minutes more until skin is golden.
-- Cut into the thickest wing along the bone—meat should show no bloody juices and skin should be crisp with tender meat. For extra char, air-fry at 200°C for 2 more minutes; serve hot.
+- "Insert a thermometer sideways into the thickest meat of each wing, avoiding bone. Keep cooking and checking until the centers reach 74°C. Remove with clean tongs."
 storage: Refrigerate up to 2 days; reheat at 170°C for 5 minutes.
 faqs:
 - question: Can I use drumsticks instead?

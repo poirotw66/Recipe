@@ -41,7 +41,7 @@ ingredients:
   isCore: true
 seasonings:
 - name: Soy sauce
-  amount: '2'
+  amount: '1'
   unit: tbsp
 - name: Scallion
   amount: '1'
@@ -52,12 +52,15 @@ seasonings:
 - name: Olive oil
   amount: '1'
   unit: tsp
+- name: Water
+  amount: '2'
+  unit: tbsp
 intro: Tofu is cheap and protein-rich—sear until golden and glaze with soy for a classic rice bowl.
 steps:
-- Spoon cooked rice (1 bowl) into a serving bowl; cut tofu (1 block) into about 2 cm thick slices and press dry on both sides with paper towels. Chop scallion (1 stalk).
+- "Slice 1 block tofu 2 cm thick and pat both sides dry. Chop 1 scallion. Mix 1 tbsp soy sauce and 2 tbsp water."
 - Heat olive oil (1 tsp) over medium heat in a skillet; lay tofu in a single layer and pan-fry 2–3 minutes per side until golden and lightly crisp.
-- Drizzle soy sauce (2 tbsp) along the pan edge and swirl to coat tofu evenly; turn off heat and sprinkle white sesame seeds (1 tsp) and scallions.
-- Place tofu with a little sauce over the rice and serve.
+- "On low, pour sauce around the edge and swirl. Spoon over tofu and turn off heat while a thin layer of sauce remains."
+- "Top 1 bowl of hot rice with tofu and some pan sauce. Sprinkle with 1 tsp white sesame seeds and scallions."
 storage: Best fresh; tofu texture fades overnight.
 faqs:
 - question: Can I use soft tofu?

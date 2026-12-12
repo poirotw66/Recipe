@@ -24,20 +24,13 @@ intro: "Purge and drain the clams first. Toast the garlic, steam the clams under
 steps:
   - "Prep: soak clams 400 g in water 1 hour to purge sand, then rinse and drain;
     slice 2 garlic cloves thinly; wash basil 10 g and set aside."
-  - Bring a large pot of water to a rolling boil; add sea salt 1/3 tsp; cook
-    squid ink pasta 180 g 1 minute less than package time until al dente; drain
-    and reserve about 1 cup pasta water (this dish finishes brothy).
-  - Heat a skillet over medium-high with olive oil 1 tbsp; add garlic slices and
-    cook over low heat until golden (about 1 minute), taking care not to burn.
-  - Raise heat to high; add clams and white wine 2 tbsp; cover immediately and
-    steam 2–3 minutes until clams open; discard any that stay closed.
-  - Uncover and reduce heat to medium; add 5–6 tbsp pasta water and black pepper
-    1/4 tsp; stir and simmer until the broth slightly thickens and tastes sweet
-    from the clams.
-  - Raise heat to high; add cooked squid ink pasta and toss vigorously 1–2
-    minutes so the noodles absorb the wine-clam liquor.
+  - "Place a rack in the skillet and boil water below it. Steam clams in a single layer on a heatproof plate, covered, for 4–9 minutes in full steam. Keep only open, cooked clams. Let the juices settle and reserve the clear liquid."
+  - "Boil 180 g squid ink pasta with ⅓ tsp sea salt for 1 minute less than directed. Reserve ½ cup pasta water before draining."
+  - "Remove the rack, empty and dry the skillet. Cook sliced garlic in 1 tbsp olive oil over low until the edges turn pale gold. Move away from heat before adding 2 tbsp white wine."
+  - "Return to medium heat and reduce wine by half. Swirl in 1 tbsp clear clam liquid, 2 tbsp pasta water and ¼ tsp pepper."
+  - "Toss in the pasta for 1 minute. Once glossy with a little liquid still in the pan, return cooked clams and toss until hot."
   - Turn off heat; fold in basil leaves for aroma.
-  - Plate and serve while warm.
+  - "Divide the pasta between two plates, arrange the clams and spoon garlic slices and pan sauce over both."
 tips:
   - "Steam the clams covered until they open and discard any that remain closed. Reserve about 1 cup pasta water; add the stated 5–6 tablespoons to the broth."
 storage: "Best enjoyed immediately. Keep leftovers refrigerated and consume within 1 day."

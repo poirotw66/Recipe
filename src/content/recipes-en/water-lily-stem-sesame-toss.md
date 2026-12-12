@@ -1,7 +1,7 @@
 ---
-title: Sesame Oil Water Dropwort Salad
+title: Sesame Oil Water Lily Stems Salad
 recipeId: water-lily-stem-sesame-toss
-description: Blanched water dropwort tossed with sesame oil and garlic—good hot or cold.
+description: Blanched water lily stems tossed with sesame oil and garlic—good hot or cold.
 coverImage: /images/recipes/water-lily-stem-sesame-toss.webp
 servings: 1
 prepTime: 6
@@ -24,10 +24,10 @@ tags:
 - Bento
 intro: Ice bath right after blanching keeps the snap.
 steps:
-- Rinse water dropwort (200 g) under running water, rub off root mud, trim tough stems, and cut into about 2-inch pieces. Peel garlic (2 cloves) and mince.
+- "Rinse water lily stems (200 g) under running water, rub off root mud, trim tough stems, and cut into about 2-inch pieces. Peel garlic (2 cloves) and mince."
 - Toast white sesame (1 tsp) in a dry pan over low heat about 30 seconds until lightly golden and fragrant; set aside.
-- Bring a generous amount of salted water to a rolling boil in a pot. Blanch water dropwort about 40 seconds until deep green with crisp stems.
-- Drain immediately; for extra crunch, ice 10 seconds, drain again, and shake off excess water.
+- "Bring water to a boil. Add thicker stems, then thinner ones 10 seconds later. About 40 seconds after the first batch, test a thick stem for flexibility and crunch."
+- "Spread the stems in a sieve and shake small bundles gently. Once dripping slows, transfer to a dry bowl."
 - While still warm, toss in a large bowl with minced garlic, sesame oil (1 tbsp), and salt (1/4 tsp), lifting gently from below so oil coats evenly.
 - Plate and sprinkle toasted sesame on top. For bento, spread to cool before packing so condensation does not waterlog the greens.
 tips:
@@ -51,7 +51,7 @@ featured: false
 publishedAt: "2026-06-03"
 updatedAt: "2026-07-30"
 ingredients:
-- name: Water dropwort
+- name: Water lily stems
   amount: "200"
   unit: g
   isCore: true

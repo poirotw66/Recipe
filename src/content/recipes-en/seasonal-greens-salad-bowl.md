@@ -66,11 +66,11 @@ seasonings:
   unit: ""
 intro: Dry greens are the base of a good salad; mix the dressing first, then toss so leaves stay crisp.
 steps:
-- Wash lettuce or other greens and spin or pat completely dry (no water on the leaves—they wilt once dressed).
-- "Cut 1 tomato, 1/2 cucumber, and 1/3 carrot to bite size; soak carrot in ice water briefly for extra crunch if you like."
+- "Wash and dry 1 tomato, ½ cucumber and ⅓ carrot. If adding lettuce, wash and pat dry each leaf."
+- "Cut tomato into bites and collect its juice in a small bowl. Slice cucumber into half-moons and shred carrot."
 - "In a small bowl, whisk 2 tbsp olive oil, 1 tbsp lemon juice, and a pinch each of salt and pepper into a vinaigrette; taste and adjust salt and acidity."
-- Add all vegetables to a large bowl, drizzle dressing, and toss gently by hand or with tongs until every leaf has a thin coat.
-- Serve immediately in a bowl; add nuts, cheese cubes, or a boiled egg for more staying power if you like.
+- "Toss cucumber and carrot with half the dressing first. Add tomato and optional lettuce last. Taste a cucumber slice and add dressing a teaspoon at a time to coat lightly."
+- "Serve immediately. Refrigerate unused dressing that has not touched vegetables in a covered jar."
 storage: Toss right before eating; keep dressing separate.
 featured: false
 publishedAt: "2026-06-03"

@@ -23,19 +23,13 @@ tags:
   - Brunch
 intro: "Season three eggs with sea salt, black pepper, and a little cream; fold sautéed mushrooms and mixed cheese inside once the omelette is partly set, then serve with baguette."
 steps:
-  - Beat 3 eggs for the omelette with 1/3 tsp sea salt, 1/4 tsp cracked black
-    pepper, and a little cream; prep 120 g sautéed mushrooms, 40 g mixed cheese,
-    and 2 baguette rolls.
-  - Heat a skillet over medium with a little butter; cook sautéed mushrooms
-    until they release moisture, then reduce heat until dry; keep warm.
-  - Split and butter 2 baguette rolls; bake at 180°C / 350°F 5 minutes until
-    lightly golden, or toast both sides in a dry skillet over low heat.
-  - Reheat the skillet to medium; melt butter; pour in the eggs; stir in circles
-    with a spatula until half-set and the bottom lightly firms.
+  - "Preheat oven to 180°C. Thinly slice 120 g mushrooms. Beat 3 eggs with 1 tbsp cream, ⅛ tsp sea salt and ¼ tsp pepper."
+  - "Heat 1 tsp olive oil over medium. Spread mushrooms out and cook until edges brown lightly and the pan is dry. Transfer to a plate."
+  - "Divide 10 g unsalted butter in half. Spread half over 2 slices of crusty bread. Toast for 5 minutes until the edges crisp."
+  - "Reduce heat to medium-low. Melt the remaining butter in the same pan and add the eggs. Push the edges inward and tilt the pan to fill gaps."
   - Spread sautéed mushrooms and 40 g mixed cheese in the center; fold carefully
     into a half-moon with the spatula.
-  - Cover and cook over low heat 30 seconds until cheese fully melts and the
-    center stays moist; check the fold is cooked through.
+  - "Cover and cook on low. Insert a thermometer sideways into the thickest part and serve once the center reaches 71°C and no liquid egg remains."
   - Plate the omelette and toasted baguette separately; serve hot.
 tips:
   - "Cook the mushrooms until their released moisture has evaporated before using them as filling; add the cheese at the center and cover the folded omelette over low heat for 30 seconds."
@@ -62,24 +56,28 @@ ingredients:
     amount: "3"
     unit: ""
     isCore: true
-  - name: sautéed mushrooms
-    amount: "120"
+  - name: Mushrooms
+    amount: '120'
     unit: g
     isCore: true
   - name: mixed cheese
     amount: "40"
     unit: g
     isCore: true
-  - name: bread roll
-    amount: "2"
-    unit: " servings"
+  - name: Crusty bread
+    amount: '2'
+    unit: slices
+    isCore: true
+  - name: Heavy cream
+    amount: '1'
+    unit: tbsp
     isCore: true
 seasonings:
   - name: olive oil
-    amount: "1"
-    unit: tbsp
+    amount: '1'
+    unit: tsp
   - name: sea salt
-    amount: 1/3
+    amount: '1/8'
     unit: tsp
   - name: cracked black pepper
     amount: 1/4

@@ -24,24 +24,16 @@ tags:
 intro: This two-serving home recipe for Seaweed and Oyster Soondubu uses common ingredients, clear steps, and standard
   cookware. Adjust the seasoning to taste.
 steps:
-- 'Prep: Cut half an onion into strips and 1 scallion into sections; soak 15 g dried wakame in water until soft
-  and drain, and rinse 150 g fresh oysters under running water and drain well. Portion 1 tbsp minced garlic, 1.5
-  tbsp Korean chili paste (gochujang), 1 tbsp soy sauce, and 1 tbsp toasted sesame oil into small dishes. Crack
-  1 egg into a small bowl.'
+- "Slice ½ onion and chop 1 scallion. Soak wakame according to the package and weigh out 15 g drained. Check 150 g shucked oysters for shell fragments, drain and refrigerate separately."
 - Heat a Korean stew pot or heavy-bottomed saucepan over medium heat. Add 1 tbsp toasted sesame oil, then sauté
   1 tbsp minced garlic and the onion strips until the onion is translucent and fragrant, about 2 minutes.
 - Add 1.5 tbsp Korean chili paste (gochujang). Lower the heat and stir constantly with a spatula for about 1 minute
   until the chili oil aroma comes through—do not let it scorch.
-- Pour in 400 ml kelp broth and 1 tbsp soy sauce. Bring to a boil over high heat, then reduce to medium-low. Add
-  the wakame, cover, and simmer 3 minutes until it unfurls.
-- Return to medium heat. Add the oysters and gently push so they heat evenly; cook 2–3 minutes until the edges curl
-  and the broth tastes briny—avoid over-stirring so the oysters stay plump.
-- Reduce to low heat. Scoop large spoonfuls of soft tofu into the center of the pot and gently push the broth along
-  the sides so it flows through the tofu—avoid vigorous stirring. Simmer 2 more minutes until piping hot.
-- Turn off the heat. Crack 1 egg into the center of the broth, cover, and let stand 1–2 minutes until both the white
-  and yolk are fully set—the residual heat finishes the egg without breaking the tofu.
-- Scatter scallion sections and 1 tsp sesame seeds over the top. Serve directly in the hot pot while the broth is
-  hot.
+- "Boil 400 ml broth, add the soaked wakame and simmer on medium-low for 3 minutes. Add half of the 1 tbsp soy sauce and reserve the rest."
+- "Spoon in 1 pack soft tofu in large pieces and gently move broth around them until it bubbles again."
+- "Crack 1 egg into a bowl and slide it into the broth. Cover and simmer on low until white and yolk are set."
+- "Bring to a boil over high heat and scatter in the oysters. Once boiling resumes, boil for at least 3 minutes until every oyster is cooked through."
+- "Taste with a clean spoon and add reserved soy sauce as needed. Garnish with scallion and 1 tsp sesame seeds. Serve hot."
 tips:
 - Cook the oysters until opaque and firm at the center, then stop to avoid shrinking them. Keep raw seafood and
   ready-to-eat foods separate.
@@ -97,6 +89,9 @@ ingredients:
   unit: pc
   isCore: false
 seasonings:
+- name: Korean chili paste (gochujang)
+  amount: '1.5'
+  unit: tbsp
 - name: soy sauce
   amount: '1'
   unit: tbsp
@@ -105,12 +100,6 @@ seasonings:
   unit: tbsp
 - name: toasted sesame oil
   amount: '1'
-  unit: tbsp
-- name: salt
-  amount: '0.25'
-  unit: pinch
-- name: Korean chili paste (gochujang)
-  amount: '1.5'
   unit: tbsp
 - name: sesame seeds
   amount: '1'

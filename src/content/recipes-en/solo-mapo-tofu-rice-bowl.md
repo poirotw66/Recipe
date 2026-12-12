@@ -52,7 +52,7 @@ seasonings:
   unit: tbsp
 - name: Soy sauce
   amount: '1'
-  unit: tbsp
+  unit: tsp
 - name: Garlic
   amount: '2'
   unit: cloves
@@ -67,8 +67,8 @@ steps:
 - Cut 1 block tofu into 2 cm cubes; blanch in boiling water 1 minute, then drain. Mince 2 garlic cloves. Spoon 1 bowl cooked rice into a large bowl to keep warm.
 - Heat a skillet over medium. Add 1 tbsp cooking oil. Add 60 g ground pork and break up; cook until the color changes (about 2 minutes).
 - Add minced garlic and 1 tbsp doubanjiang. Over low heat, stir-fry until the chili oil turns fragrant and red (about 30 seconds—watch so it does not burn).
-- Add tofu, 1 tbsp soy sauce, and 100 ml water. Gently push the tofu so it seasons evenly; simmer over low heat 3–4 minutes.
-- If the sauce is still thin, mix 1 tsp cornstarch with 1 tbsp water into a slurry. Stir in while cooking until lightly thickened.
+- "Add tofu, 1 tsp soy sauce and 100 ml water. Simmer over low for 3–4 minutes, gently swirling the pan to coat the tofu underneath."
+- "Check that the pork reaches 71°C inside. If thin, reduce briefly uncovered. Stop while the sauce is still loose enough to spoon over rice."
 - Off heat, sprinkle 1/4 tsp Sichuan pepper powder. Taste and adjust.
 - Pour the mapo tofu and sauce over the rice and serve.
 storage: Refrigerate up to 1 day; reheat gently so tofu doesn’t crumble.

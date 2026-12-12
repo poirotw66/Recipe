@@ -1,0 +1,7 @@
+---
+import WeeklyMenuPage from "../../components/WeeklyMenuPage.astro";
+import { localeStaticPaths, requireNonDefaultLocale } from "../../lib/i18n-routes";
+export const getStaticPaths = localeStaticPaths;
+const locale = requireNonDefaultLocale(Astro.params.locale);
+---
+<WeeklyMenuPage locale={locale} />

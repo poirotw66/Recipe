@@ -66,8 +66,8 @@ featured: false
 publishedAt: "2026-06-09"
 updatedAt: "2026-09-30"
 ingredients:
-  - name: mixed mushrooms
-    amount: "120"
+  - name: Mixed mushrooms
+    amount: '120'
     unit: g
     isCore: true
   - name: cheese
@@ -78,6 +78,10 @@ ingredients:
     amount: "180"
     unit: g
     isCore: true
+  - name: Garlic
+    amount: '2'
+    unit: cloves
+    isCore: false
 seasonings:
   - name: olive oil
     amount: "1"

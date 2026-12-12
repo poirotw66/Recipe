@@ -55,9 +55,9 @@ intro: For bento, stop at medium doneness—carryover heat finishes the breast w
 steps:
   - "Cut chicken breast (200 g) into strips against the grain; shred ginger (20 g) into fine strips. Toss chicken with a pinch of salt and soy sauce (1 tsp) for 5 minutes."
   - "Heat olive oil (1 tbsp) over medium-high in a skillet; lay chicken flat and stir-fry 2–3 minutes until surfaces turn color and centers are still slightly pink."
-  - "Add ginger and stir over medium heat 1 minute until fragrant; then add remaining soy sauce (about 1 tbsp) and rice wine (1 tbsp)."
+  - "Stir-fry ginger on medium for 1 minute until fragrant. Add remaining soy sauce and 1 tbsp rice wine."
   - "Toss over high heat for 1 minute until glazed. Use a food thermometer to confirm the thickest part reaches 165°F (74°C), then turn off the heat so the chicken does not overcook."
-  - "Cool completely and pack in bento boxes; reheat in the microwave about 1 minute next meal—cover with a damp paper towel to prevent drying."
+  - "Divide chicken and pan juices among shallow containers and refrigerate promptly."
 storage: Refrigerate up to 2 days; microwave about 1 minute with a damp paper towel over the box.
 faqs:
   - question: "Can I use chicken thigh?"

@@ -70,54 +70,60 @@ export function swapChoices(catalog, limits, week, index) {
   return candidates(catalog, limits, week).filter(meal => meal.cost <= allowed);
 }
 
-function formatNumber(n) {
+function formatNumber(n, locale) {
   const rounded = Math.round(n * 100) / 100;
-  return Math.abs(n - rounded) < 1e-8 ? String(rounded) : "約 " + rounded;
+  return Math.abs(n - rounded) < 1e-8 ? String(rounded) : (locale === "zh-TW" ? "約 " : "≈") + rounded;
 }
 
 /** @param {Meal[]} week @param {number} people */
-export function shoppingList(week, people) {
+export function shoppingList(week, people, locale = "zh-TW") {
   const groups = new Map();
+  const batch = new Map([["en"," (per batch)"],["ko"," (한 번 분량)"],["ja","（1回分）"]]).get(locale) ?? "（每鍋）";
+  const units = new Map([["公克","克"],["公斤","克"],["公升","毫升"],["kg","g"],["l","ml"],["L","ml"],["mL","ml"]]);
+  const names = new Map([["egg","eggs"],["scallion","scallions"],["tomatoes","tomato"],["蛋","雞蛋"],["蒜","蒜頭"],["蔥","青蔥"],["蕃茄","番茄"],["계란","달걀"]]);
   for (const meal of week) {
     for (const items of [meal.food, meal.pantry]) {
       for (const [name, amount, rawUnit] of items) {
-        const group = groups.get(name) ?? { name, pantry: true, totals: new Map(), notes: new Set() };
+        const normalized = name.toLowerCase();
+        const id = names.get(normalized) ?? normalized;
+        const group = groups.get(id) ?? { name, pantry: true, totals: new Map(), notes: new Set() };
         if (items === meal.food) group.pantry = false;
-        groups.set(name, group);
+        groups.set(id, group);
         // Parenthesized weights describe the original serving, not the scaled total.
-        const unit = rawUnit.split("（")[0].replace(/^公克$/, "克");
+        const unit = rawUnit.split(/[（(]/)[0].trim();
         const value = numeric(amount);
         if (value !== undefined && fixedPerBatch(name, amount, rawUnit)) {
-          group.notes.add(amount + rawUnit + "（每鍋）");
+          group.notes.add(amount + rawUnit + batch);
         } else if (unit === "少許") {
           group.notes.add(unit);
         } else if (value === undefined) {
           group.notes.add([amount, unit].filter(Boolean).join(" "));
         } else {
-          const key = unit === "公升" ? "毫升" : unit;
-          const scaled = value * people / meal.servings * (unit === "公升" ? 1000 : 1);
+          const key = units.get(unit) ?? unit;
+          const scaled = value * people / meal.servings * (/^(公斤|公升|kg|l|L)$/.test(unit) ? 1000 : 1);
           group.totals.set(key, (group.totals.get(key) ?? 0) + scaled);
         }
       }
     }
   }
   return Array.from(groups.values(), group => {
-    const totals = [...group.totals].map(([unit, n]) => formatNumber(n) + unit);
+    const totals = [...group.totals].map(([unit, n]) => formatNumber(n, locale) + (locale === "en" && unit ? " " : "") + unit);
     const quantity = [...totals, ...group.notes].join(" ＋ ");
     return { name: group.name, pantry: group.pantry, quantity, key: JSON.stringify([group.name, quantity]) };
-  }).sort((a, b) => Number(a.pantry) - Number(b.pantry) || a.name.localeCompare(b.name, "zh-TW"));
+  }).sort((a, b) => Number(a.pantry) - Number(b.pantry) || a.name.localeCompare(b.name, locale));
 }
 
 /** @param {string|null} serialized @param {Meal[]} catalog */
 export function restoreWeek(serialized, catalog) {
   if (!serialized) return;
   try {
-    const { people, budget, minutes, slugs, checked } = JSON.parse(serialized);
+    const { people, budget, minutes, slugs, checked, include } = JSON.parse(serialized);
     if (!partySizes.includes(people) || !budgets.includes(budget) || !timeLimits.includes(minutes)
       || !Array.isArray(slugs) || slugs.length !== weekdays.length || !Array.isArray(checked)) return;
     const week = slugs.map(slug => catalog.find(item => item.slug === slug));
     if (!week.every(meal => meal !== undefined)) return;
-    return { limits: { people, budget, minutes }, week, checked: new Set(checked) };
+    return { limits: { people, budget, minutes }, week, checked: new Set(checked),
+      ...(Array.isArray(include) ? { include: new Set(include) } : {}) };
   } catch {
     return;
   }

@@ -50,8 +50,8 @@ steps:
 - Cut 0.5 onion into fine strips. Beat 2 eggs with a pinch of salt and black pepper.
 - Bring plenty of water to a rolling boil in a stockpot; add a pinch of salt. Cook 80 g spaghetti until al dente. Drain and reserve ½ cup pasta water.
 - Heat a skillet over medium-high heat. Add 1.5 tbsp olive oil and sauté the onion 3–4 minutes until translucent with lightly caramelized edges.
-- Turn off the heat and move the pan off the burner. Add the beaten eggs and 2–3 tbsp pasta water; stir quickly into a thick egg sauce (high pan heat will scramble the eggs).
-- Add the drained pasta and toss quickly until the egg coats every strand; if too thick, add 1–2 more tbsp pasta water.
+- "Move off heat and toss pasta and onion together. Gradually whisk 2 tbsp hot pasta water into the eggs in two additions. Pour over pasta and toss quickly."
+- "Return to low heat and toss constantly, scraping the bottom. If too thick add 1 spoonful of pasta water. Remove when the thickest sauce reaches 71°C and no raw egg remains."
 - Taste and adjust salt; sprinkle a pinch of black pepper.
 - Plate while hot.
 tips:

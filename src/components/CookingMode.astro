@@ -1,21 +1,24 @@
 ---
-interface Props { title: string; servings: number }
-const { title, servings } = Astro.props;
+import { cooking } from "../i18n/cooking";
+import type { Locale } from "../lib/i18n";
+interface Props { title: string; servings: number; locale?: Locale }
+const { title, servings, locale = "zh-TW" } = Astro.props;
+const c = cooking[locale];
 ---
 <div class="cook-launch" hidden>
   <button type="button" class="mode-open" aria-haspopup="dialog">
     <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
       <circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m6 2 2-2m-8 4v4l3 2"/>
     </svg>
-    開啟料理模式
+    {c.open}
   </button>
-  <a href="#rescue">料理補救</a>
+  {locale === "zh-TW" && <a href="#rescue">料理補救</a>}
 </div>
 <button type="button" class="timer-dock" hidden aria-haspopup="dialog"></button>
-<dialog class="cook-mode" aria-labelledby="mode-title">
+<dialog class="cook-mode" aria-labelledby="mode-title" data-locale={locale}>
   <header>
     <strong id="mode-title">{title}</strong>
-    <button type="button" data-close>關閉</button>
+    <button type="button" data-close>{c.close}</button>
   </header>
   <div class="mode-content">
     <div aria-live="polite" aria-atomic="true">
@@ -23,40 +26,42 @@ const { title, servings } = Astro.props;
         <strong data-index></strong>
         <span data-completed></span>
       </div>
-      <progress aria-label="已完成步驟"></progress>
+      <progress aria-label={c.done}></progress>
+      <div class="finish" role="status" hidden>{c.complete}</div>
+      <div data-scene aria-hidden="true"></div>
       <p data-instruction></p>
     </div>
-    <button type="button" data-check aria-pressed="false">標記這步完成</button>
-    <section class="timer-panel" aria-label="步驟計時器">
-      <div class="mode-row"><strong data-stage>步驟計時</strong><span role="status" data-status></span></div>
+    <button type="button" data-check aria-pressed="false">{c.check}</button>
+    <section class="timer-panel" aria-label={c.timer}>
+      <div class="mode-row"><strong data-stage>{c.timer}</strong><span role="status" data-status></span></div>
       <div data-setup>
         <div data-presets></div>
         <div class="timer-fields">
-          <label><input type="text" inputmode="numeric" maxlength="4" aria-label="分鐘" /> 分</label>
-          <label><input type="text" inputmode="numeric" maxlength="2" aria-label="秒數" /> 秒</label>
-          <button type="button" data-start>開始</button>
+          <label><input type="text" inputmode="numeric" maxlength="4" aria-label={c.min} /> {c.min}</label>
+          <label><input type="text" inputmode="numeric" maxlength="2" aria-label={c.sec} /> {c.sec}</label>
+          <button type="button" data-start>{c.start}</button>
         </div>
       </div>
       <div class="timer-fields" data-active hidden>
         <strong role="timer"></strong>
-        <button type="button" data-pause>暫停</button>
-        <button type="button" data-reset>重設</button>
+        <button type="button" data-pause>{c.pause}</button>
+        <button type="button" data-reset>{c.reset}</button>
       </div>
-      <small>時間範圍取較早的檢查點，可自訂分秒。請保持此頁開啟，鎖屏或切到背景可能收不到提醒。</small>
+      <small>{c.hint}</small>
     </section>
     <details data-ingredients>
-      <summary>查看食材用量</summary>
-      <p>步驟文字採原配方 {servings} 人份。下表依你選的人份換算。</p>
+      <summary>{c.amounts}</summary>
+      <p>{c.original} {servings} {c.serving}</p>
       <ul class="detail-list"></ul>
     </details>
-    <details data-help>
+    {locale === "zh-TW" && <details data-help>
       <summary>料理補救</summary>
       <div></div>
-    </details>
+    </details>}
   </div>
   <footer>
-    <button type="button" data-prev>上一步</button>
-    <button type="button" data-next>下一步</button>
+    <button type="button" data-prev>{c.prev}</button>
+    <button type="button" data-next>{c.next}</button>
   </footer>
 </dialog>
 <script>
@@ -109,5 +114,12 @@ const { title, servings } = Astro.props;
   .cook-mode small { display: block; line-height: 1.5; }
   .cook-mode summary { cursor: pointer; color: var(--scallion-deep); font-weight: 700; padding: .65rem 0; }
   .cook-mode details + details { border-top: 1px solid var(--bran-line); }
+  .cook-mode .finish { background:#ffda21; color:#302017; text-align:center; padding:1rem; margin-top:.6rem; font:bold 1.4rem var(--font-display); border-radius:8px }
+  .cook-mode header { background:#ffda21 }
+  @media(prefers-reduced-motion:no-preference) {
+    @keyframes serve { from { opacity:0; transform:scale(.8) rotate(-5deg) } }
+    .cook-mode .finish { animation:serve .45s cubic-bezier(.2,.8,.35,1.4) }
+    .cook-mode[open] { animation:serve .28s ease-out }
+  }
   @media print { .cook-launch, .timer-dock, .cook-mode[open], .time-check { display: none; } }
 </style>

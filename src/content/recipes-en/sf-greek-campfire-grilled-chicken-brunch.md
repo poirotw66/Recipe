@@ -26,9 +26,7 @@ intro: "Season the chicken with oregano, salt, and pepper, then cook it until th
 steps:
   - Pat the chicken dry and season with salt, pepper, and oregano. Slice the
     cucumber, halve the tomatoes, and stir a little lemon juice into the yogurt.
-  - Heat the olive oil in a skillet or grill pan over medium heat. Cook the
-    chicken for 5–7 minutes per side, until the thickest part reaches 165°F
-    (74°C). Rest for 3 minutes.
+  - "Heat olive oil in a skillet or grill pan over medium heat. Cook chicken for 5–7 minutes per side. Check with a thermometer that the thickest part reaches 74°C. Rest for 3 minutes."
   - Warm the pita according to its package directions and slice the chicken.
   - Serve the chicken with the vegetables, pita, and lemon yogurt sauce.
 tips:

@@ -24,9 +24,7 @@ tags:
 intro: This two-serving home recipe for Truffle Cheese Egg Roll uses common ingredients, clear steps, and standard
   cookware. Adjust the seasoning to taste.
 steps:
-- Beat 3 eggs in a bowl with a pinch of salt and 1 Tbsp toasted sesame oil until smooth. Cut 60 g shredded mozzarella
-  into short pieces and set 1 tsp black truffle paste aside in a small dish (do not add all at once; high heat dissipates
-  aroma).
+- "Beat 3 eggs with ¼ tsp salt and 1 tbsp sesame oil. Snip 60 g shredded mozzarella and divide in three. Set out 1 tsp truffle paste."
 - Brush a skillet or Korean egg-roll pan with 1 tsp neutral oil and preheat over low heat. Pour in about 1/3 of
   the egg mixture and tilt to spread a thin sheet.
 - When the sheet is half set, layer part of the mozzarella on the side nearest you and dot about 1/3 of the truffle
@@ -35,8 +33,7 @@ steps:
   cheese and truffle before rolling again.
 - Repeat until all egg is used, rolling 2–3 layers total. On the last layer you may add cheese only for an even
   outer color.
-- Pan-fry the whole roll 1 minute more, pressing lightly on all sides until lightly browned and cheese begins to
-  melt (truffle aroma should be clear, not bitter).
+- "Cook seam-side down on low, rolling to heat evenly. Insert a thermometer sideways into the thickest part and remove once the center reaches 71°C and the egg has set."
 - Move to a cutting board, rest 1 minute, slice into thick rounds. Drizzle a little more truffle paste if desired,
   sprinkle with chopped scallions and 1 tsp sesame seeds, and serve hot.
 tips:
@@ -74,8 +71,8 @@ seasonings:
   amount: '60'
   unit: g
 - name: salt
-  amount: '0.25'
-  unit: pinch
+  amount: '1/4'
+  unit: tsp
 - name: toasted sesame oil
   amount: '1'
   unit: tbsp

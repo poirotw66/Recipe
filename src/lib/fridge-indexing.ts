@@ -8,7 +8,7 @@ export function isFridgeToolQueryState(url: URL): boolean {
 }
 
 export function applyFridgeQueryRobots(response: Response, requestUrl: URL): Response {
-  const menuSelection = /^\/weekly-menu\/?$/.test(requestUrl.pathname) && requestUrl.searchParams.has("recipe");
+  const menuSelection = /^\/(?:en\/|ja\/|ko\/)?weekly-menu\/?$/.test(requestUrl.pathname) && requestUrl.searchParams.has("recipe");
   if (!menuSelection && !isFridgeToolQueryState(requestUrl)) {
     return response;
   }

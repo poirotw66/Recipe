@@ -1,3 +1,4 @@
+import { weeklyLabel } from "./navigation";
 import type { Locale } from "./i18n";
 import { defaultLocale, localePath, t } from "./i18n";
 import { preferenceDefinitions, indexFridgeRecipes } from "./fridge.js";
@@ -66,6 +67,8 @@ export async function buildFridgeToolPayload(locale: Locale) {
 
   return {
     locale,
+    menuPath: localePath(locale, "/weekly-menu"),
+    menuLabel: weeklyLabel[locale],
     recipeBasePath: localePath(locale, "/recipes").replace(/\/$/, ""),
     ...indexFridgeRecipes(localizedIngredients, recipeSummaries),
     preferences,

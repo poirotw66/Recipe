@@ -33,6 +33,12 @@ ingredients:
   unit: 공기
   isCore: true
 seasonings:
+- name: 내솥 물
+  amount: '눈금까지'
+  unit: ''
+- name: 외솥 물
+  amount: '1'
+  unit: 컵
 - name: 간장
   amount: '1.5'
   unit: 큰술

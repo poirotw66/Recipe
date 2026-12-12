@@ -24,20 +24,13 @@ tags:
 intro: This two-serving home recipe for Luffa Vegetable Pancake uses common ingredients, clear steps, and standard
   cookware. Adjust the seasoning to taste.
 steps:
-- 'Prep: Peel loofah 150 g and cut into fine shreds; toss with a pinch of salt, rest 5 minutes, then squeeze out
-  moisture. Cut carrot 30 g into fine shreds; slice onion ½ thinly.'
-- In a large bowl, mix all-purpose flour 150 g, egg 1, salt pinch, and cold water 120 ml into a slightly thick,
-  lump-free batter; rest 10 minutes so the flour hydrates.
-- Fold the vegetables into the batter and gently mix until evenly coated (do not over-stir or the batter will thin
-  from released moisture).
-- Preheat a 26 cm skillet over medium heat for 2 minutes; add toasted sesame oil 1 Tbsp and swirl to coat. When
-  ripples appear in the oil, the pan is hot enough.
-- Pour in all the batter and spread from the center outward with a spatula into a round pancake about 20 cm across.
-  Pan-fry over medium heat 3–4 minutes until the bottom is golden and set and the edges lift slightly.
-- Carefully flip with a wide spatula and cook 3 minutes more; press lightly with the spatula so the center cooks
-  through. When both sides are golden and crisp, transfer to a board.
-- Cut into pieces and sprinkle with 1 tsp sesame seeds and sprinkle with 1 tsp sesame seeds and serve hot with soy-vinegar
-  dipping sauce or Korean dipping sauce.
+- "Peel and shred 150 g loofah. Mix with ⅛ tsp salt, rest 5 minutes and squeeze dry. Shred 30 g carrot and thinly slice ½ onion."
+- "Combine 150 g flour, 1 egg, ⅛ tsp salt and 100 ml cold water until no dry flour remains. Rest for 10 minutes and reserve 20 ml cold water."
+- "Fold in the vegetables. Only if too stiff to spread, gradually stir in reserved water until a thin layer coats the vegetables."
+- "Preheat a 26 cm skillet over medium. Coat with half of the 1 tbsp sesame oil."
+- "Spread half the batter into a thin 20 cm pancake. Cook over medium for 3–4 minutes until the edges set and flip."
+- "Cook for 3 minutes more, checking that the center is set and reaches 71°C. Repeat with the remaining oil and batter."
+- "Cut into pieces, sprinkle with 1 tsp white sesame seeds and serve hot with soy vinegar or Korean dipping sauce."
 tips:
 - Salt the luffa briefly, then squeeze it very dry before folding it into the batter; excess moisture makes the
   pancake limp.
@@ -83,8 +76,8 @@ seasonings:
   amount: '1'
   unit: pc
 - name: salt
-  amount: '0.25'
-  unit: pinch
+  amount: '1/4'
+  unit: tsp
 - name: toasted sesame oil
   amount: '1'
   unit: tbsp

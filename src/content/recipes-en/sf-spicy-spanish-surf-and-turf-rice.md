@@ -23,14 +23,14 @@ tags:
   - Rice & pasta
 intro: "Brown the sausage with the spices, then cook the clams and shrimp until the shells open and the shrimp are opaque. Remove the seafood, stir the saffron rice through the pan juices, and add the broth gradually."
 steps:
-  - "Prep: purge and rinse 400 g clams; peel 120 g shrimp, leaving the tails; thickly slice 140 g sausage; shred 40 g cheese; prepare 220 g saffron rice; and heat 200 ml broth."
-  - "Heat 1 tbsp olive oil in a skillet over medium heat. Cook the sausage for about 2 minutes, until some fat renders and the edges brown. Add 1/2 tsp chili flakes, 1/3 tsp sea salt, and 1/4 tsp cracked black pepper; stir to combine."
-  - "Add the clams and shrimp, cover, and cook over medium heat for about 3–4 minutes. As each clam opens, remove it; discard any that remain closed. Cook the shrimp until opaque and a food thermometer inserted in the thickest part reads 63°C (145°F), then remove them. If they have not reached the target, keep cooking and check again. Keep the pan juices."
-  - "Add 220 g saffron rice and stir it through the pan juices for about 1 minute."
-  - "Add hot broth in half-ladle portions and stir through 3–4 rounds over about 6 minutes, allowing the rice to absorb it. The list gives 200 ml; the amount absorbed needs a kitchen test."
+  - "Have hot saffron rice ready. Slice fully cooked sausage and grate cheese. Scrub purged clams, discarding damaged or open shells. Peel, devein and dry the shrimp. Wash hands and board after handling seafood."
+  - "Boil water below a steaming rack in a pot. Steam the clams on a heatproof plate, covered, for 4–9 minutes in full steam. Remove cooked, open clams and discard closed ones."
+  - "Heat 1 tbsp olive oil over medium. Brown the sausage edges and remove. Sear shrimp in one layer on both sides until pearly and opaque throughout. Move to a clean plate."
+  - "Sauté ½ tsp chili flakes and ¼ tsp pepper on low in the remaining oil. Add saffron rice, increase to medium and break up clumps with the back of a spatula."
+  - "If the grains are firm, add broth along the rim 1 tbsp at a time, letting each spoonful absorb before adding more. Use up to 60 ml."
   - "Return the clams, shrimp, and sausage and toss over high heat for about 1 minute to combine; avoid leaving the seafood to cook for longer."
   - "Turn off the heat and fold in 40 g cheese until partly melted and distributed through the rice."
-  - "Plate and serve hot."
+  - "Arrange clams over the rice and serve while the grains are still distinct."
 tips:
   - "Use the listed 120 g shrimp. Purge and rinse the clams; remove the seafood when the shells have opened and the shrimp are opaque so it does not continue cooking while the rice is prepared."
   - "Keep the pan juices for the saffron rice. Heat the listed 200 ml broth and add it in half-ladle portions, letting the rice absorb each addition before adding more."
@@ -56,23 +56,23 @@ ingredients:
     unit: g
     isCore: true
   - name: shrimp
-    amount: "120"
+    amount: '70'
     unit: g
     isCore: true
   - name: broth
-    amount: "200"
+    amount: '60'
     unit: ml
     isCore: false
   - name: clams
-    amount: "400"
+    amount: '150'
     unit: g
     isCore: true
   - name: sausage
-    amount: "140"
+    amount: '50'
     unit: g
     isCore: true
   - name: cheese
-    amount: "40"
+    amount: '15'
     unit: g
     isCore: false
 seasonings:
@@ -80,8 +80,8 @@ seasonings:
     amount: "1"
     unit: tbsp
   - name: sea salt
-    amount: 1/3
-    unit: tsp
+    amount: 'a pinch'
+    unit: ''
   - name: cracked black pepper
     amount: 1/4
     unit: tsp

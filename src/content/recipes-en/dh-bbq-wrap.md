@@ -23,23 +23,13 @@ tags: []
 intro: Wrap pan-seared beef, Korean rice cakes, and scallion in cabbage leaves
   and serve with gochujang.
 steps:
-  - Rinse and drain 100 g cabbage; separate intact leaves for wrapping. Cut 1
-    scallion into long sections.
-  - Marinate 180 g beef brisket slices with 1 tbsp soy sauce, 1 minced garlic
-    clove, and a little sugar for 10 minutes. If 150 g Korean rice cakes are
-    firm from refrigeration, soak in warm water for 10 minutes, then drain.
-  - Heat 1 tbsp toasted sesame oil in a skillet over medium heat. Cook the beef
-    and drained rice cakes until the beef reaches 63°C (145°F). Remove the beef
-    and rest it for 3 minutes, then cut it into strips.
-  - Set out 1.5 tbsp gochujang as the dipping sauce with the cabbage leaves,
-    cooked beef, rice cakes, and scallion.
-  - Lay out a cabbage leaf. Add scallion, beef, and rice cakes, drizzle with a
-    little chili sauce, and roll.
-  - Roll tightly from the bottom into a cylinder. Fold in both ends, then roll
-    once more to secure the filling.
-  - Cut in half or on a diagonal to show the cross-section. Plate and drizzle a
-    little more Korean chili paste if desired; sprinkle with chopped scallions
-    and sesame seeds and serve hot.
+  - "Wash 100 g whole cabbage leaves, trim thick ribs and pat dry. Cut 1 scallion into short lengths and mince 1 garlic clove."
+  - "Chill 180 g sliced beef with 1 tbsp soy sauce, garlic and a little sugar for 10 minutes. Discard marinade, wash hands and switch to clean utensils."
+  - "Boil 150 g rice cakes according to the package until soft throughout. Drain, cut short and toss with 1 tsp sesame oil."
+  - "Heat the remaining 2 tsp sesame oil over medium. Fry the beef in batches. Check the thickest slice from the side for 63°C in the center and rest on a clean plate for at least 3 minutes."
+  - "Snip the beef into strips. Divide beef, rice cakes and scallions into one portion per leaf. Put 1½ tbsp gochujang in a dipping bowl."
+  - "Lay a leaf flat. Place filling on the near third, leaving the sides clear. Fold the near edge over it, tuck the sides in and roll forward."
+  - "Plate seam-side down with gochujang on the side. Add scallions and sesame seeds if desired."
 tips:
   - Use a food thermometer to confirm the beef reaches 63°C (145°F), then rest
     it for 3 minutes before slicing.

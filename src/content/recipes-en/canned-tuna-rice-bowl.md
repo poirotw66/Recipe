@@ -56,13 +56,16 @@ seasonings:
 - name: White sesame seeds
   amount: '1'
   unit: tsp
+- name: Cooking oil
+  amount: '1'
+  unit: tsp
 intro: Drain oil from oil-packed tuna for lighter calories; mix while rice is still warm so everything blends.
 steps:
-- Spoon 1 bowl cooked rice into a large bowl. Drain excess oil from 1 can tuna; flake with a fork into chunks.
-- In a small bowl, mix 1 tbsp mayonnaise with 1 tsp soy sauce; fold in tuna and 1 tsp white sesame seeds until even.
-- Heat a little oil in a skillet over low. Fry 1 egg sunny-side up (whites set, yolk runny) or scramble into soft curds—optional.
-- Spread tuna mixture over the rice and top with the fried egg; add shredded nori or chopped scallions if you like (see custom additions above).
-- Toss while rice is still hot for the best blend; best served fresh.
+- "Drain excess oil from 1 can of tuna and flake the tuna in a small bowl with a fork."
+- "Stir in ½ tbsp mayonnaise and 1 tsp white sesame seeds. Add up to another ½ tbsp mayonnaise if dry. Use up to 1 tsp soy sauce, less if the tuna is salty."
+- "For the egg topping, heat a little oil in a nonstick skillet over medium-low heat. Crack in 1 egg. Flip when the white sets and cook until both white and yolk are firm."
+- "Spoon 1 bowl of hot rice into a large bowl. Put the tuna on one side and the fried egg on the other."
+- "Add shredded nori or chopped scallions just before serving so the nori stays crisp."
 storage: Best fresh; filling keeps 1 day refrigerated—reheat before serving.
 faqs:
   - question: "No mayonnaise?"

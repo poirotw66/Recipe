@@ -49,7 +49,7 @@ steps:
 - "Dice 130g chicken breast crosswise against the grain; mince 1 clove garlic; chop 2 scallions, keeping whites and greens separate; place 1 bowl cooked rice in a large serving bowl."
 - "In a small bowl, mix 1 tsp soy sauce, 2 Tbsp warm water, and the scallion whites to make scallion sauce."
 - "Toss chicken with 0.5 tsp soy sauce; rest 5 minutes to marinate."
-- "Heat 1 Tbsp olive oil in a skillet over medium heat; add chicken in a single layer and sear about 3 minutes until golden, then flip and stir-fry 2 more minutes until fully cooked (no pink when cut)."
+- "Heat 1 tbsp olive oil over medium. Brown chicken cubes in a single layer for 3 minutes. Flip and stir-fry another 2 minutes. Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C."
 - "Add minced garlic and stir-fry 30 seconds until fragrant."
 - "Pour in scallion sauce and stir-fry over high heat 1 minute until the sauce coats the chicken."
 - "Add scallion greens and toss 10 seconds, then turn off the heat (greens stay bright)."

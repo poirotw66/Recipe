@@ -68,7 +68,7 @@ steps:
 - "Heat 1 tbsp butter and 1 tsp olive oil in a skillet over medium-high until butter melts and small bubbles appear."
 - "Add mushrooms; cook until they release moisture, then reduce to medium and dry 3–4 minutes until edges are lightly golden and fragrant."
 - "Push mushrooms to the side, pour in eggs; over low heat slowly push into half-set curds (about 1–2 minutes)."
-- "Off heat, finish with residual warmth until eggs are silky, not fully set; top with scallion and black pepper."
+- "Gently fold mushrooms into eggs over low. Cook until the egg sets and reaches 71°C in the center. Sprinkle scallions and serve immediately."
 storage: Best fresh; eggs toughen overnight.
 featured: false
 publishedAt: '2026-06-03'

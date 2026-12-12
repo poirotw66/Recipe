@@ -23,13 +23,13 @@ tags:
   - Brunch
 intro: "Cook the ham and corn, potatoes, and rolls first. Add the filling and cheese when the eggs are partly set, fold, and cover briefly."
 steps:
-  - "Beat 3 eggs for the omelette with 1/6 tsp sea salt and 1/8 tsp cracked black pepper, and a little cream; prep 80 g ham, 100 g corn, 40 g mixed cheese, 250 g fried potatoes, and 2 baguette rolls."
-  - "Heat a skillet over medium with 1/2 tbsp olive oil; stir-fry ham and corn 2 minutes until fragrant; keep warm."
-  - "In another skillet, heat the remaining 1/2 tbsp olive oil and fry 250 g potatoes over medium until golden and crisp; season with 1/6 tsp sea salt and 1/8 tsp cracked black pepper; keep warm. Split and butter baguette rolls; bake until lightly golden."
-  - "Reheat the skillet to medium; melt butter; pour in the eggs; stir in circles with a spatula until half-set."
-  - "Spread ham-corn mixture and 40 g mixed cheese in the center; fold into a half-moon with the spatula."
-  - "Cover and cook over low heat 30 seconds until cheese melts and the center stays moist; check the fold is cooked through."
-  - "On a large round plate, arrange the omelette, fried potatoes, and baguette; serve hot."
+  - "Cut 250 g potatoes into 1.5 cm cubes and cover with cold water. Bring to a boil and cook 6–8 minutes until tender. Drain. Toast 2 bread slices in a preheated 180°C oven for 3 minutes until crisp at the edges."
+  - "Dice the cooked ham and drain the corn. Sauté with 1 tsp olive oil over medium in a nonstick skillet until dry and divide in two."
+  - "In the same pan fry the potatoes in 1 tsp olive oil until golden on both sides. Season with ⅙ tsp sea salt and ⅛ tsp pepper and remove."
+  - "Beat 3 eggs with the remaining ⅙ tsp sea salt and ⅛ tsp pepper. Add the last 1 tsp olive oil over medium-low and pour in the eggs. Push edges inward and tilt to fill gaps."
+  - "Once set underneath, spread half the ham and corn and 40 g cheese on one side with a 2 cm border. Fold the other side over."
+  - "Cover and cook over low until no liquid egg seeps out and the center reaches 71°C."
+  - "Halve the omelette and serve each portion with remaining ham and corn, browned potatoes and toast."
 tips:
   - "Cook the ham and corn before starting the eggs; place the filling and cheese down the center so the omelette can fold over them."
 storage: Serve freshly made when possible. Refrigerate leftovers within 2 hours

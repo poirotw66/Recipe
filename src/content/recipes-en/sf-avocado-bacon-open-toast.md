@@ -25,7 +25,7 @@ tags:
 - Open sandwiches
 intro: Toasted bread, avocado, crisp bacon, and fully cooked poached eggs make two light portions. Assemble just before serving to keep the bread crisp.
 steps:
-- Brush the cut sides of the baguette with the butter and toast at 180°C for 5–7 minutes.
+- "Preheat the oven to 180°C. Spread 5 g unsalted butter over 2 bread slices and toast 5–7 minutes until crisp."
 - Cut the bacon into 1 cm pieces. Cook in a dry skillet over medium-low heat for 3–4 minutes until crisp; drain on paper towels.
 - Halve, pit, and thinly slice the avocado. Cut the lemon into wedges.
 - Bring a saucepan of water to a boil, add the vinegar, then lower the heat. Crack each egg into a cup, slide it into the water, and cook until both the white and yolk are firm. Lift out and drain.

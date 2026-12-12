@@ -40,7 +40,7 @@ seasonings:
   unit: ''
 - name: オリーブオイル
   amount: '1'
-  unit: 大匙
+  unit: 大さじ
 tags:
 - ノンフライヤー
 - 豆腐主菜

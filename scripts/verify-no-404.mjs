@@ -5,7 +5,7 @@ import { getVisibleIngredientSlugsByLocale } from "./lib/visible-ingredients.mjs
 
 const root = process.cwd();
 const distDir = join(root, "dist");
-const zhOnlyPaths = new Set(["/weekly-menu/", "/editorial/", ...JSON.parse(readFileSync(join(root, "src/data/kitchen-guides.json"), "utf8")).map(guide => guide.path)]);
+const zhOnlyPaths = new Set(["/editorial/", ...JSON.parse(readFileSync(join(root, "src/data/kitchen-guides.json"), "utf8")).map(guide => guide.path)]);
 const locales = ["zh-TW", "en", "ja", "ko"];
 const nonDefaultLocales = ["en", "ja", "ko"];
 
@@ -256,7 +256,7 @@ async function main() {
       : sourcePath.replace(/^\/(en|ja|ko)/, "") || "/";
     if (suffix !== "/404/") {
       const ingredientMatch = suffix.match(/^\/ingredients\/([^/]+)\/?$/);
-      // The initial planner and editorial content is zh-TW only. All actual links and options are checked above.
+      // The editorial content is zh-TW only. All actual links and options are checked above.
       const expectedLocales = zhOnlyPaths.has(suffix) ? ["zh-TW"] : locales;
       for (const locale of expectedLocales) {
         if (ingredientMatch) {

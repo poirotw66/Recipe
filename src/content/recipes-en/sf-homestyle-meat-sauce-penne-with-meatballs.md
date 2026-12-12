@@ -24,11 +24,11 @@ intro: "Soften the onion and garlic, then brown the meatballs. Simmer the sun-dr
 steps:
   - "Prep: halve beef meatballs 160 g; dice sun-dried tomatoes 40 g; shred cheese 40 g; mince garlic 2 cloves and onion ¼."
   - "Bring a large pot of water to a rolling boil over high heat; add sea salt 1/3 tsp. Cook penne 180 g 1 minute less than package time until al dente; drain and reserve about ½ cup pasta cooking water."
-  - "Heat olive oil 1 Tbsp in a skillet over medium heat; sauté onion and garlic until translucent and sweet, about 2 minutes."
-  - "Add halved meatballs; sear 1.5–2 minutes per side until browned. If using raw meatballs, use a food thermometer to check the thickest piece reaches 71°C (160°F); If they have not reached the target, keep cooking and check again; heat ready-to-eat meatballs according to their package. Set aside."
+  - "Heat 1 tbsp olive oil over medium and brown the cut sides of the meatballs before turning. Reheat precooked meatballs as directed. For raw beef meatballs check the thickest part with a thermometer for 71°C inside. Continue cooking and recheck as needed. Transfer to a clean plate."
+  - "In the same skillet over medium-low cook the chopped onion for 2 minutes until translucent. Add minced garlic and stir until fragrant."
   - "In the same pan, add meat sauce 180 g, black pepper ¼ tsp, and diced sun-dried tomatoes; bring to a boil over medium heat, then simmer on low 3–4 minutes until slightly thickened. Add 2–3 Tbsp pasta water to adjust consistency."
   - "Raise heat to high; add penne; toss vigorously 1–2 minutes so sauce enters the tube centers."
-  - "Off heat, fold in half the shredded cheese; return seared meatballs on top."
+  - "Warm the meatballs through in the sauce, nudging gently. Turn off heat and stir in half the grated cheese."
   - "Plate in a deep dish and top with the remaining cheese. Serve hot."
 tips:
   - "Heat the meatballs through in the pan. Add the listed 180 g meat sauce and ¼ teaspoon black pepper to the sauce."

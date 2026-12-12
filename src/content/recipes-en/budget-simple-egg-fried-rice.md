@@ -54,9 +54,9 @@ seasonings:
 intro: Simple fried rice rewards cold rice, high heat, and quick tossing.
 steps:
 - If using chilled rice (1 bowl), break up clumps by hand; beat eggs (2) with a pinch of salt.
-- Heat olive oil (1 tbsp) over medium-high; pour in eggs and quickly scramble into soft, half-set curds; remove from pan.
-- Add a little more oil to the same pan; add rice and stir-fry over high heat 2–3 minutes until grains separate and lightly toasted.
-- Return scrambled eggs, sprinkle white pepper, and stir-fry over high heat 1 minute until egg and rice are evenly mixed; serve immediately.
+- "Heat 2 tsp olive oil over medium. Pour in eggs, push quickly into large curds and remove when set."
+- "Stir-fry the rice in the remaining 1 tsp oil, breaking up clumps with a spatula until hot."
+- "Return the egg, break it up with a spatula and sprinkle with white pepper. Stir until egg is fully cooked and rice is hot. If using chilled rice, check that the center reaches 74°C."
 storage: Refrigerate up to 1 day; reheat in a skillet.
 faqs:
 - question: Can I use freshly cooked rice?

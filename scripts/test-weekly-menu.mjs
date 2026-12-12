@@ -46,6 +46,10 @@ assert.equal(item("水").quantity, "1000毫升");
 assert.equal(item("鹽").quantity, "少許");
 assert.equal(item("醬油").quantity, "1大匙");
 assert.equal(item("醬油").pantry, true);
+const merged = shoppingList([{ servings: 1, pantry: [], food: [
+  ["Tomato", "0.3", "kg"], ["Tomatoes", "120", "g"], ["Egg", "1", ""], ["Eggs", "2", ""]
+] }], 1, "en");
+assert.deepEqual(merged.map(row => row.quantity), ["3", "420 g"]);
 assert.ok(!shoppingList(recipes, 3).some(row => row.key === item("蛋").key));
 assert.equal(shoppingList([{ servings: 2, food: [["歐包","2","片（共約 100 克）"]], pantry: [] }], 1)[0].quantity, "1片");
 
@@ -58,7 +62,21 @@ for (const data of [null, "{", "[]", JSON.stringify({...stored, minutes: 5}), JS
 if (!process.argv.includes("--unit-only")) {
   const html = readFileSync("dist/weekly-menu/index.html", "utf8");
   assert.match(html, /rel="canonical" href="https:\/\/recipe\.bloss0m\.com\/weekly-menu\/"/);
-  assert.doesNotMatch(html, /\/(en|ja|ko)\/weekly-menu\//);
+  for (const locale of ["zh-TW","en","ja","ko"]) {
+    const prefix = locale === "zh-TW" ? "" : "/" + locale;
+    const localized = readFileSync("dist" + prefix + "/weekly-menu/index.html", "utf8");
+    assert.ok(localized.includes('href="' + prefix + '/tools/fridge-recipe/"'));
+    assert.ok(localized.includes('href="' + prefix + '/recipes/garlic-tomato-tofu-eggs/"'));
+    const context = JSON.parse(localized.match(/<script[^>]*id="weekly-context"[^>]*>(.*?)<\/script>/s)[1]);
+    assert.equal(context.locale, locale);
+    assert.ok(context.ingredients.some(item => item.slug === "egg"));
+    const localizedMeals = JSON.parse(localized.match(/<script[^>]*id="weekly-data"[^>]*>(.*?)<\/script>/s)[1]);
+    const names = new Set(localizedMeals.flatMap(meal => [...meal.food, ...meal.pantry].map(([name]) => name)));
+    assert.deepEqual(new Set(Object.keys(context.pictures)), names, locale + " grocery illustrations");
+    for (const slug of new Set(Object.values(context.pictures))) {
+      assert.ok(readFileSync("dist/pantry/" + slug + ".webp").length > 0, slug);
+    }
+  }
   const meals = JSON.parse(html.match(/<script[^>]*id="weekly-data"[^>]*>(.*?)<\/script>/s)[1]);
   const demo = [...html.matchAll(/<li[^>]*data-slug="([^"]+)"/g)].map(match => meals.find(meal => meal.slug === match[1]));
   assert.equal(demo.length, 7);

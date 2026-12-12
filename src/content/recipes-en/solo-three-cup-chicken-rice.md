@@ -59,11 +59,11 @@ seasonings:
   unit: slices
 intro: Cut thigh, sear dry first for springy skin; add Thai basil at the very end to keep fragrance.
 steps:
-- Wash 1 chicken thigh, cut into chunks, and pat dry with paper towels. Smash 4 garlic cloves and slice 5 pieces of ginger. Wash 1 bunch Thai basil and drain. Spoon 1 bowl cooked rice into a large bowl to keep warm.
+- "Crush 4 garlic cloves, slice 5 pieces of ginger and wash and drain a handful of basil. Keep 1 bowl rice warm. Without rinsing, pat 1 chicken thigh dry and cut into chunks. Wash hands, knife and board."
 - Heat a skillet over medium-high. Add 1 tbsp sesame oil. Place chicken skin-side down and sear until golden on the surface (about 3 minutes), then flip and sear 2 more minutes.
 - Add garlic and ginger; stir-fry 30 seconds until fragrant.
 - Add 3 tbsp soy sauce, 3 tbsp rice wine, and the remaining 1 tbsp sesame oil. Stir to combine, then bring to a boil over high heat.
-- Lower to a simmer, cover, and braise 10–12 minutes. Stir once during cooking until the chicken is fully cooked and the sauce thickens.
+- "Cover and simmer on low for 10–12 minutes, turning once. Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C. Then reduce the sauce."
 - Uncover, raise to medium heat, and reduce the sauce 1–2 minutes. Off heat, add Thai basil and toss 10 seconds.
 - Pour the three-cup chicken and sauce over the rice and serve.
 storage: Refrigerate up to 2 days; add a splash of water when reheating.

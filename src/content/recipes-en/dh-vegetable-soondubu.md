@@ -31,13 +31,10 @@ steps:
   1 tbsp minced garlic and the onion strips until the onion is translucent and fragrant, about 2 minutes.
 - Add 1.5 tbsp Korean chili paste (gochujang). Lower the heat and stir constantly with a spatula for about 1 minute
   until the chili oil aroma comes through—do not let it scorch.
-- Pour in 400 ml kelp broth and 1 tbsp soy sauce. Bring to a boil over high heat, then reduce to medium-low. Add
-  the cabbage and shiitake mushrooms, cover, and simmer 5–8 minutes until the vegetables are tender and the broth
-  is seasoned.
+- "Boil 400 ml vegetable broth. Add cabbage stems and shiitake, cover for 3 minutes, then add leaves and simmer until tender. Add up to 1 tbsp soy sauce to taste."
 - Reduce to low heat. Scoop large spoonfuls of soft tofu into the center of the pot and gently push the broth along
   the sides so it flows through the tofu—avoid vigorous stirring. Simmer 2 more minutes until piping hot.
-- Turn off the heat. Crack 1 egg into the center of the broth, cover, and let stand 1–2 minutes until both the white
-  and yolk are fully set—the residual heat finishes the egg without breaking the tofu.
+- "Crack 1 egg into a small bowl and slide it in along the rim. Cover and cook on low until white and yolk set, then turn off heat."
 - Scatter scallion sections and 1 tsp sesame seeds over the top. Serve directly in the hot pot while the broth is
   hot.
 tips:
@@ -95,6 +92,9 @@ ingredients:
   unit: pc
   isCore: false
 seasonings:
+- name: Korean chili paste (gochujang)
+  amount: '1.5'
+  unit: tbsp
 - name: soy sauce
   amount: '1'
   unit: tbsp
@@ -103,12 +103,6 @@ seasonings:
   unit: tbsp
 - name: toasted sesame oil
   amount: '1'
-  unit: tbsp
-- name: salt
-  amount: '0.25'
-  unit: pinch
-- name: Korean chili paste (gochujang)
-  amount: '1.5'
   unit: tbsp
 - name: sesame seeds
   amount: '1'

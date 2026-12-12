@@ -42,16 +42,19 @@ ingredients:
 seasonings:
 - name: Soy sauce
   amount: '1.5'
-  unit: Tbsp
+  unit: tbsp
 - name: Mirin
   amount: '1'
-  unit: Tbsp
+  unit: tbsp
 - name: Olive oil
   amount: '1'
   unit: tsp
 - name: White sesame seeds
   amount: '1'
   unit: tsp
+- name: Water
+  amount: '400'
+  unit: ml
 intro: Press out water for a meaty bite; glaze after both sides are golden.
 steps:
 - Cut 1 pack firm tofu into about 1.5 cm thick slabs (3–4 pieces); layer paper towels above and below, place a plate or cutting board on top with weight, and press 15 minutes to drain; change towels and pat surfaces completely dry (the more water removed, the meatier the sear).

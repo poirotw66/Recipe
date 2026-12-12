@@ -23,22 +23,13 @@ tags:
   - Brunch
 intro: "Toast the rolls and cook the mushrooms first; reheat the Sichuan chicken, then poach the eggs and make the hollandaise before assembling."
 steps:
-  - Slice 2 baguette rolls crosswise; spread the listed butter for the rolls on the cut sides and bake at 180°C /
-    350°F 5–7 minutes until golden and lightly crisp.
-  - Heat a skillet over medium with 1 tbsp olive oil; add
-    120 g sautéed mushrooms; stir-fry until they release moisture, then reduce
-    heat until dry; sprinkle 1/6 tsp sea salt and a little cracked black pepper;
-    keep warm.
-  - Add 180 g Sichuan-style chicken to the same skillet; reheat over medium-low
-    and toss with 1/2 tsp chili flakes so chili oil coats evenly; keep warm.
-  - Bring a saucepan of water to a boil with 1 tbsp white vinegar; reduce heat;
-    stir a gentle whirlpool with a spoon; crack in 2 eggs and poach over low
-    heat about 3 minutes until whites set and yolks runny; drain well.
-  - "Make the hollandaise: whisk 2 egg yolks with 1 1/2 tsp lemon juice until pale and thick. Set the bowl over barely simmering water without letting it touch the water; whisk rapidly. Remove from the heat and slowly stream in 57 g melted, warm (not hot) unsalted butter while whisking until smooth and thick enough to leave a brief trail. Season with a pinch of salt and cayenne and keep warm. Use pasteurized egg yolks because the sauce is not fully cooked."
-  - Divide toasted baguette on plates; layer sautéed mushrooms, Sichuan chicken,
-    and 2 poached eggs on each.
-  - Spoon warm hollandaise over the stack; sprinkle 1/3 tsp sea salt, 1/4 tsp cracked
-    black pepper, and a little more chili flakes; serve hot.
+  - "Preheat oven to 180°C and slice 120 g mushrooms. Reserve 7 g of the 57 g unsalted butter. Melt the other 50 g in a bowl over warm water and keep liquid for the hollandaise."
+  - "Melt 7 g reserved butter in a skillet over medium. Sauté mushrooms until the pan is dry, season with up to ⅛ tsp sea salt and keep warm."
+  - "Add 180 g fully cooked Sichuan chicken and ½ tsp chili flakes to the same pan. For chilled cooked chicken, stir over medium-low until the thickest part reaches 74°C. Keep warm, leaving red oil in the pan."
+  - "Toast 2 bread slices for 5–7 minutes. In a second heatproof bowl set above, but not touching, simmering water, whisk 2 pasteurized yolks and 1½ tsp lemon juice until faint trails form. Remove from heat and slowly whisk in the melted butter and a pinch of cayenne."
+  - "Replace the water with 6 cm fresh water. At a simmer add 1 tbsp white vinegar. Crack 2 eggs into separate bowls, slide in from opposite sides and poach until whites and yolks set. Lift out and drain."
+  - "Divide mushrooms and chicken between both slices of toast. Press a small hollow in the chicken and nestle one poached egg on each."
+  - "Spoon half the hollandaise over each egg and sprinkle with ¼ tsp black pepper in total. Serve hot."
 tips:
   - "Finish the mushrooms and reheat the chicken first, then poach the eggs and assemble the sandwiches while the bread is warm."
   - "Use pasteurized eggs for runny yolks; cook ordinary eggs until both whites and yolks are set."
@@ -60,25 +51,25 @@ featured: false
 publishedAt: "2026-06-09"
 updatedAt: "2026-09-30"
 ingredients:
-  - name: bread roll
-    amount: "2"
-    unit: " servings"
+  - name: Crusty bread
+    amount: '2'
+    unit: slices
     isCore: true
   - name: fully cooked Sichuan chili chicken
     amount: "180"
     unit: g
     isCore: true
-  - name: sautéed mushrooms
-    amount: "120"
+  - name: Mushrooms
+    amount: '120'
     unit: g
     isCore: true
-  - name: poached egg
-    amount: "2"
-    unit: ""
+  - name: Eggs
+    amount: '2'
+    unit: ''
     isCore: true
-  - name: egg yolks
-    amount: "2"
-    unit: ""
+  - name: Pasteurized egg yolks
+    amount: '2'
+    unit: ''
     isCore: true
   - name: unsalted butter
     amount: "57"
@@ -88,16 +79,9 @@ ingredients:
     amount: "1.5"
     unit: tsp
     isCore: true
-  - name: butter for the rolls
-    amount: as needed
-    unit: ""
-    isCore: false
 seasonings:
-  - name: olive oil
-    amount: "1"
-    unit: tbsp
   - name: sea salt
-    amount: 1/3
+    amount: '1/8'
     unit: tsp
   - name: cracked black pepper
     amount: 1/4

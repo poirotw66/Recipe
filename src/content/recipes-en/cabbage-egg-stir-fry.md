@@ -30,12 +30,15 @@ ingredients:
   isCore: true
 - name: Garlic
   amount: '1'
-  unit: clove
+  unit: cloves
   isCore: false
 seasonings:
+- name: Water
+  amount: '1'
+  unit: tsp
 - name: Cooking oil
   amount: '1'
-  unit: Tbsp
+  unit: tbsp
 - name: Salt
   amount: 1/4
   unit: tsp
@@ -51,7 +54,7 @@ steps:
 - Heat a skillet over medium heat with 1 Tbsp oil. When hot, sauté the garlic about 20 seconds.
 - Add the cabbage and stir-fry over high heat 2 minutes until the leaves soften slightly but still hold some crunch and have not released much water.
 - Push the cabbage to the side of the pan. Pour the eggs into the center and, once the bottom sets, gently push into soft curds with a spatula, about 1 minute.
-- Toss the eggs with the cabbage and sprinkle a pinch of white pepper. Taste and add a little more salt if needed.
+- "Fold in cabbage and sprinkle with white pepper. Cook until the egg sets and reaches 71°C in the center. Taste only then."
 - Divide into 2 portions and serve hot, or cool for bento.
 tips:
 - Don't cook the cabbage until it releases too much water—crisper texture is nicer.

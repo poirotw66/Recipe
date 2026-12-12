@@ -44,7 +44,7 @@ seasonings:
   unit: tbsp
 - name: Soy sauce
   amount: '2'
-  unit: tbsp
+  unit: tsp
 - name: Rice wine
   amount: '1'
   unit: tbsp
@@ -57,13 +57,16 @@ seasonings:
 - name: Sugar
   amount: 1/2
   unit: tsp
+- name: Water
+  amount: '2'
+  unit: tbsp
 intro: Marinate strips 10 minutes before a quick stir-fry; sprinkle sesame at the end to keep aroma.
 steps:
-- Cut chicken breast 180 g into strips against the grain. Mince 2 cloves garlic. Toss the chicken with 1 tbsp soy sauce, 1 tbsp rice wine, and 1/2 tsp sugar; marinate 10 minutes.
-- Place 1 bowl of cooked rice in a large bowl to keep warm.
-- Heat a skillet over medium-high heat with 1 tbsp cooking oil. When the oil is hot, add the minced garlic and stir-fry 20 seconds until fragrant.
-- Add the chicken strips in a single layer. Pan-fry 2–3 minutes until the surface turns white, flip, and keep cooking until the center is done (about 2 more minutes).
-- Add the remaining 1 tbsp soy sauce and 2–3 tbsp water. Stir-fry over high heat for 1 minute until the sauce thickens and coats the chicken.
+- "Mince 2 garlic cloves. Slice 180 g chicken across the grain into 1.5 cm strips. Mix with 1 tsp soy sauce, 1 tbsp rice wine and ½ tsp sugar. Cover and refrigerate 10 minutes. Wash hands, knife and board."
+- "Have 1 bowl of hot rice ready. In a clean bowl mix the remaining 1 tsp soy sauce with 2 tbsp water."
+- "Drain the chicken and discard the used marinade. Heat 1 tbsp oil in a skillet over medium."
+- "Cook the chicken in one layer for 2–3 minutes and flip. After another 2 minutes, push to one side and sauté garlic in the space until fragrant."
+- "Add the clean bowl of sauce and toss until slightly thick. Insert a thermometer sideways into the thickest strip and cook to 74°C in the center. If the sauce dries out first add a spoonful of water and cook on low."
 - Turn off the heat, sprinkle 1 tbsp white sesame seeds, and toss. Taste and adjust seasoning.
 - Spoon the sesame chicken with sauce over the rice and serve.
 storage: Refrigerate 1 day; microwave covered with a damp paper towel about 1 minute to reheat.

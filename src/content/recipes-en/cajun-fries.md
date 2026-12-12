@@ -40,9 +40,9 @@ ingredients:
   unit: ''
   isCore: true
 seasonings:
-- name: Olive oil
-  amount: '2'
-  unit: Tbsp
+- name: Frying oil
+  amount: 'as needed'
+  unit: ''
 - name: Salt
   amount: pinch
   unit: ''
@@ -62,11 +62,11 @@ intro: Soak cut fries in cold water, dry well, then fry; toss spices while hot.
 steps:
 - Peel 2 potatoes and cut into thick sticks (about 1 cm thick, finger-length); soak in cold water 15 minutes to rinse off surface starch.
 - Drain and pat each stick completely dry with paper towels—the drier the surface, the crispier after frying.
-- In a large bowl, combine 2 Tbsp olive oil, a pinch of salt, a pinch of black pepper, 1 tsp paprika, 1/2 tsp garlic powder, and 1/4 tsp cayenne; add fries and toss to coat; marinate 5 minutes.
-- Pour enough oil into a deep pot or heavy skillet; heat over medium to about 170°C (fine bubbles around a chopstick dipped in the oil).
+- "In a large bowl combine a pinch each of salt and pepper, 1 tsp paprika, ½ tsp garlic powder and ¼ tsp cayenne. Set aside."
+- "Fill a dry deep heavy pot no more than one-third full with frying oil. Check for 170°C with an oil thermometer and stay by the pot."
 - Fry in batches without stacking, 4 minutes until lightly golden; scoop out, drain, and rest 1 minute.
-- Raise oil to about 190°C; return all fries for a second fry 1–2 minutes until the outside is crisp and the center stays tender; drain well.
-- Toss hot fries with a little more salt and pepper; serve immediately—they soften as they cool.
+- "Increase oil to 180°C. Fry again in batches for 1–2 minutes until golden and drain. Check temperature before each batch and turn off heat after the last one."
+- "Toss the hot fries in the bowl of spices and serve immediately."
 storage: Best eaten fresh; leftovers soften overnight.
 featured: false
 publishedAt: '2026-06-03'

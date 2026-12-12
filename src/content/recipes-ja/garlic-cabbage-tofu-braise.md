@@ -31,6 +31,9 @@ ingredients:
   unit: 片
   isCore: true
 seasonings:
+- name: 水
+  amount: '2'
+  unit: 大さじ
 - name: オリーブオイル
   amount: '1'
   unit: 小さじ

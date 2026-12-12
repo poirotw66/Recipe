@@ -65,7 +65,7 @@ steps:
 - "Heat 1 tbsp olive oil in a skillet over medium-high; pour in egg and scramble into soft curds in about 30 seconds; set aside."
 - "In the same pan over medium heat, stir-fry kimchi 1 minute until tangy aroma is clear."
 - "Add rice and toss quickly 1–2 minutes until grains separate and pick up light golden spots."
-- "Drizzle 1 tsp soy sauce and kimchi brine down the pan edge; fold in scrambled egg; finish with white sesame seeds."
+- "Drizzle 1 tsp soy sauce around the rim. If dry add 1 tsp kimchi brine. Return eggs and stir-fry until hot. If using chilled rice, check that the center reaches 74°C. Sprinkle 1 tsp sesame seeds."
 storage: Best fresh; if reheating next day, splash a little water.
 faqs:
 - question: Rice too wet?

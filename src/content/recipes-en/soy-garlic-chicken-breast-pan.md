@@ -50,7 +50,7 @@ steps:
 - Toss chicken cubes in the marinade; rest 5–10 minutes.
 - "Heat 1 tbsp olive oil in a skillet over medium-high; lay chicken in a single layer and sear 2 minutes until the bottom is golden and the surface turns white."
 - Flip and cook 1–2 minutes more; add onion strips and stir-fry 1 minute until translucent.
-- Stir-fry over high heat 1–2 minutes until the center shows no pink and juices are slightly reduced.
+- "Stir-fry on high for 1–2 minutes. Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C."
 - Taste and adjust salt if needed; serve hot.
 tips:
 - Do not flip constantly—better browning if you let each side sit.

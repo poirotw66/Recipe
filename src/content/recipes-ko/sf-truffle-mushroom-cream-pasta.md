@@ -65,6 +65,10 @@ ingredients:
     amount: "180"
     unit: g
     isCore: true
+  - name: 마늘
+    amount: '2'
+    unit: 쪽
+    isCore: false
 seasonings:
   - name: 올리브오일
     amount: "1"

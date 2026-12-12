@@ -30,9 +30,7 @@ steps:
     towels."
   - Preheat a skillet over medium heat with 1 tbsp neutral cooking oil; stir-fry
     onion 2 minutes until slightly soft and translucent.
-  - Add squid and stir-fry over high heat 1–2 minutes until curled and opaque;
-    if practical, verify the center reaches 63°C (145°F); remove squid and onion
-    and set aside (prevents overcooking and toughness).
+  - "Add squid and stir-fry on high 1–2 minutes until curled and opaque. If possible check with a thermometer for 63°C inside. Remove squid and onion to avoid overcooking."
   - In the same pan, add drained rice cakes, rose sauce 150 ml, minced garlic 1
     Tbsp; stir-fry over medium heat 1 minute until the rice cakes are coated.
   - Pour in broth or water 100 ml, cover, and simmer over medium heat 5 minutes,

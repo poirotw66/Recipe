@@ -23,12 +23,12 @@ tags:
 intro: "Sear the shrimp in a single layer and set aside. Loosen the garlic pesto with pasta water, toss briefly with pasta and shrimp, then fold in cheese and pine nuts off the heat."
 steps:
   - "Prep: peel and devein shrimp 180 g; pat thoroughly dry with paper towels. Shred cheese 40 g; mince garlic 2 cloves; toast pine nuts ½ tsp in a dry pan over low heat and set aside."
-  - "Bring a large pot of water to a rolling boil over high heat; add sea salt 1/3 tsp. Cook spaghetti 180 g 1 minute less than package time until al dente; drain and reserve about ½ cup pasta cooking water."
+  - "Add ⅓ tsp sea salt to boiling water. Cook 180 g pasta 1 minute less than directed. Reserve 120 ml cooking water before draining."
   - "Heat olive oil 1 Tbsp in a skillet over medium-high heat; lay shrimp in a single layer and sear about 1 minute per side until a food thermometer inserted in the thickest part reads 63°C (145°F) and the flesh is opaque and curled. If not done, keep cooking and check again. Season with cracked black pepper ¼ tsp; set aside."
-  - "Lower heat; sauté minced garlic until fragrant, about 20 seconds."
-  - "Add pesto 3 Tbsp and 2–3 Tbsp pasta water; stir until oil and water emulsify into a glossy sauce."
-  - "Raise heat to high; add pasta and shrimp; toss vigorously 1–2 minutes. Off heat, fold in half the shredded cheese and toasted pine nuts."
-  - "Plate in a deep dish and sprinkle with the remaining shredded cheese."
+  - "Sauté garlic on low until fragrant. Add 3 tbsp cooking water, scrape up browned shrimp juices and bring to a boil."
+  - "Toss pasta in the pan for 1 minute. Turn off heat once the center is no longer hard."
+  - "Stir in 3 tbsp pesto. Thin with cooking water a spoonful at a time. Return shrimp and half the cheese, tossing to coat."
+  - "Divide between two plates. Top with remaining cheese and toasted pine nuts."
 tips:
   - "Pat the shrimp dry and sear in a single layer. Reserve pasta water and add the stated 2–3 tablespoons to loosen the pesto."
 storage: "Refrigerate leftovers within 2 hours, use within 3–4 days, and reheat to 165°F (74°C)."

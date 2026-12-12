@@ -50,13 +50,13 @@ seasonings:
   unit: ''
 intro: Egg-to-water ratio about 1:1.5; strain for a finer custard; steaming with rice saves time.
 steps:
-- "Place 1 bowl cooked rice in the rice cooker inner pot; add water to the inner-pot line (if rice was refrigerated, sprinkle 1–2 Tbsp water on top before steaming)."
-- "Crack 2 eggs into a bowl, add 180 ml cold water and a pinch of salt, and whisk well; strain once for a finer texture."
-- "Pour strained egg into a heatproof bowl and cover the rim with vented plastic wrap (2–3 small holes)."
-- "Set the egg bowl on the rice or a steam rack (keep it above the rice water, not submerged)."
-- "Add 1 cup water to the outer pot, cover, and run the normal rice-cook cycle."
-- "When the switch pops up, rest 3 minutes; the egg center should be pudding-soft with a smooth, hole-free surface."
-- "Drizzle 1 Tbsp soy sauce over the steamed egg and eat mixed with rice or separately; best served right away."
+- "Keep 1 bowl of hot cooked rice warm. Follow your cooker instructions to add steaming water to the inner or outer pot as appropriate and fit a steaming rack."
+- "Beat 2 eggs and gently mix with 180 ml water and a pinch of salt."
+- "Strain into a shallow heatproof bowl and cover loosely with a small heatproof plate."
+- "Set the bowl securely on the rack above the water, leaving the steam vent clear."
+- "Start steaming as directed. Begin checking 12–15 minutes after steam appears. Deeper bowls need longer."
+- "Open away from steam. The center should be set and a food thermometer should read 71°C at the thickest point. Steam longer and recheck if needed."
+- "Spoon onto the hot rice. Add up to 1 tbsp soy sauce a little at a time to taste."
 storage: Best fresh; steamed egg weeps if refrigerated.
 faqs:
 - question: No rice cooker?

@@ -1,8 +1,14 @@
 ---
+import { getImage } from "astro:assets";
+import { plates, scatter, sprite } from "../lib/dinner-art";
+import chicken from "../assets/dinner-chicken.png";
+import ingredients from "../assets/dinner-ingredients.png";
 import { dinnerPickerCopy } from "../i18n/dinner-picker";
 import { localePath, type Locale } from "../lib/i18n";
 import { getRecipeCardHighlights } from "../lib/recipes";
-import type { LocalizedRecipeEntry } from "../lib/recipe-locale";
+import { listRecipesForLocale, type LocalizedRecipeEntry } from "../lib/recipe-locale";
+import { toMeal } from "../lib/weekly-menu.js";
+import { calorieLimits, costLimits } from "../lib/dinner-picker.js";
 
 interface Props {
   recipes: LocalizedRecipeEntry[];
@@ -11,26 +17,44 @@ interface Props {
 
 const { recipes, locale } = Astro.props;
 const copy = dinnerPickerCopy[locale];
-// Dinner candidates are mains and meal bowls, rather than standalone side dishes.
-const dinnerSlugs = new Set([
-  "scallion-egg-rice", "canned-tuna-rice-bowl", "tomato-egg-rice",
-  "onion-egg-rice-bowl", "egg-scallion-oil-noodles", "quick-kimchi-fried-rice",
-  "onion-tomato-egg-fried-rice", "beef-broccoli-stirfry", "garlic-mushroom-chicken",
-  "pesto-chicken-pasta", "scallion-beef-fried-rice", "carrot-chicken-rice-bowl",
-  "garlic-cream-shrimp-pasta", "air-fryer-salmon-broccoli", "mushroom-beef-rice-bowl"
+const [chickenPlate, atlas] = await Promise.all([
+  getImage({src:chicken, width:900, format:"webp", quality:88}),
+  getImage({src:ingredients, width:1000, format:"webp", quality:88})
 ]);
+const dinnerSlugs = new Set(Object.keys(plates));
+// The weekly planner estimates per-person allowances from Chinese ingredient names.
+const originals = locale === "zh-TW" ? recipes : await listRecipesForLocale("zh-TW");
+const costs = new Map(originals.filter(recipe => dinnerSlugs.has(recipe.slug))
+  .map(recipe => [recipe.slug, toMeal(recipe).cost]));
 // Keep a small, varied selection across budgets, using actual totalTime metadata.
 const bySimplicity = recipes.filter((recipe) => dinnerSlugs.has(recipe.slug) && recipe.data.totalTime <= 30)
-  .sort((a, b) => Number(Boolean(b.data.featured)) - Number(Boolean(a.data.featured))
+  .sort((a, b) => Number(b.slug === "tomato-egg-rice") - Number(a.slug === "tomato-egg-rice")
+    || Number(Boolean(b.data.featured)) - Number(Boolean(a.data.featured))
     || a.data.ingredients.length - b.data.ingredients.length
     || a.slug.localeCompare(b.slug));
+// Split Chinese names at ingredient boundaries on large posters.
+const breaks: Record<string,number> = {
+  "番茄雞蛋飯":2, "牛肉青花快炒":2, "蒜香菇菇雞胸":2, "洋蔥滑蛋飯":2, "蔥蛋拌飯":2,
+  "鮪魚罐頭飯":2, "快速泡菜炒飯":2, "氣炸鮭魚青花菜":4, "青蔥蒜香雞胸義大利麵":4,
+  "紅蘿蔔雞胸飯":3, "蒜香奶油鮮蝦麵":4
+};
+function headline(title: string) {
+  const at = breaks[title];
+  return at ? [title.slice(0,at),title.slice(at)] : [title];
+}
 const choices = [[10, 20], [0, 10], [20, 30]].flatMap(([min, max]) =>
-  bySimplicity.filter((recipe) => recipe.data.totalTime > min && recipe.data.totalTime <= max).slice(0, 4)
+  bySimplicity.filter((recipe) => recipe.data.totalTime > min && recipe.data.totalTime <= max)
 ).map((recipe) => ({
+  ...plates[recipe.slug as keyof typeof plates],
+  plateImage: recipe.slug === "garlic-mushroom-chicken" ? chickenPlate.src : recipe.data.coverImage,
   slug: recipe.slug,
   title: recipe.data.title,
+  lines: headline(recipe.data.title),
   image: recipe.data.coverImage,
   href: localePath(locale, `/recipes/${recipe.slug}`),
+  weekly: localePath(locale, "/weekly-menu") + "?recipe=" + encodeURIComponent(recipe.slug),
+  cost: costs.get(recipe.slug),
+  calories: recipe.data.calories,
   totalTime: recipe.data.totalTime,
   ...getRecipeCardHighlights(recipe, locale)
 }));
@@ -38,60 +62,122 @@ const initial = choices.find((recipe) => recipe.totalTime <= 20) ?? choices[0];
 ---
 
 {initial && (
-  <aside class="dinner-picker" aria-labelledby="dinner-title" data-dinner-picker data-choices={JSON.stringify(choices)}>
-    <div class="dinner-picker__heading">
-      <h2 id="dinner-title">{copy.title}</h2>
-      <p>{copy.hint}</p>
-    </div>
-    <div class="dinner-picker__controls" data-dinner-controls>
-      <span id="dinner-time-label">{copy.timeLabel}</span>
-      <div class="dinner-picker__budgets" role="group" aria-labelledby="dinner-time-label">
-        {[10, 20, 30].map((minutes) => (
-          <button type="button" data-dinner-budget={minutes} aria-pressed={minutes === 20 ? "true" : "false"} disabled>
-            <strong>{minutes}</strong> {copy.minutes}
-          </button>
-        ))}
+  <aside class="dinner-picker" aria-labelledby="dinner-title" data-dinner-picker data-choices={JSON.stringify(choices)} style={{"--atlas":"url("+atlas.src+")"}}>
+
+    <div class="poster" id="dinner-poster" tabindex="-1">
+      <div class="composition">
+        <div class="stage">
+          <div class="deck">
+            <a class="photo" href={initial.href} data-dinner-photo-link tabindex="-1" aria-hidden="true" draggable="false">
+              <svg viewBox={initial.frame} class="dish" data-frame aria-hidden="true">
+                <defs><clipPath id="plate-edge"><path d={initial.outline} data-outline /></clipPath></defs>
+                <image href={initial.plateImage} width="400" height="400" clip-path="url(#plate-edge)" data-dinner-image />
+              </svg>
+            </a>
+          </div>
+          {scatter.map(([x,y,size,angle,slot]) => (
+            <span aria-hidden="true" class="flight" style={{ left:x+"%", top:y+"%", width:size+"%" }}>
+              <i style={{background:sprite(initial.pieces[slot]), rotate:angle+"deg"}}></i>
+            </span>
+          ))}
+          <span class="stamp" data-dinner-time>{initial.timeLabel}</span>
+          <div class="roulette" hidden aria-hidden="true"><div class="wheel"></div></div>
+        </div>
+        <div class="info">
+          <h2 id="dinner-title"><span aria-hidden="true">✳</span>{copy.suggestion}<i></i><small data-count>01 / {String(choices.filter(item => item.totalTime <= 20).length).padStart(2,"0")}</small></h2>
+          <div aria-live="polite" aria-atomic="true" aria-label={copy.suggestion}>
+            <h3 data-dinner-name aria-label={initial.title} style={{"--chars":Math.max(...initial.lines.map(line => line.length)),"--length":initial.title.length}}>{initial.lines.map(line => <span>{line}</span>)}</h3>
+            <p class="facts"><span data-dinner-equipment>{initial.equipmentLabel}</span><span data-dinner-calories>{initial.calories} kcal</span><span data-dinner-cost title={copy.cost}>≈ NT${initial.cost}</span></p>
+          </div>
+          <div class="actions">
+            <a class="button primary recipe-card__link" href={initial.href} data-dinner-link>{copy.cook} <span aria-hidden="true">↗</span></a>
+            <button type="button" data-dinner-another disabled>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 2h6l-3 5z" fill="currentColor"/><path d="M6 4a10 10 0 1 0 12 0M12 12v10m0-10L3 8m9 4 9-4"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+              {copy.another}
+            </button>
+            <a class="week" data-week href={initial.weekly} title={copy.week} aria-label={copy.week}>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="selector">
+          <button class="arrow" type="button" aria-label={copy.previous} data-prev disabled>←</button>
+          <div class="strip" role="group" aria-label={copy.suggestion}>
+            {choices.map(recipe => (
+              <button type="button" data-pick={recipe.slug} aria-label={recipe.title} title={recipe.title} hidden={recipe.totalTime>20} disabled aria-pressed={recipe.slug===initial.slug?"true":"false"}>
+                <img src={import.meta.env.DEV ? recipe.image : recipe.image.replace("/images/recipes/", "/thumbs/")} alt="" width="56" height="56" loading="lazy"/>
+              </button>
+            ))}
+          </div>
+          <button class="arrow" type="button" aria-label={copy.next} data-next disabled>→</button>
+        </div>
+        <a class="explore" href="#dinner-tools">{copy.explore} <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-    <a class="dinner-picker__photo" href={initial.href} data-dinner-photo-link tabindex="-1" aria-hidden="true">
-      <img src={initial.image} alt="" width="800" height="600" fetchpriority="high" decoding="async" data-dinner-image />
-    </a>
-    <div class="dinner-picker__recipe" aria-live="polite" aria-atomic="true" aria-label={copy.suggestion}>
-      <p class="dinner-picker__facts"><span data-dinner-time>{initial.timeLabel}</span><span data-dinner-equipment>{initial.equipmentLabel}</span></p>
-      <h3 data-dinner-name>{initial.title}</h3>
-      <p class="dinner-picker__ingredients"><span>{copy.ingredients}：</span><span data-dinner-ingredients>{initial.ingredientNames.join(" · ")}</span></p>
-    </div>
-    <div class="dinner-picker__actions">
-      <a class="button primary recipe-card__link" href={initial.href} data-dinner-link>{copy.cook} <span aria-hidden="true">↗</span></a>
-      <button class="dinner-picker__another" type="button" data-dinner-another disabled>{copy.another} <span aria-hidden="true">↻</span></button>
-    </div>
+    <form id="dinner-tools" class="container tools" tabindex="-1" data-dinner-controls>
+      <label>{copy.timeLabel}<select name="minutes">
+        {[10,20,30].map(minutes => <option value={minutes} selected={minutes===20}>{minutes} {copy.minutes}</option>)}
+      </select></label>
+      <label>{copy.calories}<select name="calories">
+        <option value="0">{copy.any}</option>
+        {calorieLimits.map(kcal => <option value={kcal}>{kcal} kcal</option>)}
+      </select></label>
+      <label>{copy.cost}<select name="cost">
+        <option value="0">{copy.any}</option>
+        {costLimits.map(cost => <option value={cost}>NT${cost}</option>)}
+      </select></label>
+      <div aria-live="polite">
+        <button type="submit" disabled data-spin={copy.spin} data-single={copy.single}>{copy.spin}</button>
+        <span hidden>{copy.none}</span>
+      </div>
+    </form>
   </aside>
 )}
 
 <script>
-  import { dinnerSelectionStorageKey, pickNextDinner, restoreDinnerSelection } from "../lib/dinner-picker.js";
+  import { scatter, sprite } from "../lib/dinner-art";
+  import { drawDinner, dinnerSelectionStorageKey, filterDinners, pickNextDinner, restoreDinnerSelection } from "../lib/dinner-picker.js";
 
   interface DinnerChoice {
+    pieces: (string | number)[];
+    frame: string;
+    outline: string;
+    plateImage: string;
+    tint: string;
     slug: string;
     title: string;
-    image: string;
+    lines: string[];
     href: string;
+    weekly: string;
+    calories?: number;
+    cost?: number;
     totalTime: number;
     timeLabel: string;
     equipmentLabel: string;
-    ingredientNames: string[];
   }
 
   const picker = document.querySelector<HTMLElement>("[data-dinner-picker]");
   if (picker) {
+    const header = document.querySelector<HTMLElement>(".site-header");
+    const poster = picker.querySelector<HTMLElement>("#dinner-poster")!;
+    if (header) {
+      const updateHeight = () => picker.style.setProperty("--header", header.offsetHeight+"px");
+      updateHeight();
+      new ResizeObserver(updateHeight).observe(header);
+    }
     const choices: DinnerChoice[] = JSON.parse(picker.dataset.choices ?? "[]");
     let budget = 20;
+    let calories = 0;
+    let cost = 0;
+    const matches = () => filterDinners(choices, budget, calories, cost) as DinnerChoice[];
     let currentSlug = pickNextDinner(choices, budget)?.slug;
     function restoreSelection() {
       try {
         const restored = restoreDinnerSelection(sessionStorage.getItem(dinnerSelectionStorageKey), choices);
         if (restored) {
           budget = restored.budget;
+          calories = restored.calories ?? 0;
+          cost = restored.cost ?? 0;
           currentSlug = restored.slug;
         }
       } catch {
@@ -99,45 +185,217 @@ const initial = choices.find((recipe) => recipe.totalTime <= 20) ?? choices[0];
       }
     }
     restoreSelection();
-    const another = picker.querySelector<HTMLButtonElement>("[data-dinner-another]");
-    const buttons = picker.querySelectorAll<HTMLButtonElement>("[data-dinner-budget]");
+    const another = picker.querySelector<HTMLButtonElement>("[data-dinner-another]")!;
+    const form = picker.querySelector<HTMLFormElement>("#dinner-tools")!;
+    const submit = form.querySelector("button")!;
+    const [minutesInput, caloriesInput, costInput] = Array.from(form.querySelectorAll("select"));
+    const arrows = picker.querySelectorAll<HTMLButtonElement>(".arrow");
+    const roulette = picker.querySelector<HTMLElement>(".roulette")!;
+    const wheel = roulette.querySelector<HTMLElement>(".wheel")!;
+    const recipeLinks = poster.querySelectorAll<HTMLAnchorElement>(".actions a");
+    let spinning: Animation | undefined;
 
-    function showRecipe(recipe: DinnerChoice | undefined) {
+    const cards = picker.querySelectorAll<HTMLButtonElement>("[data-pick]");
+    const stage = picker.querySelector<HTMLElement>(".stage")!;
+    const deck = stage.querySelector<HTMLElement>(".deck")!;
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    const flights = stage.querySelectorAll<HTMLElement>(".flight");
+    let firstPaint = true;
+    function launch(pieces: (string | number)[], animate: boolean, delay: number) {
+      const {width,height} = stage.getBoundingClientRect();
+      flights.forEach((part,i) => {
+        const [x,y,,angle,slot] = scatter[i];
+        part.querySelector("i")!.style.background = sprite(pieces[slot]);
+        part.getAnimations().forEach(animation => animation.cancel());
+        if (!animate) return;
+        const dx = (50-x)*width/100;
+        const dy = (55-y)*height/100;
+        const lift = height*Math.min(.15+y/200, .24+i%4*.04);
+        // Sample a ballistic arc from the food surface to the resting position.
+        const frames = Array.from({length:21}, (_,n) => {
+          const t = n / 20;
+          const remaining = 1-t;
+          const top = dy*remaining - 4*lift*t*remaining;
+          return {
+            transform: 'translate('+ dx*remaining +'px,'+top+'px) rotate('+angle*remaining*3+'deg) scale('+(.15+.85*t+.38*Math.sin(Math.PI*t))+')',
+            opacity: Math.min(1,t*6)
+          };
+        });
+        part.animate(frames, {duration:650+i%5*50, delay:delay+i%6*28, fill:"backwards", easing:"cubic-bezier(.18,.55,.31,1)"});
+      });
+    }
+    function showRecipe(recipe: DinnerChoice | undefined, shuffle = false) {
       if (!recipe || !picker) return;
+      spinning?.cancel();
+      spinning = undefined;
+      roulette.hidden = true;
+      stage.classList.remove("spinning");
+      poster.removeAttribute("aria-busy");
+      recipeLinks.forEach(link => link.inert = false);
+      another.removeAttribute("aria-disabled");
+      const eligible = matches();
+      const changed = currentSlug !== recipe.slug;
       currentSlug = recipe.slug;
-      const image = picker.querySelector<HTMLImageElement>("[data-dinner-image]");
-      if (image) image.src = recipe.image;
+      document.body.style.setProperty("--dinner-color",recipe.tint);
+      cards.forEach((card,i) => {
+        card.hidden = !eligible.includes(choices[i]);
+        card.disabled = false;
+        card.setAttribute("aria-pressed", String(choices[i].slug === currentSlug));
+      });
+      const number = (n:number) => String(n).padStart(2,"0");
+      picker.querySelector("[data-count]")!.textContent = number(eligible.indexOf(recipe)+1)+" / "+number(eligible.length);
+      const selected = cards[choices.indexOf(recipe)];
+      const strip = selected.parentElement!;
+      if (strip.scrollWidth > strip.clientWidth) {
+        strip.scrollLeft += selected.getBoundingClientRect().left - strip.getBoundingClientRect().left
+          + (selected.offsetWidth - strip.clientWidth) / 2;
+      }
+      const animate = !motion.matches && (changed || firstPaint || shuffle);
+      firstPaint = false;
+      stage.querySelector("[data-frame]")!.setAttribute("viewBox",recipe.frame);
+      stage.querySelector("[data-outline]")!.setAttribute("d",recipe.outline);
+      stage.querySelector("[data-dinner-image]")!.setAttribute("href",recipe.plateImage);
+      launch(recipe.pieces,animate,shuffle ? 275 : 70);
+      if (animate) {
+        deck.getAnimations().forEach(animation => animation.cancel());
+        deck.animate([
+          {transform:shuffle ? "rotateY(-92deg) rotate(-18deg) scale(.5)" : "rotate(-15deg) scale(.76)",opacity:0},
+          {transform:"rotate(3deg) scale(1.06)",offset:.68},
+          {transform:"rotate(-5deg)"}
+        ], {duration:shuffle ? 640 : 410,easing:"ease-out"});
+        picker.querySelector("h3")?.animate([{opacity:0,translate:"0 12px"},{}],{duration:300});
+      }
       for (const selector of ["[data-dinner-link]", "[data-dinner-photo-link]"]) {
         picker.querySelector<HTMLAnchorElement>(selector)?.setAttribute("href", recipe.href);
       }
+      const title = picker.querySelector<HTMLElement>("[data-dinner-name]")!;
+      picker.querySelector<HTMLAnchorElement>("[data-week]")!.href = recipe.weekly;
+      title.setAttribute("aria-label",recipe.title);
+      title.style.setProperty("--length", String(recipe.title.length));
+      title.style.setProperty("--chars", String(Math.max(...recipe.lines.map(line => line.length))));
+      title.replaceChildren(...recipe.lines.map(line => {
+        const span = document.createElement("span");
+        span.textContent = line;
+        return span;
+      }));
       for (const [selector, value] of [
-        ["[data-dinner-name]", recipe.title],
         ["[data-dinner-time]", recipe.timeLabel],
         ["[data-dinner-equipment]", recipe.equipmentLabel],
-        ["[data-dinner-ingredients]", recipe.ingredientNames.join(" · ")]
+        ["[data-dinner-calories]", recipe.calories ? recipe.calories+" kcal" : ""],
+        ["[data-dinner-cost]", recipe.cost ? "≈ NT$"+recipe.cost : ""]
       ]) {
         const element = picker.querySelector(selector);
         if (element) element.textContent = value;
       }
-      buttons.forEach((button) => button.setAttribute("aria-pressed", String(Number(button.dataset.dinnerBudget) === budget)));
-      if (another) another.disabled = choices.filter((item) => item.totalTime <= budget).length < 2;
+      another.disabled = eligible.length < 2;
+      arrows.forEach(arrow => arrow.disabled = eligible.length < 2);
+      minutesInput.value = String(budget);
+      caloriesInput.value = String(calories);
+      costInput.value = String(cost);
+      preview();
       try {
-        sessionStorage.setItem(dinnerSelectionStorageKey, JSON.stringify({ budget, slug: recipe.slug }));
+        sessionStorage.setItem(dinnerSelectionStorageKey, JSON.stringify({ budget, calories, cost, slug: recipe.slug }));
       } catch {
         // Rendering and navigation do not depend on storage being writable.
       }
     }
 
-    buttons.forEach((button) => {
-      button.disabled = !choices.some((recipe) => recipe.totalTime <= Number(button.dataset.dinnerBudget));
-      button.addEventListener("click", () => {
-        const nextBudget = Number(button.dataset.dinnerBudget);
-        if (nextBudget === budget) return;
-        budget = nextBudget;
-        showRecipe(pickNextDinner(choices, budget));
-      });
+    function preview() {
+      const count = filterDinners(choices, +minutesInput.value, +caloriesInput.value, +costInput.value).length;
+      submit.disabled = !count;
+      submit.hidden = !count;
+      form.querySelector("span")!.hidden = !!count;
+      submit.textContent = count === 1 ? submit.dataset.single! : submit.dataset.spin + " · " + count;
+    }
+
+    function spin() {
+      if (spinning) return;
+      const list = matches();
+      const winner: DinnerChoice = drawDinner(list, budget, currentSlug);
+      if (!winner || list.length < 2 || motion.matches) return showRecipe(winner);
+      const slice = 360 / list.length;
+      const stop = 1080 - list.indexOf(winner) * slice;
+      wheel.style.background = "conic-gradient(from "+(-slice/2)+"deg, "+
+        list.map((item,i) => item.tint+" "+i*slice+"deg "+(i+1)*slice+"deg").join(",")+")";
+      wheel.replaceChildren(...list.map((recipe,i) => {
+        const img = new Image();
+        img.alt = "";
+        img.src = cards[choices.indexOf(recipe)].querySelector("img")!.src;
+        img.style.width = Math.min(35,190/list.length)+"%";
+        const angle = i*slice*Math.PI/180;
+        img.style.left = 50+35*Math.sin(angle)+"%";
+        img.style.top = 50-35*Math.cos(angle)+"%";
+        img.style.rotate = i*slice+"deg";
+        return img;
+      }));
+      roulette.hidden = false;
+      stage.classList.add("spinning");
+      poster.setAttribute("aria-busy","true");
+      recipeLinks.forEach(link => link.inert = true);
+      another.setAttribute("aria-disabled","true");
+      spinning = wheel.animate([
+        {transform:"rotate(0deg) scale(.55)", easing:"cubic-bezier(.16,.58,.26,1)"},
+        {transform:"rotate("+stop+"deg) scale(1)", offset:.9},
+        {transform:"rotate("+stop+"deg) scale(1.03)"}
+      ], {duration:1550, fill:"forwards"});
+      spinning.onfinish = () => showRecipe(winner,true);
+    }
+    form.addEventListener("change",preview);
+    form.addEventListener("submit",event => {
+      event.preventDefault();
+      if (spinning || submit.disabled) return;
+      budget = +minutesInput.value;
+      calories = +caloriesInput.value;
+      cost = +costInput.value;
+      if (location.hash === "#dinner-tools") history.replaceState(history.state, "", "#dinner-poster");
+      poster.focus({preventScroll:true});
+      poster.scrollIntoView({block:"start",behavior:motion.matches ? "instant" : "smooth"});
+      spin();
     });
-    another?.addEventListener("click", () => showRecipe(pickNextDinner(choices, budget, currentSlug)));
+    another.addEventListener("click",spin);
+    cards.forEach((card,i) => card.addEventListener("click", () => {
+      if (!spinning) showRecipe(choices[i]);
+    }));
+    function step(direction:number) {
+      if (spinning) return;
+      const eligible = matches();
+      const position = eligible.findIndex(item => item.slug === currentSlug);
+      showRecipe(eligible[(position + direction + eligible.length) % eligible.length]);
+    }
+    for (const direction of [-1,1]) {
+      const arrow = picker.querySelector<HTMLButtonElement>(direction < 0 ? "[data-prev]" : "[data-next]")!;
+      arrow.disabled = false;
+      arrow.addEventListener("click",() => step(direction));
+    }
+    poster.addEventListener("keydown", event => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      step(event.key === "ArrowLeft" ? -1 : 1);
+      if (document.activeElement?.hasAttribute("data-pick")) {
+        cards[choices.findIndex(item => item.slug === currentSlug)]?.focus();
+      }
+    });
+    stage.addEventListener("pointermove", event => {
+      if (motion.matches || event.pointerType !== "mouse") return;
+      const rect = stage.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      stage.style.setProperty("--dx", x * 28 + "px");
+      stage.style.setProperty("--dy", y * 28 + "px");
+    });
+    stage.addEventListener("pointerleave", () => {
+      stage.style.removeProperty("--dx");
+      stage.style.removeProperty("--dy");
+    });
+    let startX = 0;
+    let swiped = false;
+    stage.addEventListener("pointerdown", e => { startX = e.clientX; swiped = false; });
+    stage.addEventListener("pointerup", e => {
+      if (Math.abs(startX-e.clientX) < 42) return;
+      swiped = true;
+      step(startX > e.clientX ? 1 : -1);
+    });
+    stage.addEventListener("click", e => { if (swiped && e.detail) e.preventDefault(); });
     showRecipe(choices.find((recipe) => recipe.slug === currentSlug));
     window.addEventListener("pageshow", (event) => {
       if (event.persisted) {
@@ -149,33 +407,117 @@ const initial = choices.find((recipe) => recipe.totalTime <= 20) ?? choices[0];
 </script>
 
 <style>
-  .dinner-picker { min-width: 0; border: 1px solid var(--bran-line); border-radius: 8px; background: var(--porcelain); overflow: hidden; box-shadow: var(--shadow-sm); }
-  .dinner-picker__heading { padding: 16px 24px 8px; }
-  .dinner-picker__heading h2 { margin: 0; font-family: var(--font-display); font-size: 1.3rem; line-height: 1.4; }
-  .dinner-picker__heading p { margin: 4px 0 0; color: var(--mushroom); font-size: .85rem; }
-  .dinner-picker__controls { padding: 0 24px 16px; }
-  .dinner-picker__controls > span { display: block; font-size: .8rem; margin-bottom: 8px; }
-  .dinner-picker__budgets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-  .dinner-picker__budgets button { min-height: 44px; padding: 6px; background: transparent; color: var(--scallion-deep); border: 1px solid var(--bran-line); border-radius: 6px; cursor: pointer; font-size: .8rem; }
-  .dinner-picker__budgets button[aria-pressed="true"] { background: var(--scallion-deep); color: white; border-color: var(--scallion-deep); }
-  .dinner-picker__budgets strong { font-family: ui-monospace, monospace; font-size: 1.05rem; }
-  .dinner-picker__photo { display: block; aspect-ratio: 5 / 2; overflow: hidden; background: var(--note); }
-  .dinner-picker__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .dinner-picker__recipe { padding: 16px 24px 0; }
-  .dinner-picker__facts { display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 6px; color: var(--scallion-deep); font-size: .8rem; font-weight: 600; }
-  .dinner-picker__recipe h3 { margin: 0; font-family: var(--font-display); font-size: 1.45rem; line-height: 1.45; }
-  .dinner-picker__ingredients { margin: 8px 0 0; font-size: .85rem; color: var(--mushroom); }
-  .dinner-picker__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 16px 24px 24px; }
-  .dinner-picker__actions .button { gap: 20px; border-radius: 6px; }
-  .dinner-picker__another { border: 0; background: transparent; color: var(--scallion-deep); padding: 10px 0; min-height: 44px; cursor: pointer; font-size: .85rem; text-decoration: underline; text-underline-offset: 4px; }
-  button:focus-visible, a:focus-visible { outline: 2px solid var(--scallion-deep); outline-offset: 3px; }
-  button:disabled { opacity: .5; cursor: default; }
-  [hidden] { display: none; }
-  @media (max-width: 719px) {
-    .dinner-picker__photo { aspect-ratio: 16 / 9; }
-    .dinner-picker__heading { padding: 16px 16px 12px; }
-    .dinner-picker__controls { padding-inline: 16px; }
-    .dinner-picker__recipe { padding-inline: 16px; }
-    .dinner-picker__actions { padding: 16px; }
+  .dinner-picker { color:#282115; --header:57px }
+  .poster,.tools { scroll-margin-top:var(--header); outline:none }
+  .composition {
+    width:min(92%,1640px); margin:auto; display:grid;
+    min-height:calc(100svh - var(--header));
+    grid-template-columns:minmax(0,43fr) minmax(0,57fr);
+    grid-template-rows:1fr auto auto;
+    grid-template-areas:"info stage" "selector selector" "explore explore";
+    padding-block:clamp(16px,3svh,50px) 6px;
   }
+  .tools { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:end; gap:18px; padding-block:30px; border-bottom:1px solid #372b2138 }
+  .tools label { display:grid; gap:7px; font-weight:700; font-size:.92rem }
+  .tools select,.tools button { width:100%; min-height:46px; border-radius:8px; padding:8px 12px; font:inherit; cursor:pointer }
+  .tools select { color:inherit; border:1px solid #372b2199; background:#fffbeb }
+  .tools button { background:#282115; color:#fffaf0; font-weight:700; border-radius:28px }
+  .tools span { display:block; font-weight:700; line-height:1.4; font-size:.94rem }
+  button { cursor:pointer; background:none; color:inherit; font:inherit; border:none; padding:0 }
+  button:disabled,button[aria-disabled=true],a[inert] { opacity:.48; cursor:default }
+  button:focus-visible,a:focus-visible { outline:3px solid #15527b; outline-offset:3px }
+  .tools [hidden],[hidden] { display:none }
+  h2 { margin:0 0 clamp(26px,5svh,62px); display:flex; align-items:center; gap:13px; font:800 1.05rem/1.1 system-ui,sans-serif; letter-spacing:.12em }
+  h2 span { font-size:1.85em }
+  h2 i { width:52px; height:2px; background:currentColor }
+  h2 small { font:700 .92rem ui-monospace,monospace; letter-spacing:.04em }
+  .actions,.facts,.strip { display:flex; align-items:center; flex-wrap:wrap; gap:8px }
+  .info { grid-area:info; align-self:center; padding:16px 0 20px 4%; z-index:1; container-type:inline-size }
+  h3 { margin:0; font:900 min(30cqw,18svh,calc(98cqw / var(--chars)))/1.01 var(--font-display); letter-spacing:-.065em; transform:rotate(-3deg); transform-origin:left; -webkit-text-stroke:.018em; text-wrap:balance; overflow-wrap:anywhere }
+  h3 :global(span) { display:block }
+  h3:lang(en),h3:lang(ko),h3:lang(ja) { font-size:min(14cqw,9svh); line-height:1.04; letter-spacing:-.045em }
+  h3:lang(en) { font-family:Impact,"Arial Black",system-ui,sans-serif; text-transform:uppercase; font-weight:400; font-synthesis:none; letter-spacing:.008em; -webkit-text-stroke:0 }
+  h3:lang(ja) { font-size:min(12.5cqw,8svh) }
+  .facts { margin:clamp(18px,3.2svh,40px) 0 24px; gap:6px 14px; font-weight:600; font-size:clamp(1rem,1.35vw,1.3rem) }
+  .facts span:first-child { border-right:1px solid; padding-right:14px }
+  .actions { gap:12px }
+  .actions>* { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:50px; padding:10px 18px; border-radius:50px; font-size:1rem; font-weight:700; transition:transform .2s }
+  .actions button,.actions .week { border:1.5px solid; background:transparent; color:inherit }
+  .actions a.week { flex:0 0 48px; padding:0 }
+  .actions .button { background:#282115; color:#fffaf0; border-color:#282115; padding-inline:26px }
+  .actions button:active { transform:translateY(3px); box-shadow:none }
+  .stage { grid-area:stage; position:relative; align-self:center; justify-self:center; width:100%; height:clamp(340px,calc(100svh - var(--header) - 184px),min(57vw,960px)); touch-action:pan-y; user-select:none; perspective:1100px }
+  .stage::before { content:""; position:absolute; bottom:0; left:24%; width:54%; height:6%; background:#57260d4a; border-radius:50%; filter:blur(10px) }
+  .deck { position:absolute; inset:17% 3% 2%; transform:rotate(-5deg); filter:drop-shadow(0 13px 9px #4516082b) }
+  .photo,.dish { display:block; width:100%; height:100% }
+  .spinning .deck,.spinning .stamp { visibility:hidden }
+  .spinning .flight { opacity:.45; scale:.68 }
+  .stage { container-type:size }
+  .roulette { position:absolute; inset:5% 0 2%; margin:auto; width:min(95cqw,93cqh); height:min(95cqw,93cqh); filter:drop-shadow(0 12px 8px #68230e36) }
+  .wheel { position:absolute; inset:0; margin:auto; width:100%; max-height:100%; aspect-ratio:1; border-radius:50%; border:6px solid #282115; outline:4px solid #fffbeb }
+  .wheel :global(img) { position:absolute; aspect-ratio:1; object-fit:cover; border-radius:50%; translate:-50% -50%; border:2px solid #fffaf0 }
+  .wheel::after { content:"✳"; position:absolute; inset:0; width:22%; aspect-ratio:1; margin:auto; display:grid; place-items:center; color:#ffda21; background:#282115; border-radius:50%; font-size:clamp(22px,5vw,72px); line-height:1 }
+  .roulette::after { content:""; position:absolute; width:10%; top:-4%; left:45%; aspect-ratio:1; background:#282115; clip-path:polygon(0 0,100% 0,50% 100%) }
+  .flight { position:absolute; aspect-ratio:1; translate:-50% -50%; pointer-events:none }
+  .flight i { display:block; width:100%; height:100%; filter:drop-shadow(1px 5px 3px #68230e26); translate:var(--dx,0px) var(--dy,0px); transition:translate .32s ease-out }
+  .flight:nth-child(odd) i { translate:calc(-1 * var(--dx,0px)) calc(-1 * var(--dy,0px)) }
+  .stamp { position:absolute; display:grid; place-content:center; right:6%; bottom:3%; width:clamp(82px,9vw,145px); aspect-ratio:1; border-radius:50%; background:#9f2712; color:white; outline:1px dashed #ffdeb5; outline-offset:-6px; font:900 clamp(1rem,1.7vw,1.65rem) var(--font-display); transform:rotate(10deg); pointer-events:none }
+  .selector { grid-area:selector; display:flex; min-width:0; align-items:center; justify-content:center; gap:clamp(8px,2vw,26px); margin-top:6px }
+  .arrow { flex:none; width:48px; height:48px; border:2px solid; border-radius:50%; font:normal 1.65rem/1 system-ui }
+  .arrow:hover { color:white; border-color:#282115; background:#282115 }
+  .explore { grid-area:explore; justify-self:center; display:flex; align-items:center; min-height:44px; gap:9px; text-decoration:none; font-size:.89rem; font-weight:700 }
+  .explore span { font-size:1.3em }
+  .explore:hover { text-decoration:underline }
+  .strip { flex-wrap:nowrap; min-width:0; overflow:auto; gap:14px; scrollbar-width:none; padding:13px 7px 6px }
+  .strip button { flex:none; border-radius:50%; transition:transform .24s cubic-bezier(.2,.86,.31,1.2) }
+  .strip img { object-fit:cover; width:54px; height:54px; border-radius:50%; border:3px solid #fff9e8; display:block }
+  .strip [aria-pressed=true] { outline:2px solid; transform:translateY(-5px) scale(1.08) }
+  @media(hover:hover) {
+    .strip button:hover,.actions>*:hover { transform:translateY(-5px) }
+    .tools button:hover { background:#174c36 }
+  }
+  @media(max-width:900px) {
+    .tools { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    .actions>* { padding-inline:10px; font-size:.92rem }
+  }
+  @media(max-width:719px), (max-aspect-ratio:4/5) {
+    .composition { padding-top:12px; grid-template-columns:minmax(0,1fr); grid-template-areas:"stage" "info" "selector" "explore"; grid-template-rows:1fr auto auto auto }
+    .tools { gap:12px; padding-block:20px }
+    .tools label { font-size:.85rem }
+    .stage { width:min(100%,67svh); height:100%; min-height:clamp(185px,53vw,360px); max-height:75vw; margin:auto }
+    .stamp { right:5%; width:clamp(60px,17vw,96px); font-size:clamp(.8rem,3.3vw,1.15rem) }
+    .info { padding:12px 0 0; text-align:center }
+    h2 { font-size:.8rem; gap:8px; margin:0 0 12px; justify-content:center }
+    h2 small { font-size:.78rem }
+    h2 i { width:30px }
+    h3 { font-size:min(16svh,calc(99cqw / var(--length)),19vw); transform:rotate(-2deg); transform-origin:center }
+    h3 :global(span) { display:inline }
+    h3:lang(en),h3:lang(ko),h3:lang(ja) { font-size:min(9.4cqw,5.7svh) }
+    .facts { justify-content:center; margin:14px 0 16px; font-size:.9rem; gap:4px 8px }
+    .actions { gap:8px; align-items:stretch; justify-content:center }
+    .actions>*,.actions .button { flex:1; max-width:210px; padding:8px 4px; min-height:46px; font-size:.9rem; gap:4px }
+    .strip { gap:10px }
+    .strip img { width:45px; height:45px }
+    .arrow { width:40px; height:40px; font-size:1.4rem }
+    .explore { font-size:.81rem }
+  }
+  @media(max-width:719px) and (max-height:690px) {
+    .composition { padding-block:6px 0 }
+    .info { padding-top:6px }
+    .stage { min-height:155px }
+    h2 { margin-bottom:7px }
+    .facts { margin:7px 0 9px }
+    .selector { margin-top:0 }
+    .strip { padding-block:9px 4px }
+    .explore { min-height:38px }
+  }
+  @media(min-width:720px) and (max-height:670px) {
+    .composition { padding-block:6px 0 }
+    .info { padding-block:6px }
+    h2 { margin-bottom:18px }
+    .facts { margin-block:12px 16px }
+    h3 { font-size:min(30cqw,16svh,calc(98cqw / var(--chars))) }
+    h3:lang(en),h3:lang(ko),h3:lang(ja) { font-size:min(12cqw,7svh) }
+  }
+  @media(prefers-reduced-motion:reduce) { .dinner-picker,.dinner-picker * { animation:none; transition:none } }
 </style>

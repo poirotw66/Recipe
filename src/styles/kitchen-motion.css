@@ -1,0 +1,32 @@
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: kitchen-out .16s ease-in both; }
+  ::view-transition-new(root) { animation: kitchen-in .28s ease-out both; }
+  .button, .chip, .start, .recipe-heart, .nav-toggle, .recipe-card__link img {
+    transition: transform .25s cubic-bezier(.2,.7,.25,1.4), background-color .2s, box-shadow .2s;
+  }
+  @media (hover:hover) {
+    :is(.button,.chip,.start,.recipe-heart):hover { transform:translateY(-2px) rotate(-1deg); }
+  }
+  :is(.button,.chip,.start,.recipe-heart,.nav-toggle):active { transform:scale(.94); }
+  .recipe-heart[aria-pressed=true] svg { animation: kitchen-pop .45s ease-out; }
+  .library-toast:not([hidden]), .fridge-result-card, .chip-active { animation:kitchen-in .27s ease-out; }
+  .recipe-image:has(img) { position:relative; isolation:isolate; }
+  .recipe-image:has(img)::before {
+    content:""; position:absolute; inset:0; z-index:-1;
+    background:linear-gradient(110deg,#f6e9d4 30%,#fff9eb 50%,#f6e9d4 70%) 100% 0 / 250% 100%;
+    animation:kitchen-load 1.25s ease-in-out 3;
+  }
+}
+@keyframes kitchen-load { to { background-position:0% 0; } }
+@keyframes kitchen-pop {
+  35% { transform:scale(1.5) rotate(-15deg); }
+  65% { transform:scale(.9) rotate(8deg); }
+}
+@keyframes kitchen-in { from { opacity:0; translate:0 10px; } }
+@keyframes kitchen-out { to { opacity:0; translate:0 -6px; } }
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within { scroll-behavior:auto; }
+  .recipe-card, .button, .chip, .recipe-heart, [data-stage], [data-pot] { transition:none; }
+  .recipe-card:hover { transform:none; }
+}

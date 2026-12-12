@@ -51,7 +51,7 @@ steps:
 - "Heat 1 tbsp olive oil in a skillet over medium heat; pan-fry tofu in a single layer 1.5–2 minutes per side until lightly golden; set aside."
 - "Add 0.5 tbsp olive oil to the same pan; lay chicken in a single layer and sear over medium heat 2 minutes until the surface turns white and the bottom is lightly charred."
 - Flip and cook 1–2 minutes more; return tofu and stir-fry over high heat 1 minute to release the garlic aroma.
-- Serve when the center shows no pink and tofu is hot through; adjust salt to taste.
+- "Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C. Once tofu is hot throughout, taste and add a little salt if needed."
 tips:
 - Keep chicken cubes moderate size for even doneness.
 

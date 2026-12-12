@@ -14,6 +14,7 @@ const document = {
   addEventListener(type, listener) { if (type === "click") click = listener; }
 };
 class Link extends URL {
+  get searchParams() { return undefined; } // HTMLAnchorElement only exposes search.
   closest(selector) {
     if (selector === "a[href]") return this;
     if (selector === "[data-fridge-results]" && this.inResults) return this;

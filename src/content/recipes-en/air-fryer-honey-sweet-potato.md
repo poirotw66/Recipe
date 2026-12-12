@@ -49,8 +49,8 @@ steps:
 - Toss with olive oil (1 tsp) and a pinch of salt; rest 2 minutes.
 - Preheat air fryer to 180°C for 3 minutes. Spread in one layer.
 - Air-fry at 180°C for 10 minutes, shaking or flipping once.
-- Brush honey (1 tbsp) evenly over cubes; return to basket.
-- Air-fry at 200°C for 6–8 minutes until caramelized and a skewer pierces easily; rest 1 minute before serving.
+- "Test the largest cube with a skewer. If firm, keep cooking at 180°C until tender. Brush lightly with 1 tbsp honey and cook at 180°C for 1–2 minutes until glossy and lightly browned."
+- "A skewer should slide through the fluffy center. Let the glaze set for 1 minute before serving."
 storage: Best fresh; refrigerate up to 2 days; reheat at 160°C for 4 minutes.
 faqs:
 - question: Can I use potato?

@@ -34,10 +34,7 @@ steps:
   - Add clams 200 g, cover, and steam over high heat 2 minutes until shells
     open. Uncover, add 6 shrimp, and stir-fry quickly until pink and curled
     (about 1 minute).
-  - Pour in 400 ml broth and 1 tbsp soy sauce. Bring to a boil over high heat,
-    then reduce to medium-low. Season with 1/4 tsp salt and simmer 5–8 minutes
-    until the broth is sweet and all clams have opened; discard any that remain
-    closed.
+  - "Add 400 ml broth and 1 tbsp soy sauce. Bring to a boil on high and boil for 3–5 minutes after the clams open. Discard any unopened clams. When shrimp are opaque throughout, add ¼ tsp salt."
   - Lower the heat. Scoop 1 pack soft tofu in large chunks into the center of
     the pot. Gently push along the edge with a spoon so broth flows over the
     tofu without vigorous stirring (simmer 2 more minutes until piping hot).

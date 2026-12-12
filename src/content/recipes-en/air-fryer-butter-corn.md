@@ -45,13 +45,13 @@ seasonings:
   unit: ''
 intro: Sweet corn tastes best; butter spreads evenly when the cob is still hot.
 steps:
-- Peel away outer husks, leaving the innermost 1–2 layers. Rinse, drain, and pat dry with paper towels. Halve if too long for the basket.
-- Soften butter (15 g) at room temperature; mix with a pinch of salt and black pepper into a spread. Brush evenly over kernels and into leaf gaps; rest 2 minutes so seasoning adheres.
+- "Remove husk and silk from 1 ear of corn. Rinse and pat dry. Cut in half if needed to fit the basket."
+- "Mix 15 g softened butter with a little salt and pepper. Brush half onto the kernels and reserve half for finishing."
 - Preheat air fryer to 180°C for 3 minutes.
 - Place corn in the basket in a single layer—do not stack. If using two halves side by side, leave a gap in the middle for hot air to circulate.
 - Air-fry at 180°C for 8 minutes; open the basket and flip or rotate the corn once for even browning.
 - Air-fry 4–5 minutes more until kernels are plump and lightly charred; a skewer should pierce through easily.
-- Peel away outer leaves (or serve in sections with leaves). Sprinkle a little more salt and black pepper while hot; serve immediately.
+- "Lift corn onto a plate with tongs. Rotate while hot and spread the remaining butter between the kernels."
 storage: Best fresh; reheated corn turns firm.
 faqs:
 - question: Frozen corn?

@@ -3,9 +3,14 @@ import { adsenseReady } from "../lib/site";
 import AdSlot from "./AdSlot.astro";
 import RecipeCredit from "./RecipeCredit.astro";
 import RecipeCard from "./RecipeCard.astro";
-import RecipeImage from "./RecipeImage.astro";
+import RecipePoster from "../components/RecipePoster.astro";
+import { recipeArt } from "../lib/recipe-art";
+import StepCard from "../components/StepCard.astro";
+import { storyboard } from "../lib/step-art";
+import CookingMode from "./CookingMode.astro";
+import PortionPicker from "./PortionPicker.astro";
 import { localePath, t, type Locale } from "../lib/i18n";
-import type { LocalizedRecipeEntry } from "../lib/recipe-locale";
+import { getLocalizedRecipe, type LocalizedRecipeEntry } from "../lib/recipe-locale";
 import { getIngredientByName } from "../lib/taxonomy";
 
 interface Props {
@@ -15,6 +20,9 @@ interface Props {
 }
 
 const { recipe, locale, relatedRecipes } = Astro.props;
+const art = recipeArt(recipe);
+const original = await getLocalizedRecipe(recipe.slug, "zh-TW");
+const frames = storyboard(recipe.data.steps, [...art.rows, ...art.pieces], locale, recipe.slug, original?.data.steps);
 const references = recipe.data.references ?? [];
 const primaryIngredients = recipe.data.ingredients.slice(0, 4);
 const ingredientQuery = primaryIngredients.map((item) => item.name).join(",");
@@ -32,12 +40,7 @@ const homePath = localePath(locale, "/");
       <span>{recipe.data.title}</span>
     </nav>
 
-    <section class="recipe-hero">
-      <div>
-        <p class="eyebrow">{recipe.data.category}</p>
-        <h1 class="page-title">{recipe.data.title}</h1>
-        <p class="page-copy">{recipe.data.description}</p>
-
+    <RecipePoster recipe={recipe} art={art} locale={locale}>
         <div class="recipe-key-facts" aria-label={t(locale, "recipe.factsAria")}>
           <span class="chip chip-emphasis">
             {t(locale, "recipe.totalTime")} {recipe.data.totalTime} {t(locale, "recipe.minutes")}
@@ -55,14 +58,17 @@ const homePath = localePath(locale, "/");
             )
           }
         </div>
-
+      </RecipePoster>
+      <div class="recipe-overview">
+        <p class="page-copy">{recipe.data.description}</p>
         <div class="chip-row recipe-detail-tags">
           {recipe.data.equipment.map((item) => <span class="chip note">{item}</span>)}
           {recipe.data.scenarios.map((item) => <span class="chip">{item}</span>)}
         </div>
 
         <div class="section-links">
-          <a class="button" href={recipesPath}>{t(locale, "recipe.backToList")}</a>
+          <a class="button" rel="nofollow" href={localePath(locale, "/weekly-menu")+"?recipe="+recipe.slug}>{({en:"Add to weekly menu",ja:"週間献立に追加",ko:"주간 식단에 추가","zh-TW":"排進一週菜單"})[locale]}</a>
+          <a class="button note" href={recipesPath}>{t(locale, "recipe.backToList")}</a>
           {
             locale === "zh-TW" && (
               <a
@@ -76,11 +82,6 @@ const homePath = localePath(locale, "/");
           }
         </div>
       </div>
-
-      <div class="card recipe-hero__image">
-        <RecipeImage src={recipe.data.coverImage} alt={recipe.data.title} large />
-      </div>
-    </section>
 
     <section class="section section-compact">
       <div class="article recipe-intro">
@@ -114,22 +115,21 @@ const homePath = localePath(locale, "/");
 
     <section class="section section-compact">
       <div class="recipe-content-grid">
-        <aside class="recipe-aside">
+        <aside class="recipe-aside" id="ingredients">
+          <PortionPicker servings={recipe.data.servings} baking={false} hasEgg={false} locale={locale} />
           <article class="card">
             <div class="card-body">
               <p class="eyebrow">{t(locale, "recipe.ingredientsEyebrow")}</p>
               <h2>{t(locale, "recipe.ingredientsTitle")}</h2>
               <ul class="detail-list">
-                {recipe.data.ingredients.map((item) => (
+                {recipe.data.ingredients.map((item, index) => (
                   <li class={item.isCore ? "core-ingredient" : ""}>
                     <span>
+                        {art.rows[index] && <img class="food-icon" src={"/pantry/"+art.rows[index]+".webp"} alt="" width="42" height="42" loading="lazy"/>}
                       {item.name}
                       {item.isCore && <span class="badge-core">{t(locale, "recipe.core")}</span>}
                     </span>
-                    <strong>
-                      {item.amount}
-                      {item.unit}
-                    </strong>
+                    <strong data-name={item.name} data-amount={item.amount} data-unit={item.unit}>{item.amount}{item.unit}</strong>
                   </li>
                 ))}
               </ul>
@@ -141,13 +141,13 @@ const homePath = localePath(locale, "/");
               <p class="eyebrow">{t(locale, "recipe.seasoningsEyebrow")}</p>
               <h2>{t(locale, "recipe.seasoningsTitle")}</h2>
               <ul class="detail-list">
-                {recipe.data.seasonings.map((item) => (
+                {recipe.data.seasonings.map((item, index) => (
                   <li>
-                    <span>{item.name}</span>
-                    <strong>
-                      {item.amount}
-                      {item.unit}
-                    </strong>
+                    <span>
+                      {art.seasonings[index] && <img class="food-icon" src={"/pantry/"+art.seasonings[index]+".webp"} alt="" width="42" height="42" loading="lazy"/>}
+                      {item.name}
+                    </span>
+                    <strong data-name={item.name} data-amount={item.amount} data-unit={item.unit}>{item.amount}{item.unit}</strong>
                   </li>
                 ))}
               </ul>
@@ -156,7 +156,7 @@ const homePath = localePath(locale, "/");
         </aside>
 
         <div class="recipe-main">
-          <article class="card">
+          <article class="card" id="method">
             <div class="card-body">
               <p class="eyebrow">{t(locale, "recipe.stepsEyebrow")}</p>
               <h2>{t(locale, "recipe.stepsTitle")}</h2>
@@ -164,11 +164,16 @@ const homePath = localePath(locale, "/");
                 {t(locale, "recipe.prep")} {recipe.data.prepTime} {t(locale, "recipe.minutes")} · {t(locale, "recipe.cook")}{" "}
                 {recipe.data.cookTime} {t(locale, "recipe.minutes")}
               </p>
+              <CookingMode title={recipe.data.title} servings={recipe.data.servings} locale={locale}/>
+              <form class="cook-progress">
               <ol class="steps-list steps-list--numbered">
                 {recipe.data.steps.map((step, index) => (
-                  <li id={`step-${index + 1}`}>{step}</li>
+                  <li id={`step-${index + 1}`}>
+                    <StepCard frame={frames[index]} text={step} index={index} locale={locale} cover={recipe.data.coverImage} />
+                  </li>
                 ))}
               </ol>
+              </form>
             </div>
           </article>
 
@@ -255,3 +260,9 @@ const homePath = localePath(locale, "/");
     )}
   </div>
 </section>
+
+<style>
+  #ingredients,#method { scroll-margin-top:7rem }
+  .cook-progress label { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; cursor:pointer; min-height:44px }
+  .cook-progress input { flex:none; width:22px; height:22px; accent-color:var(--scallion-deep) }
+</style>

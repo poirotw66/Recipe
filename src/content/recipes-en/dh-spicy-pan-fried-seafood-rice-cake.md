@@ -29,16 +29,11 @@ steps:
   and rinse clams 200 g; shred onion ½.'
 - In a small bowl, mix gochujang 1.5 Tbsp, gochugaru 1 Tbsp, sugar 1 tsp, and minced garlic 1 Tbsp into a spicy
   stir-fry sauce; set aside.
-- Preheat a skillet over medium heat with 1 Tbsp neutral oil; stir-fry onion and minced garlic 1 Tbsp 1 minute until
-  translucent and fragrant.
-- Add squid, shrimp, and clams; stir-fry over high heat 2 minutes until shrimp turn pink and clams open (discard
-  any that stay closed).
-- Add drained rice cakes and the prepared spicy sauce; stir-fry over high heat 1 minute until the rice cakes are
-  evenly coated.
-- Pour in water 100 ml, cover, and simmer over medium heat 5 minutes, stirring to prevent sticking so the rice cakes
-  absorb the sauce.
-- Uncover and reduce over high heat 1–2 minutes until the sauce is thick and clings to the rice cakes and seafood.
-  Top with 1 tsp sesame seeds or scallions and serve hot.
+- "Boil water below a steaming rack in a pot. Steam the clams on a heatproof plate, covered, for 4–9 minutes in full steam. Remove cooked, open clams and discard closed ones."
+- "Heat 1 tbsp neutral oil over medium in a skillet. Cook onion until translucent, then stir in rice cakes and the prepared sauce."
+- "Add 100 ml water, cover and simmer 5 minutes, turning rice cakes occasionally. Press one to check. If firm inside, add a little water and simmer longer."
+- "Once the rice cakes soften, add shrimp and squid. Stir until the shrimp turn pearly white and squid is cooked through."
+- "Return clams and heat through. When the sauce coats the rice cakes, turn off the heat and sprinkle with 1 tsp sesame seeds."
 tips:
 - Soak firm refrigerated rice cakes until pliable and drain well; stir occasionally while covered to prevent sticking.
   Follow the package for frozen rice cakes.

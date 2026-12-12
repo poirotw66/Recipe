@@ -58,11 +58,11 @@ intro: Pat shrimp completely dry before marinating—air-fry time is short; too 
 steps:
 - Rinse shrimp (200 g) under running water; devein if needed; pat thoroughly dry with paper towels. Mince garlic (4 cloves).
 - In a bowl, mix olive oil (1 tbsp), soy sauce (1 tsp), lemon juice (1 tsp), salt, black pepper, and garlic into a marinade.
-- Toss shrimp with the marinade until evenly coated; rest 8 minutes to absorb flavor.
+- "Toss shrimp with marinade, cover and refrigerate for 8 minutes. Drain before placing in the basket. Discard used marinade."
 - Preheat air fryer to 190°C for 3 minutes.
 - Arrange shrimp in the basket in one layer, separated—not stacked—so each shrimp heats evenly.
-- Air-fry at 190°C for 4 minutes; open, flip, then air-fry 3 minutes more until shells turn pink-orange and bodies curl.
-- Flesh should be opaque and springy. Squeeze a little more lemon juice if desired and serve immediately while hot.
+- "Air-fry at 190°C for 4 minutes and flip. Allow about 3 more minutes for larger shrimp, checking smaller ones earlier."
+- "Check for pearly white, opaque flesh at the thickest point. If translucent, keep cooking and recheck. Plate with clean utensils."
 storage: Best fresh; reheated shrimp turn tough overnight.
 faqs:
 - question: Can I use frozen shrimp?

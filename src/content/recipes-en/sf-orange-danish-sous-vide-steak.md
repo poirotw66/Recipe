@@ -23,12 +23,12 @@ tags:
   - Brunch
 intro: "This plate uses fully cooked, ready-to-eat sous-vide steak; follow the package for storage and reheating. Reheat the steak according to its package; cook the eggs close to serving, then plate with the warmed Danish and potatoes."
 steps:
-  - "Arrange 2 orange Danish pastries on a baking sheet and warm at 350°F (180°C) for 3–5 minutes; follow the package if it gives different directions. Put 2 tbsp honey mustard in a small bowl."
+  - "Preheat oven to 180°C. Reheat 250 g cooked potatoes in 1 tsp olive oil over medium heat, turning until golden and hot throughout. Refrigerated leftovers should reach 74°C inside."
   - "Heat the 220 g fully cooked, ready-to-eat sous-vide steak according to its package. If the package permits pan finishing, pat the surface dry and briefly sear in a hot skillet with 1/2 tbsp olive oil until browned on both sides; slice and keep warm."
-  - "In another skillet, heat 250 g pan-fried potatoes over medium heat until hot and golden. Keep warm."
-  - "Use the remaining olive oil in a skillet to fry 2 eggs, covered, until both whites and yolks are set. For runny yolks, use pasteurized eggs."
+  - "Remove the potatoes. Pat the steak dry and quickly sear both sides with 1 tsp olive oil only if the package permits. Otherwise skip this oil."
+  - "Warm 2 orange Danish pastries in the oven for 3–5 minutes as directed. Meanwhile cover and fry 2 eggs in 1 tsp olive oil over low until whites and yolks set."
   - "Arrange the Danish, steak, potatoes, and fried eggs in separate sections on a large plate."
-  - "Season the eggs with 1/3 tsp sea salt and 1/4 tsp black pepper. Spoon the honey mustard over the steak and eggs, then serve."
+  - "Divide ⅛ tsp sea salt and ¼ tsp black pepper between both eggs. Serve the meat with 2 tbsp honey mustard split between two dishes."
 tips:
   - The sous-vide steak is already cooked; browning is only a finishing step. For a better sear, pat the surface dry and use a hot pan briefly so the center does not overcook. Follow the package for storage and heating.
   - Cook ordinary eggs until both white and yolk are firm. Use pasteurized eggs if serving them runny, and keep the pastry separate until assembly.
@@ -66,7 +66,7 @@ seasonings:
     amount: "1"
     unit: tbsp
   - name: sea salt
-    amount: 1/3
+    amount: '1/8'
     unit: tsp
   - name: cracked black pepper
     amount: 1/4

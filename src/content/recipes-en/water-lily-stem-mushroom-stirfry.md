@@ -1,7 +1,7 @@
 ---
-title: Water Dropwort and Mushroom Stir-Fry
+title: Water Lily Stems and Mushroom Stir-Fry
 recipeId: water-lily-stem-mushroom-stirfry
-description: Two crisp textures—water dropwort and mushrooms—for bento sides or light dinner.
+description: Two crisp textures—water lily stems and mushrooms—for bento sides or light dinner.
 coverImage: /images/recipes/water-lily-stem-mushroom-stirfry.webp
 servings: 1
 prepTime: 6
@@ -21,13 +21,13 @@ equipment:
 tags:
 - Bento
 - Lighter meals
-intro: Cook mushrooms partway first, then water dropwort—both stay snappy.
+intro: Cook mushrooms partway first, then water lily stems—both stay snappy.
 steps:
-- Rinse 180 g water dropwort and cut into about 5 cm lengths; drain well. Slice or tear 100 g mushrooms into thin pieces. Peel and mince 2 garlic cloves.
+- Rinse 180 g water lily stems and cut into about 5 cm lengths; drain well. Slice or tear 100 g mushrooms into thin pieces. Peel and mince 2 garlic cloves.
 - Heat a skillet over medium. Add 1 tbsp olive oil. When hot, lay mushrooms in a single layer.
 - Cook mushrooms over medium about 2 minutes until they release a little moisture and edges soften slightly.
 - Add minced garlic; over high heat, sauté about 20 seconds until fragrant.
-- Add water dropwort; stir-fry over high heat 1 minute, tossing so both ingredients heat evenly.
+- Add water lily stems; stir-fry over high heat 1 minute, tossing so both ingredients heat evenly.
 - Add 1/4 tsp salt and a pinch of white pepper; toss quickly.
 - Taste and serve immediately.
 tips:
@@ -52,7 +52,7 @@ featured: false
 publishedAt: "2026-06-03"
 updatedAt: "2026-12-12"
 ingredients:
-- name: Water dropwort
+- name: Water lily stems
   amount: "180"
   unit: g
   isCore: true

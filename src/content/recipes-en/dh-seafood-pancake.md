@@ -24,19 +24,14 @@ tags:
 intro: This two-serving home recipe for Seafood Pancake uses common ingredients, clear steps, and standard cookware.
   Adjust the seasoning to taste.
 steps:
-- 'Prep: Clean squid 150 g, remove innards, and cut into rings; peel shrimp 6, leave tails on, and devein; cut scallion
-  1 into thin segments. Pat seafood dry with paper towels.'
-- In a large bowl, mix all-purpose flour 150 g, egg 1, salt pinch, and cold water 120 ml into a slightly thick,
-  lump-free batter; rest 10 minutes so the flour hydrates.
+- "Chop 1 scallion. On a separate board clean and dice 150 g squid. Peel, tail and devein 6 shrimp, dice, pat dry and refrigerate."
+- "Mix 150 g all-purpose flour, 1 egg, ¼ tsp salt and 120 ml cold water until no dry flour remains. Rest 10 minutes."
 - Fold seafood and scallion into the batter and gently mix until evenly coated (seafood must be well drained so
   the batter does not thin).
-- Preheat a 26 cm skillet over medium heat for 2 minutes; add toasted sesame oil 1 Tbsp and swirl to coat. When
-  ripples appear in the oil, the pan is hot enough.
-- Pour in all the batter and spread from the center outward with a spatula into a round pancake. Pan-fry over medium
-  heat 3–4 minutes until the bottom is golden and set and the edges lift slightly.
-- Carefully flip and cook 3 minutes more; press lightly so the center cooks through. When shrimp turn pink and squid
-  curl, doneness is right—both sides golden and crisp, then remove.
-- Cut into pieces and serve hot with soy-vinegar dipping sauce or Korean dipping sauce.
+- "Preheat a 26 cm skillet over medium. Coat with half of the 1 tbsp sesame oil."
+- "Spread half the batter into a thin pancake, distributing seafood evenly. Cook over medium for 3–4 minutes until the edges curl and the base slides easily."
+- "Flip and cook about 3 minutes. Check that the center is set at 71°C, shrimp are pearly white and squid is cooked through. Lower heat and cook longer if needed."
+- "Repeat with the remaining oil and batter. Keep pancakes separate, cut and serve."
 tips:
 - Pat the seafood very dry before folding it into the batter; steady medium heat helps the pancake brown instead
   of steaming.
@@ -83,8 +78,8 @@ seasonings:
   amount: '1'
   unit: pc
 - name: salt
-  amount: '0.25'
-  unit: pinch
+  amount: '1/4'
+  unit: tsp
 - name: toasted sesame oil
   amount: '1'
   unit: tbsp

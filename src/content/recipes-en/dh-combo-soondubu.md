@@ -34,10 +34,7 @@ steps:
     fragrant and the oil turns red (about 1 minute; do not scorch).
   - Add beef slices 120 g and stir-fry over high heat until the surface changes
     color and no red juices run (about 2–3 minutes) to lock in meat juices.
-  - Pour in 400 ml broth and 1 tbsp soy sauce. Bring to a boil over high heat,
-    then reduce to medium-low. Add 6 shrimp and clams 200 g, cover, and simmer
-    5–8 minutes until seafood is fully cooked and clams open (discard any that
-    remain closed).
+  - "Boil 400 ml broth and 1 tbsp soy sauce on high. Add 200 g clams and boil 3–5 minutes after they open. Discard unopened clams. Add 6 shrimp and cook until opaque and beef is cooked through."
   - Lower the heat. Scoop 1 pack soft tofu in large chunks into the center of
     the pot. Gently push along the edge so broth flows over the tofu without
     vigorous stirring (simmer 2 more minutes until piping hot).

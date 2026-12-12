@@ -1,0 +1,97 @@
+---
+import type { storyboard } from "../lib/step-art";
+import type { Locale } from "../lib/i18n";
+import { cooking } from "../i18n/cooking";
+
+interface Props {
+  frame: ReturnType<typeof storyboard>[number];
+  text: string; index:number; locale:Locale; cover:string;
+}
+const {frame, text, index, locale, cover} = Astro.props;
+const c = cooking[locale];
+const n = index+1;
+const position = (frame.position%4)*100/3 + "% " + Math.floor(frame.position/4)*100/3 + "%";
+const cues = /(\d+(?:\.\d+)?(?:\s*[–—~～-]\s*\d+)?\s*(?:°[CF]|℃|分鐘|分間|分(?!量|鐘|之|裝|熟|份)|秒|小時|小时|時間|시간|분|초|minutes?\b|seconds?\b|hours?\b)|火調中小|中大火|中小火|中高火|小火|中火|大火|微火|關火|完全凝固|邊緣微焦|明顯出汁|變透明|收乾|金黃|冒泡|微滾|沸騰|中弱火|中強火|強火|弱火|중약불|중강불|중불|약불|강불|\b(?:medium(?:-high|-low)?|low|high) heat\b|\bgolden brown\b)/gi;
+---
+<button class="step-open" type="button" aria-haspopup="dialog" aria-label={c.open+" · "+c.step+" "+n+" · "+frame.title} disabled>
+  <span class="step-scene" data-tool={frame.tool} style={{"--tone":frame.tint,"--pos":position}}>
+    <span class="step-copy">
+      <small>{c.step} {String(n).padStart(2,"0")}</small>
+      <strong>{frame.title}</strong>
+    </span>
+    {frame.picture ?
+      <img class="story-frame" src={frame.picture} width="320" height="320" alt="" loading="lazy" decoding="async"/> :
+      <span class="step-art" aria-hidden="true">
+      {frame.tool === "serve" ?
+        <img class="finished" src={cover} width="130" height="100" loading="lazy" alt=""/> :
+        <i class="utensil"></i>}
+      {frame.ingredients.map(slug=><img class="piece" src={"/pantry/"+slug+".webp"} alt="" width="62" height="62" loading="lazy"/>)}
+      </span>}
+  </span>
+</button>
+<label class="step-text">
+  <span>{text.split(cues).map((part,i) => i%2 ? <mark>{part}</mark> : part)}</span>
+  <input type="checkbox" aria-label={locale==="zh-TW"?"完成第 "+n+" 步":c.check+" "+n}/>
+</label>
+
+<style is:global>
+  .cook-progress .steps-list--numbered { margin:15px 0; container-type:inline-size }
+  .cook-progress .steps-list--numbered li {
+    display:grid; grid-template-columns:minmax(0,1fr); gap:10px; margin:0 0 26px; border:0; padding:0; scroll-margin-top:7rem;
+  }
+  .cook-progress .steps-list--numbered li::before { display:none }
+  .step-open { border:0; padding:0; color:inherit; background:none; text-align:left; border-radius:15px; cursor:pointer }
+  .step-open:disabled { cursor:default; opacity:1 }
+  .step-scene { display:grid; grid-template-columns:1fr 43%; align-items:center; position:relative; isolation:isolate;
+    background:var(--tone); border-radius:15px; overflow:hidden; min-height:116px; color:#352116 }
+  .step-copy { padding:15px 0 18px clamp(14px,4%,26px); display:grid; gap:8px; z-index:1 }
+  .step-copy small { font:800 .8rem var(--font-ui); letter-spacing:.07em; text-transform:uppercase }
+  .step-copy strong { font:900 clamp(1.2rem,5.6cqi,2rem)/1.2 var(--font-display); letter-spacing:-.03em;
+    text-wrap:balance; overflow-wrap:anywhere; transform:rotate(-3deg); transform-origin:left }
+  .step-open:enabled small::after { content:" ↗"; font-size:1rem }
+  .step-scene:has(.story-frame) { grid-template-columns:46% 54%; padding:5px 0 }
+  .story-frame { justify-self:center; object-fit:contain; width:95%; height:clamp(140px,39cqi,206px);
+    filter:drop-shadow(0 8px 5px #58290029); transform-origin:center bottom }
+  .cook-mode .step-scene:has(.story-frame) { grid-template-columns:40% 60% }
+  .cook-mode .story-frame { height:clamp(145px,25dvh,246px) }
+  .cook-mode .step-scene:has(.story-frame) strong { font-size:clamp(1.1rem,5cqi,1.8rem) }
+  @media (max-height:600px) { .cook-mode .story-frame { height:110px } }
+  @media (prefers-reduced-motion:no-preference) {
+    .step-open:is(:hover,:focus-visible) .story-frame { transform:scale(1.05) rotate(-3deg) }
+    .story-frame { transition:transform .27s ease-out }
+    .cook-mode .story-frame { animation:story-enter .45s cubic-bezier(.2,.78,.24,1.14) both }
+  }
+  @keyframes story-enter { from { opacity:0; transform:translateY(10px) rotate(6deg) scale(.85) } }
+  .step-art { position:relative; width:100%; max-width:220px; height:clamp(116px,27cqi,146px); justify-self:center }
+  .step-art .utensil, .step-art .finished { position:absolute; height:96%; width:auto; aspect-ratio:1; top:2%; left:50%; translate:-50% 0; rotate:-5deg }
+  .step-art .utensil { background:url(/step-tools.webp) var(--pos) / 400% 400% no-repeat }
+  .step-art .finished { border-radius:50%; height:76%; width:78%; object-fit:cover; top:12%; box-shadow:0 8px 12px #64310d33; border:3px solid #fffaed }
+  .step-art .piece { position:absolute; width:34%; max-width:72px; height:auto; left:-3%; bottom:1%; rotate:-17deg; filter:drop-shadow(0 5px 3px #5a30183d) }
+  .step-art .piece:nth-child(3) { top:3%; left:auto; right:0; width:27%; rotate:22deg }
+  .step-art .piece:nth-child(4) { left:auto; right:6%; width:23%; bottom:4%; rotate:12deg }
+  .step-scene:is([data-tool="pan"],[data-tool="bowl"],[data-tool="pot"]) .piece:nth-child(2) { left:26%; bottom:24%; width:31% }
+  .step-scene:is([data-tool="pan"],[data-tool="bowl"],[data-tool="pot"]) .piece:nth-child(3) { left:52%; top:24%; width:25% }
+  .step-text { cursor:pointer; display:flex; justify-content:space-between; align-items:flex-start; gap:12px; padding:0 3px; line-height:1.8; font-size:1.04rem }
+  .step-text input { flex:none; width:23px; height:23px; accent-color:var(--scallion-deep); margin:.25rem 0 }
+  .step-text mark,.cook-mode [data-instruction] mark { white-space:nowrap; color:inherit; font-weight:700; background:linear-gradient(transparent 56%,#ffdf68 56%) }
+  .cook-progress li:has(:checked) .step-scene { background:#c5e7b2 }
+  .cook-progress li:has(:checked) small::after { content:" ✓" }
+  .cook-progress .steps-list--numbered .time-check { grid-column:1; min-height:40px; font-size:.9rem; padding:6px 13px }
+  .cook-mode [data-scene] { container-type:inline-size; margin-top:8px }
+  .cook-mode .step-scene { min-height:96px }
+  .cook-mode .step-art { height:clamp(96px,22cqi,120px) }
+  .cook-mode .step-copy small { display:none }
+  @media(prefers-reduced-motion:no-preference) {
+    .step-open:is(:hover,:focus-visible) .utensil, .cook-mode .utensil { animation:step-tip .66s ease-in-out }
+    .step-open:is(:hover,:focus-visible) .piece, .cook-mode .piece, .cook-mode .finished { animation:step-flight .64s ease-out both }
+    .step-art .piece:nth-child(3) { animation-delay:90ms }
+    .step-art .piece:nth-child(4) { animation-delay:160ms }
+    .step-scene { transition:background .35s }
+  }
+  @keyframes step-tip { 40% { transform:rotate(11deg) translateY(-4px) } 70% { transform:rotate(-5deg) } }
+  @keyframes step-flight { from { transform:translateY(-75%) rotate(-45deg) scale(.5); opacity:0 } 58% { transform:translateY(4%) } 78% { transform:translateY(-13%) } }
+  @media print {
+    .cook-progress .steps-list--numbered li { display:list-item; list-style:decimal; margin:0 0 8px 20px; break-inside:avoid }
+    .step-open,.step-text input { display:none }
+  }
+</style>

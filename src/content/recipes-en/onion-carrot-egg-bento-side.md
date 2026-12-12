@@ -46,11 +46,11 @@ tags:
 - Egg dishes
 intro: Soften onion and carrot before eggs so sweetness concentrates and the side stays light when cool.
 steps:
-- Cut 1/2 onion into fine strips; cut 80 g carrot into fine strips or small dice; beat 2 eggs. Mix a pinch of salt with 1/2 tsp soy sauce and set aside.
-- "Heat 1 tbsp olive oil in a skillet over medium; stir-fry onion and carrot about 3 minutes until onion turns translucent and carrot softens slightly."
-- Push vegetables to the side; pour eggs into the center. When the bottom sets, gently fold into chunks (about 1 minute).
-- Toss vegetables and egg together; drizzle in the soy sauce and salt mixture.
-- When egg is fully set and vegetables are tender but still sweet, serve. Let cool before packing bento to reduce moisture.
+- "Slice ½ onion into 5 mm strips and 80 g carrot into 2 mm strips. Beat 2 eggs with a pinch of salt."
+- "Heat 1 tbsp olive oil over medium. Stir-fry carrot for 1 minute, then add onion and cook 3 minutes."
+- "When a carrot strip bends and the onion is translucent, push vegetables to the edge. Cook away any onion juices until only a sheen of oil remains."
+- "Pour in the egg. When the base sets push inward from the edges. After 1 minute gently fold curds and vegetables together."
+- "Drizzle ½ tsp soy sauce around the edge and toss. Cook until the egg sets and reaches 71°C in the center. Divide in two."
 tips:
 - Thinner carrot cooks faster.
 - Spread chilled rice or cooked noodles before cooking so they separate instead of clumping and take on sauce evenly.

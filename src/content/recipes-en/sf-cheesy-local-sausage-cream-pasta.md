@@ -22,9 +22,9 @@ tags:
   - Rice & pasta
 intro: "Brown the sausage without added oil and set it aside. Cook the garlic and chili flakes in the rendered fat, then add cream sauce, pasta water, and cheese before tossing with the pasta and sausage."
 steps:
-  - "Prep: slice sausage 140 g on the bias; shred three-cheese blend 40 g; wash basil 10 g; mince garlic 2 cloves."
-  - "Bring a large pot of water to a rolling boil over high heat; add sea salt 1/3 tsp. Cook spaghetti 180 g 1 minute less than package time until al dente; drain and reserve about ½ cup pasta cooking water."
-  - "Heat a skillet over medium heat; add sausage slices without oil and render over low heat until golden and slightly curled on both sides, about 4–5 minutes. If using raw beef or pork sausage, use a food thermometer to check the thickest piece reaches 71°C (160°F); raw poultry sausage must reach 74°C (165°F). If it has not reached the target, keep cooking and check again. Heat ready-to-eat sausage according to its package. Set aside, leaving about 1 Tbsp rendered fat in the pan."
+  - "Mince 2 garlic cloves, wash and dry basil and grate 40 g mixed cheeses. Divide cheese in two. Start boiling water."
+  - "Pan-fry 140 g whole sausage on low, turning regularly. Check the thickest part for at least 71°C for raw pork or beef and 74°C for poultry. Keep cooking and checking as needed. For precooked links follow the package. Slice diagonally with clean tools, leaving a film of fat in the pan."
+  - "Add ⅓ tsp sea salt to boiling water. Cook 180 g pasta 1 minute less than directed. Reserve 120 ml cooking water before draining."
   - "In the same pan, sauté minced garlic and chili flakes ½ tsp over low heat until fragrant, about 30 seconds."
   - "Add cream white sauce 3 Tbsp, cracked black pepper ¼ tsp, and 3–4 Tbsp pasta water; stir and simmer until lightly boiling and slightly thickened; stir in half the shredded cheese until melted."
   - "Raise heat to high; add pasta and sausage slices; toss vigorously 1–2 minutes until white sauce emulsifies and coats the noodles. If too thick, add 1–2 Tbsp pasta water."

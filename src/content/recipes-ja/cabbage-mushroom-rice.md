@@ -22,7 +22,7 @@ equipment:
 ingredients:
 - name: 米
   amount: '2'
-  unit: 合
+  unit: カップ
   isCore: true
 - name: キャベツ
   amount: 1/4
@@ -33,6 +33,12 @@ ingredients:
   unit: 碗分
   isCore: true
 seasonings:
+- name: 内釜の水
+  amount: '目盛りまで'
+  unit: ''
+- name: 外鍋の水
+  amount: '1'
+  unit: カップ
 - name: 醤油
   amount: '1.5'
   unit: 大さじ

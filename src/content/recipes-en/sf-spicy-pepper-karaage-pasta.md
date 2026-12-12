@@ -23,14 +23,14 @@ tags:
   - Rice & pasta
 intro: "Use fully cooked karaage and heat it according to its package directions. Separately cook the garlic and chili in tomato sauce with chili flakes and pasta water, then toss with the pasta and chicken."
 steps:
-  - "Prep: heat fully cooked karaage chicken 180 g according to package directions to 165°F (74°C); cut into chunks. Slice bird's eye chilies as needed; wash basil 10 g; shred cheese 40 g; mince garlic 2 cloves."
-  - "Bring a large pot of water to a rolling boil over high heat; add sea salt 1/3 tsp. Cook spaghetti 180 g 1 minute less than package time until al dente; drain and reserve about ½ cup pasta cooking water."
+  - "Slice 1 bird’s-eye chili into rings. Wash and dry 10 g basil, mince 2 garlic cloves and divide 20 g shredded cheese in two. Reheat 120 g precooked karaage to 74°C as directed and leave on a rack to vent steam."
+  - "Salt boiling water with ⅓ tsp sea salt and cook 90 g pasta 1 minute less than directed. Reserve ½ cup pasta water, then drain."
   - "Heat olive oil 1 Tbsp in a skillet over medium heat; sauté minced garlic and bird's eye chili rings until fragrant, about 30 seconds (do not burn)."
   - "Add tomato sauce 2 Tbsp, chili flakes ½ tsp, and cracked black pepper ¼ tsp; bring to a boil over medium heat, then simmer on low 2 minutes until slightly thickened."
   - "Add 3–4 Tbsp pasta water; stir until sauce emulsifies smoothly; fold in half the shredded cheese until melted."
   - "Raise heat to high; add pasta; toss vigorously 1 minute until tomato sauce coats the noodles."
-  - "Off heat, add karaage chunks and basil; toss gently a few times so crisp coating picks up sauce (avoid over-stirring and softening the chicken)."
-  - "Plate in a deep dish"
+  - "Off heat stir in basil and ⅛ tsp ground Sichuan pepper. Loosen any clumps with 1 tsp hot pasta water."
+  - "Serve in a deep dish with the rest of the cheese, then place hot karaage on top."
 tips:
   - "Use fully cooked karaage and reheat it according to the package directions; this recipe does not cook raw chicken. Use the listed 2 tablespoons tomato sauce, 1 chili, and ¼ teaspoon black pepper."
 storage: "Store pasta and karaage chicken separately. Reheat pasta in the microwave and crisp chicken in an air fryer."
@@ -49,9 +49,9 @@ featured: false
 publishedAt: "2026-06-09"
 updatedAt: "2026-09-30"
 ingredients:
-  - name: "cooked fully cooked, ready-to-eat karaage chicken"
-    amount: "180"
-    unit: "g"
+  - name: Fully cooked karaage chicken
+    amount: '120'
+    unit: g
     isCore: true
   - name: "bird’s-eye chili"
     amount: "1"
@@ -61,13 +61,13 @@ ingredients:
     amount: "10"
     unit: "g"
     isCore: true
-  - name: "shredded cheese"
-    amount: "40"
-    unit: "g"
+  - name: shredded cheese
+    amount: '20'
+    unit: g
     isCore: true
-  - name: "pasta"
-    amount: "180"
-    unit: "g"
+  - name: pasta
+    amount: '90'
+    unit: g
     isCore: false
   - name: "garlic cloves"
     amount: "2"
@@ -88,6 +88,9 @@ seasonings:
     unit: tbsp
   - name: chili flakes
     amount: 1/2
+    unit: tsp
+  - name: Ground Sichuan pepper
+    amount: '1/8'
     unit: tsp
 faqs:
   - question: "How do I balance spicy peppercorn flavor in pasta sauce?"

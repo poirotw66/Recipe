@@ -1,4 +1,5 @@
 ---
+import PantryGrid from "./PantryGrid.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import JsonLd from "./JsonLd.astro";
 import RecipeCard from "./RecipeCard.astro";
@@ -55,55 +56,36 @@ const homeLabel = locale === "zh-TW" ? "首頁" : t(locale, "nav.home");
         { name: content.title }
       ]}
     />
-    <p class="eyebrow">{content.eyebrow}</p>
-    <h1 class="page-title">{content.title}</h1>
-    <p class="page-copy">{content.pageCopy}</p>
-
-    <div class="search-panel">
-      <form class="search-form" action={ingredientsPath} method="get">
-        <label class="field">
-          <span class="eyebrow">{content.searchLabel}</span>
-          <input name="keyword" type="search" placeholder={content.searchPlaceholder} />
-        </label>
-        <button class="button primary" type="submit">{content.searchSubmit}</button>
-      </form>
-    </div>
-
-    <section class="section section-compact">
-      <p class="eyebrow">{content.categoriesEyebrow}</p>
-      <div class="grid">
-        {
-          Object.entries(groupedIngredients).map(([category, items]) => (
-            <article class="card">
-              <div class="card-body">
-                <h2>{category}</h2>
-                <div class="chip-row">
-                  {items.map((item) => (
-                    <a class="chip note" href={localePath(locale, `/ingredients/${item.slug}`)}>
-                      {getIngredientLabel(item, locale)}
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </article>
-          ))
-        }
+    <header class="market">
+      <div>
+        <p class="eyebrow">{content.eyebrow}</p>
+        <h1 class="page-title">{content.title}</h1>
+        <p class="page-copy">{content.pageCopy}</p>
+        <form class="search-form" action={ingredientsPath} method="get" data-pantry-filter>
+          <input aria-label={content.searchLabel} name="keyword" type="search" placeholder={content.searchPlaceholder} />
+          <button class="button primary" type="submit">{content.searchSubmit}</button>
+        </form>
       </div>
-    </section>
-
-    <section class="section section-compact">
-      <p class="eyebrow">{content.popularEyebrow}</p>
-      <div class="chip-row" aria-label={content.popularEyebrow}>
-        {
-          popularIngredients.map((ingredient) => (
-            <a class="chip" href={localePath(locale, `/ingredients/${ingredient.slug}`)}>
-              {getIngredientLabel(ingredient, locale)}
-            </a>
-          ))
-        }
+      <div class="floaters" aria-hidden="true">
+        {["tomato","scallion","egg","mushroom","garlic"].map(slug => (
+          <img src={"/pantry/"+slug+".webp"} width="200" height="200" alt="" />
+        ))}
       </div>
-    </section>
+    </header>
 
+    <section class="shelf" data-popular>
+      <h2>{content.popularEyebrow}</h2>
+      <PantryGrid items={popularIngredients} locale={locale} />
+    </section>
+    <section class="shelf" aria-label={content.categoriesEyebrow}>
+      <p role="status" hidden data-pantry-empty>{content.empty}</p>
+      {Object.entries(groupedIngredients).map(([category,items]) => (
+        <article data-group>
+          <h2>{category}</h2>
+          <PantryGrid items={items} locale={locale} />
+        </article>
+      ))}
+    </section>
     <section class="section section-compact">
       <p class="eyebrow">{content.relatedScenariosEyebrow}</p>
       <div class="chip-row" aria-label={content.relatedScenariosEyebrow}>
@@ -127,3 +109,62 @@ const homeLabel = locale === "zh-TW" ? "首頁" : t(locale, "nav.home");
     </section>
   </div>
 </section>
+<script>
+  const form = document.querySelector<HTMLFormElement>("[data-pantry-filter]")!;
+  const field = form.querySelector("input")!;
+  function filterPantry() {
+    const query = field.value.trim().toLowerCase();
+    let total = 0;
+    for (const group of document.querySelectorAll<HTMLElement>("[data-group]")) {
+      let matches = 0;
+      for (const link of group.querySelectorAll<HTMLElement>("[data-food]")) {
+        link.hidden = !link.dataset.food!.toLowerCase().includes(query);
+        if (!link.hidden) matches++;
+      }
+      group.hidden = matches === 0;
+      total += matches;
+    }
+    document.querySelector<HTMLElement>("[data-popular]")!.hidden = !!query;
+    document.querySelector<HTMLElement>("[data-pantry-empty]")!.hidden = total !== 0;
+  }
+  field.value = new URL(location.href).searchParams.get("keyword") ?? "";
+  filterPantry();
+  field.addEventListener("input", filterPantry);
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    filterPantry();
+    const url = new URL(location.href);
+    if (field.value.trim()) url.searchParams.set("keyword",field.value.trim());
+    else url.searchParams.delete("keyword");
+    history.replaceState(null,"",url);
+    document.querySelector<HTMLElement>("[data-group]:not([hidden]) a:not([hidden])")?.focus();
+  });
+</script>
+<style>
+  .market { display:grid; grid-template-columns:58% 42%; align-items:center; margin:14px 0 30px; background:#ffda28; padding:32px 5%; color:#302419; border-radius:8px; overflow:hidden }
+  .market>div { min-width:0 }
+  .market p { color:inherit }
+  h1 { font-size:clamp(2.6rem,5.5vw,5rem); line-height:1.1; letter-spacing:-.04em; font-weight:900; transform:rotate(-2deg); margin-block:6px 18px; overflow-wrap:anywhere }
+  .search-form { margin-top:20px; grid-template-columns:minmax(0,1fr) auto }
+  input { min-width:0; font-size:1rem }
+  .button { background:#302419; border-color:#302419; border-radius:30px; padding-inline:18px }
+  .floaters { position:relative; aspect-ratio:1.55 }
+  img { position:absolute; width:54%; height:auto; left:23%; top:10%; filter:drop-shadow(0 12px 8px #6227002e) }
+  img:nth-child(2) { width:41%; left:68%; top:-9%; rotate:-10deg }
+  img:nth-child(3) { width:32%; left:5%; top:48%; rotate:-22deg }
+  img:nth-child(4) { width:23%; left:6%; top:1%; rotate:27deg }
+  img:nth-child(5) { width:20%; left:79%; top:64%; rotate:20deg }
+  .shelf h2 { font:800 1.4rem var(--font-display); margin:0 0 15px }
+  .shelf article { margin-top:28px; border-top:1px solid var(--bran-line); padding-top:20px }
+  [hidden] { display:none }
+  @media(prefers-reduced-motion:no-preference) {
+    .floaters img { animation:scatter .65s cubic-bezier(.18,.72,.28,1.23) }
+    @keyframes scatter { from { scale:.45; opacity:0; transform:rotate(-36deg) } }
+  }
+  @media(max-width:720px) {
+    .market { display:flex; flex-direction:column-reverse; padding:16px; gap:16px; align-items:stretch }
+    .floaters { width:60%; margin:auto }
+    .button { padding-inline:10px }
+    h1 { font-size:2.2rem }
+  }
+</style>

@@ -1,5 +1,7 @@
 ---
 import { isFridgeToolQueryState } from "../lib/fridge-indexing";
+import FridgeStage from "./FridgeStage.astro";
+import { getIngredientLabel, ingredientItems } from "../lib/taxonomy";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import { localePath, t, type Locale } from "../lib/i18n";
@@ -15,6 +17,9 @@ const canonical = localePath(locale, "/tools/fridge-recipe");
 const recipesPath = localePath(locale, "/recipes");
 const ingredientsPath = localePath(locale, "/ingredients");
 const scenariosPath = localePath(locale, "/scenarios");
+const quickItems = toolData.quickIngredients.flatMap(label =>
+  ingredientItems.filter(item => getIngredientLabel(item,locale) === label)
+);
 const quickLinks = toolData.quickIngredients.slice(0, 3);
 const hasQueryState = isFridgeToolQueryState(Astro.url);
 ---
@@ -27,7 +32,8 @@ const hasQueryState = isFridgeToolQueryState(Astro.url);
   alternatePath="/tools/fridge-recipe"
   robots={hasQueryState ? "noindex, follow" : undefined}
 >
-  <section class="section">
+  <FridgeStage locale={locale} quickItems={quickItems} />
+  <section class="section" id="fridge-settings">
     <div class="container tool-layout">
       <div>
         <Breadcrumb
@@ -37,10 +43,10 @@ const hasQueryState = isFridgeToolQueryState(Astro.url);
           ]}
         />
         <p class="eyebrow">{t(locale, "fridge.eyebrow")}</p>
-        <h1 class="page-title">{t(locale, "fridge.title")}</h1>
+
         <p class="page-copy">{t(locale, "fridge.intro")}</p>
 
-        <form class="search-panel" data-fridge-form>
+        <form id="fridge-form" class="search-panel" data-fridge-form>
           <label class="field">
             <span class="eyebrow">{t(locale, "fridge.inputLabel")}</span>
             <textarea
@@ -52,17 +58,6 @@ const hasQueryState = isFridgeToolQueryState(Astro.url);
             ></textarea>
           </label>
           <p class="form-error" role="alert" data-fridge-error hidden>{t(locale, "fridge.errorEmpty")}</p>
-
-          <div class="filter-group">
-            <p class="filter-label">{t(locale, "fridge.quickLabel")}</p>
-            <div class="chip-row">
-              {toolData.quickIngredients.map((item) => (
-                <button class="chip" type="button" aria-pressed="false" data-quick-ingredient={item}>
-                  {item}
-                </button>
-              ))}
-            </div>
-          </div>
 
           <div class="filter-group">
             <p class="filter-label">{t(locale, "fridge.prefLabel")}</p>
@@ -164,6 +159,7 @@ const hasQueryState = isFridgeToolQueryState(Astro.url);
   .tool-layout [hidden] { display: none; }
   .tool-layout > div { min-width: 0; overflow-wrap: anywhere; }
   .tool-layout .chip { min-height: 40px; cursor: pointer; }
+  #fridge-settings { scroll-margin-top:5rem; }
   .tool-input { min-height: 84px; }
   .fridge-filters { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-3); }
   .fridge-filters label { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font-size: .92rem; }

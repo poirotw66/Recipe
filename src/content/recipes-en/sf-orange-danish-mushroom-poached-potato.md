@@ -23,9 +23,9 @@ tags:
   - Brunch
 intro: "Cover the potatoes with a little water to soften them, then uncover and brown them. Cook the mushrooms until their moisture evaporates, and finish with the poached egg and warmed pastry just before serving."
 steps:
-  - Preheat the oven to 350°F (180°C). Dice the potatoes into 1 cm pieces and slice the mushrooms.
-  - Heat half the olive oil in a skillet over medium heat. Add the potatoes and 2 tbsp water, cover, and cook for 8 minutes. Uncover and cook until tender and golden; season with half the salt and pepper and transfer to a plate.
-  - Add the remaining oil to the skillet and cook the mushrooms until their moisture evaporates and the edges brown. Season with the remaining salt and pepper.
+  - "Cut 125 g potatoes into 1 cm cubes and slice 75 g mushrooms. Mix ⅛ tsp sea salt with ¼ tsp black pepper and divide in two."
+  - "Cover and cook potatoes with 2 tbsp water over medium-low heat for about 8 minutes. Once tender, uncover and evaporate the water. Fry in ½ tbsp olive oil until golden and remove with half the seasoning."
+  - "Preheat oven to 180°C. Add remaining ½ tbsp olive oil to the pan and fry mushrooms until dry with golden edges. Season with remaining salt and pepper."
   - Place the Danish pastry on a baking sheet and warm it in the oven for 5 minutes. Follow the package directions if they specify a different heating method.
   - Bring water to a gentle simmer in a small saucepan and add the vinegar. Crack the egg into a small cup and slide it into the water; cook until the white and yolk are set, then lift it out and drain. Use a pasteurized egg if you prefer a runny yolk.
   - Arrange the pastry, potatoes, mushrooms, and poached egg on one plate. Spoon over the cheese sauce and serve warm.
@@ -69,7 +69,7 @@ seasonings:
     amount: "1"
     unit: tbsp
   - name: Salt
-    amount: 1/2
+    amount: '1/8'
     unit: tsp
   - name: Black pepper
     amount: 1/4

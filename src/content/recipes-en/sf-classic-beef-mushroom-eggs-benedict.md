@@ -23,23 +23,13 @@ tags:
   - Brunch
 intro: "Toast the rolls and cook the mushrooms and beef first. Poach the eggs last, then stack the toppings and finish with hollandaise."
 steps:
-  - Slice 2 baguette rolls crosswise; spread the listed butter for the rolls on the cut sides and bake at 180°C /
-    350°F 5–7 minutes until golden and lightly crisp.
-  - Heat a skillet over medium with 1/2 tbsp olive oil; add
-    120 g mushrooms; stir-fry until they release moisture, then reduce
-    heat until dry; sprinkle 1/6 tsp sea salt and a little cracked black pepper;
-    keep warm.
-  - Pat dry 160 g beef with paper towels; add 1/2 tbsp olive oil to the same
-    skillet; sear over medium-high 1.5–2 minutes per side until browned outside
-    and still tender inside; slice and keep warm.
-  - Bring a saucepan of water to a boil with 1 tbsp white vinegar; reduce heat;
-    stir a gentle whirlpool with a spoon; crack in 2 eggs and poach over low
-    heat about 3 minutes until whites set and yolks runny; drain well.
-  - "Make the hollandaise: whisk 2 egg yolks with 1 1/2 tsp lemon juice until pale and thick. Set the bowl over barely simmering water without letting it touch the water; whisk rapidly. Remove from the heat and slowly stream in 57 g melted, warm (not hot) unsalted butter while whisking until smooth and thick enough to leave a brief trail. Season with a pinch of salt and cayenne and keep warm. Use pasteurized egg yolks because the sauce is not fully cooked."
-  - Divide toasted baguette on plates; layer sautéed mushrooms, beef slices, and
-    2 poached eggs on each.
-  - Spoon warm hollandaise over the stack; sprinkle 1/3 tsp sea salt and 1/4 tsp cracked
-    black pepper; serve hot.
+  - "Spread 5 g unsalted butter over 2 bread slices. Toast in a preheated 180°C oven for 5–7 minutes. Melt 45 g butter over warm water and keep warm for the sauce."
+  - "Slice 120 g mushrooms and sauté in ½ tbsp olive oil over medium until dry. Stir in 7 g unsalted butter and half the pepper. Remove."
+  - "Pat a 160 g steak dry and brown both sides over medium with the remaining ½ tbsp olive oil. Check the thickest part with a thermometer for at least 63°C inside. Rest on a clean plate for at least 3 minutes before slicing."
+  - "Boil water in a small saucepan, add 1 tbsp white vinegar and lower heat. Crack eggs into cups one by one and slide in. When whites and yolks set, lift out with a slotted spoon and drain."
+  - "Replace vinegar water with fresh water and bring to a simmer. Whisk 2 pasteurized yolks and 1½ tsp lemon juice in a heatproof bowl over, but not touching, the water. Once trails appear, remove from heat and slowly whisk in melted butter, cayenne and a little sea salt."
+  - "Place a slice of toast on each of two plates. Layer mushrooms, sliced beef and one poached egg on each."
+  - "Spoon hollandaise on top, sprinkle with remaining pepper and taste for salt. Use no more than ⅓ tsp sea salt across both servings including sauce."
 tips:
   - "Pat the beef dry before searing, and cook the mushrooms until their released moisture has reduced before holding them warm."
 storage: Serve freshly made when possible. Refrigerate leftovers within 2 hours
@@ -60,25 +50,25 @@ featured: false
 publishedAt: "2026-06-09"
 updatedAt: "2026-09-30"
 ingredients:
-  - name: bread roll
-    amount: "2"
-    unit: " servings"
+  - name: Crusty bread
+    amount: '2'
+    unit: slices
     isCore: true
   - name: beef
     amount: "160"
     unit: g
     isCore: true
-  - name: mushrooms
-    amount: "120"
+  - name: Mushrooms
+    amount: '120'
     unit: g
     isCore: true
   - name: egg
     amount: "2"
     unit: ""
     isCore: true
-  - name: egg yolks
-    amount: "2"
-    unit: ""
+  - name: Pasteurized egg yolks
+    amount: '2'
+    unit: ''
     isCore: true
   - name: unsalted butter
     amount: "57"
@@ -88,10 +78,6 @@ ingredients:
     amount: "1.5"
     unit: tsp
     isCore: true
-  - name: butter for the rolls
-    amount: as needed
-    unit: ""
-    isCore: false
 seasonings:
   - name: olive oil
     amount: "1"

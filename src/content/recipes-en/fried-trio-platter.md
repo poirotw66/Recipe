@@ -66,11 +66,11 @@ seasonings:
   unit: ''
 intro: Each item wants a slightly different oil temperature—cheese highest heat, fish and fries steady medium.
 steps:
-- Cut potatoes 2 into sticks; soak in cold water 10 minutes, drain, and pat dry. Cut cod fillet 1 into chunks, pat dry, and season with a pinch of salt and black pepper. Freeze mozzarella sticks 6 for 10 minutes if possible so they hold shape.
-- Divide 5 tbsp flour into two portions; spread one on a shallow plate and mix the other with beaten egg 1 into a batter.
-- "Pour olive oil into a deep pot to about 3 cm depth; heat over medium to 170°C (small bubbles around a chopstick tip)."
-- Fry potato sticks 4 minutes until golden; drain. At the same temperature, fry cod chunks 2–3 minutes per side until the coating is crisp and the fish is opaque; drain.
-- Raise oil to 180°C; lightly coat cheese sticks in flour and egg; fry about 1 minute until golden and cheese just melts inside (longer risks bursting).
+- "Cut 2 potatoes into sticks, soak in cold water 10 minutes, drain and pat dry. Keep 6 breaded cheese sticks frozen."
+- "Spread 2 of the 5 tbsp flour on a plate and mix the rest with 1 beaten egg for batter. Cut 1 cod fillet into even chunks, pat dry and season with salt and pepper. Refrigerate separately from the batter. Wash hands and tools."
+- "Pour olive oil about 3 cm deep into a deep pot, no more than one-third full. Check for 170°C with an oil thermometer. Fry potatoes in batches until golden. Cut one open to check the center is soft, then drain."
+- "Skim crumbs and adjust oil temperature per package. Fry frozen cheese sticks for the indicated time and lift out with a slotted spoon."
+- "Return oil to 170°C. Dip cod in flour and batter and let excess drip off. Fry in batches, 2–3 minutes per side. At 63°C inside lift out with clean tongs. Discard used flour and batter."
 - Arrange fries, fish, and cheese sticks on a platter; serve hot with ketchup or mustard.
 storage: Best eaten immediately; cheese sticks harden when cold.
 featured: false

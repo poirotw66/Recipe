@@ -1,0 +1,56 @@
+---
+import { getIngredientLabel, type IngredientItem } from "../lib/taxonomy";
+import { localePath, type Locale } from "../lib/i18n";
+import { pantryColor } from "../lib/pantry";
+
+interface Props {
+  items: IngredientItem[];
+  locale: Locale;
+  choose?: boolean;
+}
+const { items, locale, choose = false } = Astro.props;
+---
+<div class:list={["pantry", { choose }]}>
+  {items.map(item => {
+    const label = getIngredientLabel(item,locale);
+    const src = "/pantry/" + item.slug + ".webp";
+    const style = {"--tint":pantryColor(item)};
+    return choose ? (
+      <button type="button" data-quick-ingredient={label} data-slug={item.slug} data-color={pantryColor(item)} aria-pressed="false" style={style}>
+        <img src={src} alt="" width="64" height="64" draggable="false" loading="lazy" />
+        {label}
+      </button>
+    ) : (
+      <a href={localePath(locale, "/ingredients/" + item.slug)} style={style}
+         data-food={[label,item.name,...item.aliases,...Object.values(item.labels ?? {})].join(" ")}>
+        <img src={src} alt="" width="88" height="88" loading="lazy"/>
+        {label}
+      </a>
+    );
+  })}
+</div>
+<style>
+  .pantry { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(125px,100%),1fr)); gap:10px }
+  .choose { grid-template-columns:repeat(auto-fill,minmax(min(88px,100%),1fr)); gap:7px }
+  a,button { display:flex; align-items:center; flex-direction:column; text-align:center; gap:6px;
+    border-radius:8px; color:#332318; padding:12px 6px; position:relative; background:color-mix(in srgb,var(--tint) 29%,#fffaf1);
+    border:1px solid transparent; text-decoration:none; font:700 1rem/1.35 system-ui,sans-serif; cursor:pointer; overflow-wrap:anywhere }
+  button { font-size:.86rem; background:var(--porcelain); border-color:var(--bran-line); padding:7px 3px }
+  img { width:min(100%,88px); height:auto; aspect-ratio:1; filter:drop-shadow(0 5px 3px #56230b21) }
+  button img { width:46px }
+  button[aria-pressed=true] { border-color:#372313; background:var(--tint); color:#282115 }
+  button[aria-pressed=true]::after { content:"✓"; position:absolute; right:3px; top:3px; background:#244c38; border-radius:50%; color:white; width:20px; line-height:20px }
+  a:focus-visible,button:focus-visible { outline:3px solid var(--scallion-deep); outline-offset:2px }
+  [hidden] { display:none }
+  @media(hover:hover) { a:hover,button:hover { background:var(--tint) } }
+  @media(prefers-reduced-motion:no-preference) {
+    img { transition:transform .34s cubic-bezier(.15,.85,.25,1.35) }
+    a,button { transition:background .3s }
+    :is(a,button):is(:hover,:focus-visible) img,button[aria-pressed=true] img { transform:translateY(-5px) rotate(-9deg) scale(1.1) }
+  }
+  @media(max-width:540px) {
+    .pantry { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px }
+    a { font-size:.91rem }
+    a img { width:68px }
+  }
+</style>

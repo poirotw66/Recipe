@@ -28,20 +28,11 @@ intro: "Sear the chicken and shrimp separately and set them aside. In the same
 steps:
   - Cut the chicken breast into 2 cm pieces and pat dry. Devein and pat dry the
     shrimp; slice the bell pepper and mince the garlic.
-  - Boil a pot of water and cook the pasta until just shy of al dente, following
-    the package timing. Reserve about 120 ml pasta water, then drain.
-  - Heat the olive oil in a skillet over medium heat. Cook the chicken, turning
-    once, until the thickest piece reaches 165°F (74°C); transfer to a clean
-    plate.
-  - Cook the shrimp in the same skillet until opaque and at least 63°C in the
-    center; transfer to the plate with the chicken. Do not reuse a plate that
-    held raw chicken.
-  - Add the garlic and bell pepper to the skillet and cook for about 2 minutes.
-    Stir in the tomato paste, cream, smoked paprika, and 60 ml pasta water;
-    simmer gently until smooth.
-  - Add the pasta and cheese and toss. Thin the sauce with reserved pasta water
-    a little at a time if needed. Return the cooked chicken and shrimp, heat
-    through, and season with salt and pepper.
+  - "Cook 100 g pasta in boiling water until al dente as directed. Reserve 120 ml water before draining."
+  - "Meanwhile pan-fry chicken over medium with ½ tbsp olive oil. Flip and check with a thermometer. At 74°C in the thickest part, transfer to a clean plate."
+  - "Add the remaining ½ tbsp olive oil and cook shrimp on both sides until pearly and opaque. Clean the probe and check for 63°C in the center before removing."
+  - "Cook red pepper for 2 minutes and add garlic until fragrant. Stir in 1 tbsp tomato paste, smoked paprika and 60 ml pasta water. On very low heat gradually stir in 60 ml cream until smooth."
+  - "Toss the pasta, chicken and shrimp until hot. Thin with the remaining pasta water a spoonful at a time as needed. Off heat stir in 20 g grated cheese."
   - Plate and serve warm.
 tips:
   - Cook the chicken to 165°F (74°C) and the shrimp to 145°F (63°C). Keep cooked

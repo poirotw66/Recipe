@@ -1,7 +1,7 @@
 ---
-title: Garlic Stir-Fried Water Dropwort
+title: Garlic Stir-Fried Water Lily Stems
 recipeId: water-lily-stem-garlic-stirfry
-description: High-heat water dropwort with garlic—crisp greens in ten minutes.
+description: High-heat water lily stems with garlic—crisp greens in ten minutes.
 coverImage: /images/recipes/water-lily-stem-garlic-stirfry.webp
 servings: 1
 prepTime: 5
@@ -25,11 +25,11 @@ tags:
 - Vegetables
 intro: Drain greens well; 1–2 minutes over high heat—longer and they wilt.
 steps:
-- Rinse 200 g water dropwort and cut into about 5 cm lengths; drain well.
+- Rinse 200 g water lily stems and cut into about 5 cm lengths; drain well.
 - Peel and mince 3 garlic cloves.
 - Heat a skillet over high heat. Add 1 tbsp olive oil until ripples appear.
 - Add minced garlic over medium-high heat; sauté until lightly golden and fragrant (about 30 seconds—do not burn).
-- Add water dropwort over high heat and stir-fry 1–2 minutes, tossing constantly to keep crisp.
+- Add water lily stems over high heat and stir-fry 1–2 minutes, tossing constantly to keep crisp.
 - Off heat, add 1/4 tsp salt and toss quickly.
 - Taste and serve immediately while hot.
 tips:
@@ -53,7 +53,7 @@ featured: false
 publishedAt: "2026-06-03"
 updatedAt: "2026-07-30"
 ingredients:
-- name: Water dropwort
+- name: Water lily stems
   amount: "200"
   unit: g
   isCore: true

@@ -1,0 +1,78 @@
+---
+import RecipeImage from "./RecipeImage.astro";
+import type { LocalizedRecipeEntry } from "../lib/recipe-locale";
+import type { recipeArt } from "../lib/recipe-art";
+import { t, type Locale } from "../lib/i18n";
+interface Props { recipe: LocalizedRecipeEntry; art: ReturnType<typeof recipeArt>; locale: Locale }
+const { recipe: {data}, art, locale } = Astro.props;
+---
+<section class="dish" style={{"--dish": art.tint}}>
+  <div class="topline">
+    <strong>{data.category}</strong>
+    <slot name="save"/>
+  </div>
+  <h1 class="page-title">{data.title}</h1>
+  <div class="picture">
+    <RecipeImage src={data.coverImage} alt={data.title + (locale === "zh-TW" ? "料理示意圖" : "")} large />
+    {art.pieces.map(slug => <img class="floating" src={"/pantry/"+slug+".webp"} width="112" height="112" alt="" />)}
+    <slot name="zoom"/>
+  </div>
+  <div class="facts">
+    <slot />
+    <div class="jumps">
+      <a href="#ingredients">{t(locale,"recipe.ingredientsTitle")} ↓</a>
+      <a href="#method">{t(locale,"recipe.stepsTitle")} ↓</a>
+      {locale === "zh-TW" && <a href="#tips">保存與替代 ↓</a>}
+    </div>
+  </div>
+</section>
+<style>
+  .dish {
+    display:grid; grid-template-columns: 46% 50%; column-gap:4%; align-content:center;
+    background:var(--dish); color:#302017; border-radius:var(--radius-md);
+    padding:clamp(18px,4vw,56px); overflow:hidden; isolation:isolate;
+  }
+  :global(.recipe-overview) { margin-top:var(--space-5) }
+  .topline { display:flex; gap:12px; justify-content:space-between; align-items:center; align-self:end; }
+  .topline strong { font:800 .93rem var(--font-ui); letter-spacing:.12em; text-transform:uppercase }
+  h1.page-title { font:900 clamp(2.6rem,5.6vw,5.4rem)/1.09 var(--font-display); color:inherit;
+    margin:16px 0 24px; letter-spacing:-.045em; align-self:center; transform:rotate(-2deg);
+    text-wrap:balance; overflow-wrap:anywhere }
+  h1:lang(en),h1:lang(ko),h1:lang(ja) { font-size:clamp(2rem,4.2vw,4.2rem) }
+  .facts { align-self:start }
+  .facts :global(.chip) { background:#fff9e6bf; border:0; color:inherit }
+  .jumps { display:flex; gap:8px; flex-wrap:wrap; margin-top:18px }
+  .jumps a { display:flex; align-items:center; min-height:46px; padding:8px 18px; font-weight:700;
+    color:#fffaf0; background:#302017; border-radius:30px; text-decoration:none }
+  .jumps a:last-child:not(:nth-child(2)) { background:transparent; color:inherit; padding-inline:8px }
+  .jumps a:hover { background:var(--scallion-deep) }
+  .picture { position:relative; grid-column:2; grid-row:1/4; align-self:center; padding:5%; }
+  .picture :global(.recipe-image) { aspect-ratio:1; border-radius:50%; box-shadow:0 20px 28px #57241040; }
+  .picture :global(.recipe-image img) { height:100%; object-fit:cover }
+  .floating { position:absolute; filter:drop-shadow(0 9px 6px #4b201d38); width:25%; height:auto; pointer-events:none }
+  .floating:nth-of-type(1) { top:3%; left:-4%; rotate:-26deg }
+  .floating:nth-of-type(2) { bottom:17%; right:-7%; rotate:21deg; width:30% }
+  .floating:nth-of-type(3) { bottom:2%; left:9%; rotate:18deg; width:20% }
+  .floating:nth-of-type(4) { top:7%; right:3%; rotate:33deg; width:17% }
+  :global(#ingredients .detail-list li) { align-items:center; overflow-wrap:anywhere }
+  :global(#ingredients .food-icon) { width:42px; height:42px; margin-right:6px; vertical-align:middle; display:inline-block }
+  @media(max-width:760px) {
+    .dish { grid-template-columns:100%; text-align:center }
+    .topline,.jumps,.facts :global(.recipe-key-facts) { justify-content:center }
+    .picture { grid-column:1; grid-row:3; width:min(92%,380px); margin:0 auto 18px }
+    h1.page-title { margin:12px auto; font-size:clamp(1.85rem,8.5vw,3.4rem) }
+    .jumps a { padding:7px 14px }
+  }
+  @keyframes pop { from { transform:scale(.35) rotate(-32deg); opacity:0 } }
+  @keyframes drift { to { transform:translateY(85%) rotate(32deg) scale(.56) } }
+  @keyframes settle { from { transform:translate(48px,-56px) rotate(38deg) scale(1.6); opacity:0 } }
+  @media(prefers-reduced-motion:no-preference) {
+    .floating { animation:pop .66s cubic-bezier(.16,.9,.32,1.28) both }
+    @supports (animation-timeline:view()) {
+      .picture { view-timeline:--plate block }
+      .floating { animation:drift linear both; animation-timeline:--plate; animation-range:exit 0% exit 95% }
+      :global(#ingredients .food-icon) { animation:settle ease-out both; animation-timeline:view(); animation-range:entry 0% cover 20% }
+    }
+  }
+  @media print { .picture,.jumps { display:none } .dish { display:block } }
+</style>

@@ -51,7 +51,7 @@ steps:
 - Heat a skillet over medium-high heat with 1 tbsp cooking oil. When hot, sauté the scallion whites for about 20 seconds until fragrant.
 - Pour in the eggs. Lower to medium-low and push into soft curds for about 1 minute (do not overcook). Transfer to a plate.
 - Add a little more oil to the same pan if needed. Add the rice and stir-fry over high heat for 2 minutes until grains are separate and lightly smoky.
-- Return the eggs, add 1 tsp soy sauce, and toss over high heat for 30 seconds until the rice is evenly colored.
+- "Drizzle 1 tsp soy sauce onto the rice, then return the eggs and toss until cooked through and evenly colored. If using chilled rice, check that the center reaches 74°C."
 - Turn off the heat. Drizzle a little sesame oil, scatter the scallion greens, and toss evenly. Taste and adjust.
 - Serve hot in a bowl.
 tips:

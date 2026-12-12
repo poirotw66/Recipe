@@ -31,6 +31,9 @@ ingredients:
   unit: 쪽
   isCore: true
 seasonings:
+- name: 물
+  amount: '2'
+  unit: 큰술
 - name: 올리브 오일
   amount: '1'
   unit: 작은술

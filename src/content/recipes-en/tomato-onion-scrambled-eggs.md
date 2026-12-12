@@ -49,7 +49,7 @@ steps:
 - "Heat 1 tbsp olive oil in a skillet over medium heat; stir-fry onion 2 minutes until slightly translucent and sweet."
 - "Add tomato and cook over medium heat 2 minutes until slightly soft and juicy (skins curl when ready)."
 - "Push vegetables to one side; pour in eggs; when edges set, gently push into soft curds over about 1 minute."
-- "Fold everything together, taste, and scatter scallions; eggs should stay half-set and silky—do not dry them out."
+- "Fold tomatoes and onions into the eggs. Cook until the egg sets and reaches 71°C in the center. Garnish with scallion and serve."
 tips:
 - Leave the pan earlier for softer eggs.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

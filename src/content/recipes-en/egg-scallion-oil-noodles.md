@@ -45,7 +45,7 @@ ingredients:
   isCore: false
 seasonings:
 - name: Soy sauce
-  amount: '2'
+  amount: '1'
   unit: tbsp
 - name: Olive oil
   amount: '2'
@@ -55,10 +55,10 @@ seasonings:
   unit: ''
 intro: Fry the egg last so the yolk stays runny and enriches the noodles when you break it in.
 steps:
-- Chop 2 scallions into greens and whites separately. Mix 2 tbsp soy sauce with scallion whites and 1 tbsp olive oil into a base sauce.
+- "Chop 2 scallions and separate whites from greens. In a large bowl mix whites with 1 tbsp each soy sauce and olive oil."
 - Bring a pot of water to a boil. Cook 1 serving fresh oil noodles per package time until springy (about 2–3 minutes); drain well.
 - Toss noodles quickly with the base sauce until every strand is coated with scallion oil.
-- Heat a skillet over medium. Add the remaining 1 tbsp olive oil. Crack in 1 egg and fry over low about 2 minutes until whites are set and yolk is still soft-set.
+- "Heat the remaining 1 tbsp olive oil over medium, crack in 1 egg and lower heat. Flip when the base sets and cook until white and yolk are set."
 - Plate the noodles, top with the fried egg, and scatter scallion greens; break the yolk into the noodles when you eat for the best flavor.
 storage: Best fresh; egg and noodles decline overnight.
 faqs:

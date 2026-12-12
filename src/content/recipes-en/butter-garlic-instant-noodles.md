@@ -56,8 +56,8 @@ steps:
 - "Mince 3 garlic cloves. Boil 1 pack instant noodles about 2 minutes until 80% cooked (center still slightly firm); drain and reserve 3 tbsp cooking water."
 - "Melt 15 g butter in a skillet over low heat; cook garlic until golden and fragrant, about 1 minute (watch it does not burn bitter)."
 - "Add noodles and reserved water; toss over medium heat about 1 minute until coated in garlic butter."
-- "Push noodles to one side; crack in 1 egg and fry over low heat until whites set and yolk stays runny if you like."
-- "Taste and adjust with a pinch of salt and black pepper; finish with the remaining 5 g butter off heat."
+- "Push noodles aside, crack in 1 egg and fry on low. Turn when set underneath and cook until white and yolk set."
+- "Season with pepper, turn off heat and mix in the remaining 5 g butter. Taste for salt and top with the egg."
 storage: Best eaten immediately.
 faqs:
 - question: No butter?

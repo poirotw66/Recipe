@@ -1,9 +1,11 @@
 ---
+import { weeklyLabel } from "../lib/navigation";
+import PantryGrid from "./PantryGrid.astro";
 import guides from "../data/kitchen-guides.json";
 import RecipeCard from "./RecipeCard.astro";
 import DinnerPicker from "./DinnerPicker.astro";
 import SuggestedMeals from "./SuggestedMeals.astro";
-import { localePath, type Locale } from "../lib/i18n";
+import { t, localePath, type Locale } from "../lib/i18n";
 import { getHomePage } from "../i18n/home-page";
 import { listRecipesForLocale } from "../lib/recipe-locale";
 import { getFeaturedRecipes, getLatestRecipes } from "../lib/recipes";
@@ -62,6 +64,7 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
 ---
 
 <section class="hero home-decision" lang={locale}>
+  <DinnerPicker recipes={allRecipes} locale={locale} />
   <div class="container home-decision__layout">
     <div class="home-decision__search">
     <div class="hero-intro">
@@ -103,21 +106,22 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
               class="chip note"
               href={`${fridgeToolPath}?ingredients=${encodeURIComponent(getIngredientLabel(ingredient, locale))}#fridge-results`}
             >
+              <img src={"/pantry/"+ingredient.slug+".webp"} width="30" height="30" loading="lazy" alt="" />
               {getIngredientLabel(ingredient, locale)}
             </a>
           ))
         }
       </div>
     </div>
+    </div>
+    {locale !== "zh-TW" && <nav class="meal-links"><a href={fridgeToolPath}>{t(locale,"nav.fridge")}</a><a href={localePath(locale,"/weekly-menu")}>{weeklyLabel[locale]}</a></nav>}
     {locale === "zh-TW" && (
       <nav class="meal-links" aria-label="晚餐與料理工具">
-        <a href="#dinner-title">晚餐推薦</a>
+        <a href="#dinner-poster">晚餐推薦</a>
         <a href="/weekly-menu/">一週菜單</a>
         <a href="#kitchen-guides">料理指南</a>
       </nav>
     )}
-    </div>
-    <DinnerPicker recipes={allRecipes} locale={locale} />
   </div>
 </section>
 
@@ -232,43 +236,46 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
       <p class="eyebrow">{content.ingredientsEyebrow}</p>
       <h2>{content.ingredientsTitle}</h2>
     </div>
-    <div class="chip-row" aria-label={content.ingredientsEyebrow}>
-      {
-        popularIngredients.map((ingredient) => (
-          <a class="chip note" href={localePath(locale, `/ingredients/${ingredient.slug}`)}>
-            {getIngredientLabel(ingredient, locale)}
-          </a>
-        ))
-      }
-    </div>
+    <PantryGrid items={popularIngredients} locale={locale} />
   </div>
 </section>
 
 <script is:inline src="/scripts/home-search.js"></script>
 
 <style>
-  .home-decision { padding: 32px 0; background: var(--note); border-bottom: 1px solid var(--bran-line); }
-  .home-decision__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
-  .home-decision__search { min-width: 0; }
-  .hero-intro { margin-bottom: 28px; border: 0; padding: 0; }
-  .hero-intro .eyebrow { color: var(--scallion-deep); }
-  .page-title { font-size: clamp(2rem, 3.3vw, 2.8rem); line-height: 1.4; text-wrap: balance; }
-  .page-copy { margin: 16px 0 0; max-width: 32em; }
-  .search-panel { padding: 24px 0 0; border: 0; border-top: 1px solid var(--caramel-line); border-radius: 0; background: transparent; box-shadow: none; }
-  .search-form { grid-template-columns: 1fr; gap: 12px; }
-  .field .eyebrow { color: var(--soy-ink); font-size: .85rem; letter-spacing: 0; font-weight: 500; }
-  .search-form input { border-radius: 6px; border-color: var(--caramel-line); background: var(--porcelain); }
-  .search-form .button { min-height: 48px; border-radius: 6px; }
-  .chip-row { margin-top: 16px; }
-  .chip.note { background: var(--porcelain); border-color: var(--caramel-line); color: var(--soy-ink); }
-  .search-form .field { min-width: 0; }
-  .search-form input { min-width: 0; font-size: 1rem; min-height: 48px; }
-  .home-decision[lang="zh-TW"] .search-form { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px; }
-  .home-decision[lang="zh-TW"] .button { padding-inline: 16px; }
+  :global(body:has(.home-decision)) {
+    --dinner-color:#ffda21;
+    background-color:color-mix(in srgb,var(--dinner-color) 18%,#fffaf2);
+  }
+  :global(body:has(.home-decision) .site-header),.home-decision :global(.poster) { background:var(--dinner-color) }
+  :global(body:has(.home-decision) .site-footer) { background:color-mix(in srgb,var(--dinner-color) 42%,#fffaf2) }
+  @media(prefers-reduced-motion:no-preference) {
+    :global(body:has(.home-decision)),:global(body:has(.home-decision) .site-header),:global(body:has(.home-decision) .site-footer),.home-decision :global(.poster) { transition:background-color .48s }
+  }
+  .home-decision { padding:0; overflow:clip; background:transparent }
+  .home-decision__layout { padding:28px 0 0 }
+  :global(body:has(.home-decision) .site-header) { border-color:transparent }
+  :global(body:has(.home-decision) .site-header__inner) { width:min(92%,1640px) }
+  .home-decision .page-copy,.home-decision .chip.note,.home-decision .meal-links a { color:var(--soy-ink) }
+  .home-decision .meal-links { border-color:#372b2138; margin-top:0 }
+
+  .home-decision__search { display:grid; grid-template-columns: 1fr 1.3fr; align-items:center; gap:24px; margin-bottom:18px }
+  .hero-intro,.search-panel { min-width:0; padding:0; border:none; background:none; box-shadow:none; margin:0 }
+  .hero-intro .eyebrow { display:none }
+  .page-title { font-size:clamp(1.4rem,2.3vw,2rem); text-wrap:balance }
+  .page-copy { margin:6px 0 0; font-size:.93rem }
+  .search-form { grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:8px }
+  .search-form .field { min-width:0; gap:4px }
+  .field .eyebrow { color:var(--soy-ink); font-size:.82rem; letter-spacing:0 }
+  .search-form input,.search-form .button { min-width:0; min-height:46px; border-radius:7px }
+  .search-form input { font-size:1rem; background:var(--porcelain) }
+  .search-panel .chip-row { margin-top:4px; gap:0 14px }
+  .search-panel .chip.note { min-height:32px; padding:0; background:none; border:none; color:var(--scallion-deep); font-size:.88rem }
+  .search-panel .chip img { margin-right:4px }
   .meal-links { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 12px; border-top: 1px solid var(--caramel-line); }
   .meal-links a { display: grid; place-items: center; min-height: 48px; color: var(--scallion-deep); font-weight: 600; }
   .meal-links a:hover, .guide-list a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
-  #kitchen-guides, .home-decision :global(#dinner-title) { scroll-margin-top: 8rem; }
+  #kitchen-guides { scroll-margin-top: 8rem; }
   .guide-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; padding: 0; margin: 0; list-style: none; }
   .guide-list li { border-top: 1px solid var(--bran-line); }
   .guide-list a { display: flex; align-items: center; gap: 14px; padding: 14px 0; height: 100%; color: var(--soy-ink); text-decoration: none; }
@@ -279,17 +286,13 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
   @media (max-width: 719px) {
     .guide-list { grid-template-columns: minmax(0, 1fr); }
     .guide-list a { gap: 10px; }
-    .chip.note { min-height: 44px; }
-    .home-decision[lang="zh-TW"] .chip-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 12px; }
-    .home-decision[lang="zh-TW"] .chip { justify-content: center; padding-inline: 4px; }
-    .home-decision[lang="zh-TW"] .button { padding-inline: 12px; }
-    .home-decision[lang="zh-TW"] .page-copy { margin-top: 6px; }
-    .meal-links { font-size: .94rem; }
-    .home-decision { padding: 24px 0; }
-    .home-decision__layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-    .hero-intro { margin-bottom: 20px; }
-    .page-title { font-size: clamp(1.5rem, 7.6vw, 1.9rem); }
-    .page-copy { font-size: .9rem; }
-    .search-panel { padding-top: 16px; }
+    .home-decision__layout { padding-top:18px }
+    .home-decision__search { grid-template-columns:minmax(0,1fr); gap:8px; margin-bottom:8px }
+    .page-title { font-size:1.32rem }
+    .page-copy { display:none }
+    .search-panel .chip-row { flex-wrap:nowrap; overflow:auto; scrollbar-width:none; gap:12px }
+    .chip.note { flex:none }
+    .search-form .button { padding-inline:10px; max-width:42vw; line-height:1.3 }
+    .meal-links { font-size:.94rem }
   }
 </style>

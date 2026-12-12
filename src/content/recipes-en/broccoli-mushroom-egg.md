@@ -51,7 +51,7 @@ steps:
 - "Heat 1 tbsp olive oil in a skillet over medium heat; stir-fry mushrooms 2 minutes until they release moisture, soften slightly, and edges curl."
 - Add broccoli and toss 1 minute until brighter green; stems should stay crisp.
 - "Push vegetables to the side, pour in beaten eggs; when the bottom half-sets, gently push into soft curds with a spatula (about 1 minute)."
-- "Toss everything together; season with salt and black pepper. Serve when eggs are half-set and still moist."
+- "Fold broccoli and mushrooms into the eggs. Season with salt and pepper and stir gently on medium-low. Cook until the egg sets and reaches 71°C in the center."
 tips:
 - Do not overcook broccoli—keep a little snap.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

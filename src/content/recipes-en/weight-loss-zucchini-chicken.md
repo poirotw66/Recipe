@@ -59,7 +59,7 @@ steps:
 - Spread chicken strips in a single layer and stir-fry over high heat 3–4 minutes until color changes on the outside and centers stay slightly tender; transfer to a plate.
 - In the same pan, add a little oil if needed and sauté garlic slices about 15 seconds until lightly golden.
 - Add zucchini and stir-fry over high heat 2 minutes until edges soften slightly but still crisp; some water release is normal.
-- Return chicken and toss over high heat 1 minute to bring juices back; taste, plate, and serve as a main or with salad.
+- "Return chicken and toss over high heat for 1 minute. Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C. Then taste."
 storage: Refrigerate 1 day; microwave about 1 minute to reheat.
 faqs:
 - question: No zucchini?

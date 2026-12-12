@@ -2,6 +2,8 @@ import {
   createIngredientLookup, filterFridgeMatches, rankRecipesForFridge, resolveInputIngredients, splitIngredientInput
 } from "../lib/fridge.js";
 
+import { setupStage } from "./fridge-stage.js";
+
 const fridgeForm = document.querySelector("[data-fridge-form]");
 const fridgeInput = document.querySelector("[data-fridge-input]");
 const fridgeError = document.querySelector("[data-fridge-error]");
@@ -32,6 +34,10 @@ const restore = document.querySelector("[data-fridge-restore]");
 const forget = document.querySelector("[data-fridge-forget]");
 const storageKey = "bloom-fridge-v1-" + toolData.locale;
 const listJoin = (items) => items.join(toolData.locale === "en" ? ", " : "、");
+function showResults() {
+  document.querySelector("[data-fridge-results-anchor]").scrollIntoView({ block: "start" });
+}
+const stage = setupStage(quickIngredientButtons, showResults);
 let results = [];
 let visible = 0;
 
@@ -39,6 +45,7 @@ function syncForm() {
   const inputs = splitIngredientInput(fridgeInput.value);
   fridgeClearButton.hidden = !fridgeInput.value && !selectedPreferences.size && !missing.value && !strict.checked;
   const active = resolveInputIngredients(inputs, ingredientLookup).matched;
+  stage.sync(active);
   for (const button of [...preferenceButtons, ...quickIngredientButtons]) {
     const pressed = button.dataset.preference
       ? selectedPreferences.has(button.dataset.preference)
@@ -93,13 +100,13 @@ function renderRecipeCard(recipe) {
     line("p", ui.noMissing, "fridge-ready");
   }
   if (recipe.matchedPreferences.length) line("p", listJoin(recipe.matchedPreferences), "fridge-ready");
-  if (toolData.locale === "zh-TW") {
+  {
     const menu = document.createElement("a");
     menu.className = "menu-link";
-    menu.href = "/weekly-menu/?recipe=" + encodeURIComponent(recipe.slug);
+    menu.href = toolData.menuPath + "?recipe=" + encodeURIComponent(recipe.slug);
     menu.rel = "nofollow";
-    menu.textContent = "排入一週菜單";
-    menu.setAttribute("aria-label", "將「" + recipe.title + "」排入一週菜單");
+    menu.textContent = toolData.menuLabel + " ＋";
+    menu.setAttribute("aria-label", toolData.menuLabel + " · " + recipe.title);
     article.append(menu);
   }
   return article;
@@ -192,10 +199,11 @@ function search(track = true, scroll = true) {
     fridgeNoResultCopy.textContent = summary + " / " + reason;
   }
   syncUrl();
-  if (scroll) document.querySelector("[data-fridge-results-anchor]").scrollIntoView({ block: "start" });
+  if (scroll) showResults();
 }
 
 function changed() {
+  stage.edit();
   syncForm();
   if (!fridgeEmptyState.hidden) return;
   if (splitIngredientInput(fridgeInput.value).length) search(false, false);
@@ -210,12 +218,19 @@ function clearResults(updateUrl = true) {
 }
 
 fridgeInput.addEventListener("input", () => {
+  stage.edit();
   syncForm();
   if (!fridgeEmptyState.hidden) clearResults(false);
 });
 fridgeForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  search();
+  const fromPot = Boolean(event.submitter?.closest("[data-stage]"));
+  search(true, !fromPot);
+  if (fromPot && fridgeError.hidden) {
+    const needed = results[0]?.missingIngredients;
+    const note = needed?.length ? ui.missing + " " + needed.length + " · " + listJoin(needed) : ui.noMissing;
+    stage.serve(results[0], fridgeResultGrid.querySelector("a")?.href, note);
+  }
 });
 fridgeClearButton.addEventListener("click", () => {
   applyState({});

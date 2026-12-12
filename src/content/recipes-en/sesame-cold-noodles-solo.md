@@ -45,15 +45,18 @@ seasonings:
 - name: Soy sauce
   amount: "1"
   unit: tbsp
-- name: Rice vinegar
-  amount: "1"
+- name: Black vinegar
+  amount: '1'
   unit: tbsp
 - name: Sugar
   amount: "1"
   unit: tsp
 - name: Garlic
-  amount: "1"
-  unit: clove
+  amount: '1'
+  unit: cloves
+- name: Warm water
+  amount: '2'
+  unit: tbsp
 intro: Thin sesame paste with warm water first so it does not clump; an ice bath is what makes cold noodles right.
 steps:
 - Mince 1 garlic clove; julienne 1/2 cucumber and soak in ice water 5 minutes, then drain well.

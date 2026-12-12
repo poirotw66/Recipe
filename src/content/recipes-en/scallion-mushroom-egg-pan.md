@@ -47,9 +47,9 @@ intro: Brown mushrooms first so their aroma carries into the egg layer.
 steps:
 - Slice 130 g mushrooms; beat 2 eggs with a pinch of salt; slice 1 scallion (reserve half for garnish).
 - "Heat 1 tbsp olive oil in a skillet over medium heat; lay mushrooms flat without stacking; cook 2–3 minutes until one side is golden, then flip."
-- "When mushrooms are lightly browned and fragrant, spread flat; mix scallion into eggs and pour evenly over mushrooms."
-- "Cover and cook over low heat 2 minutes until egg surface sets but center stays slightly soft; or leave uncovered and gently push into a thick omelet."
-- "Drizzle 0.5 tsp soy sauce, fold or cut into pieces, and serve; you should taste scallion aroma and browned mushroom edges."
+- "Spread the browned mushrooms evenly. Mix half the chopped scallions into the eggs and pour into the gaps between mushrooms."
+- "Cover and cook on low for 2 minutes. Check the thickest part and cover again if still runny. Cook until the egg sets and reaches 71°C in the center."
+- "Drizzle ½ tsp soy sauce around the rim and slide the omelette onto a plate. Scatter remaining scallions and cut into pieces."
 tips:
 - Do not overcrowd mushrooms or they steam instead of sear.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

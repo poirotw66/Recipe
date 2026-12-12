@@ -65,7 +65,7 @@ steps:
 - Bring plenty of water to a rolling boil in a stockpot; add a pinch of salt. Cook 80 g spaghetti until al dente. Drain and reserve ½ cup pasta water.
 - Heat a skillet over medium-high heat. Add 1.5 tbsp olive oil and lay the salmon in a single layer. Sear both sides golden, about 4 minutes; flip gently to avoid breaking. Set aside.
 - In the same pan, stir-fry the broccoli 1 minute. Lower the heat, then add the pasta, pesto paste, and 3–4 tbsp pasta water.
-- Toss gently over high heat 1–2 minutes until the pasta is coated; return the salmon and fold lightly. Drizzle 1 tsp lemon juice.
+- "Toss gently over high heat for 1–2 minutes until coated. Return salmon, stir gently and check for 63°C inside the thickest piece before adding 1 tsp lemon juice."
 - Plate while hot.
 tips:
 - Add salmon last with gentle folds to keep chunks intact.

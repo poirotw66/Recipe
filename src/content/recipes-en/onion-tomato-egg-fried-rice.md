@@ -31,10 +31,11 @@ ingredients:
   amount: '1'
   unit: ''
   isCore: true
-seasonings:
 - name: Tomato
   amount: '1'
   unit: ''
+  isCore: true
+seasonings:
 - name: Cooking oil
   amount: '2'
   unit: tbsp
@@ -54,7 +55,7 @@ steps:
 - Add 1 tbsp cooking oil to the same pan. Stir-fry the onion for 1–2 minutes until translucent and fragrant.
 - Add the tomato dice and cook over medium heat for 2–3 minutes until soft and juicy.
 - Add the rice and stir-fry over high heat for 2–3 minutes until grains are separate and have absorbed the tomato juices.
-- Return the eggs, add 1 tsp soy sauce, and toss over high heat for 1 minute until everything is evenly mixed. Taste and adjust.
+- "Return the scrambled eggs, drizzle with 1 tsp soy sauce and toss until the eggs are set and the rice is hot. If using chilled rice, check that the center reaches 74°C."
 - "Plate and serve while hot. Optional garnish — scallions or diced ham."
 tips:
 - Cool rice fries better—if hot, let it rest 5 minutes first.

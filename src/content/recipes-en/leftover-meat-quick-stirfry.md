@@ -64,9 +64,9 @@ steps:
 - Slice 120 g pork against the grain into thin pieces; shred 1/4 onion; seed and cut 1/2 green bell pepper into strips; slice 2 garlic cloves.
 - Toss pork with 1/2 tbsp soy sauce and 1/2 tbsp rice wine; let rest 5 minutes to marinate (reserve the remaining half of each for stir-frying).
 - Heat a skillet over medium-high. Add 1 tbsp olive oil. When hot, stir-fry garlic slices and onion about 1 minute until translucent.
-- Add pork over high heat; stir-fry about 2 minutes until color changes and surfaces are lightly browned (do not overcook or meat will toughen).
+- "Drain and discard the used marinade. Spread the pork slices in a single layer, sear for 2 minutes and turn so the other side touches the pan."
 - Add pepper strips over medium heat; toss about 1 minute until still crisp and brightly colored.
-- Drizzle the remaining soy sauce and rice wine down the side of the pan; toss quickly about 30 seconds, taste with a pinch of salt, and serve.
+- "Toss with reserved soy sauce and rice wine. Insert a thin probe sideways into the thickest slice. At 63°C inside rest on a clean plate for at least 3 minutes, then taste for salt."
 storage: Best fresh; refrigerate 1 day; reheat over high heat 1 minute.
 faqs:
 - question: No green pepper?

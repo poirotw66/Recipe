@@ -55,7 +55,7 @@ steps:
 - Heat 1 tbsp olive oil in a skillet over medium heat; spread tofu in a single layer and pan-fry 3–4 minutes until golden on the bottom, flip and cook 2 minutes more until lightly crisp.
 - Push tofu to the side; pour in the egg, lower heat, and gently fold egg with tofu; cover and cook 1–2 minutes until eggs are about 70% set (center still slightly moist).
 - Add scallion and toss 10 seconds.
-- Drizzle the remaining 0.5 tsp soy sauce; stir-fry over high heat 20 seconds until evenly coated.
+- "Drizzle remaining ½ tsp soy sauce and stir gently. Cook until the egg sets and reaches 71°C in the center."
 - Taste and ladle tofu-egg mixture and juices over rice; toss while hot.
 tips:
 - 1 tsp water in the egg keeps it softer.

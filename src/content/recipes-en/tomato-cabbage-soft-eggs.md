@@ -53,7 +53,7 @@ steps:
 - "Add tomato; stir-fry over medium heat 2 minutes until slightly soft and juicy, skins curling."
 - Add cabbage and stir-fry 2 minutes until slightly softened and edges translucent but still crisp.
 - "Push vegetables to the side, pour in eggs; over low heat wait for edges to set, then gently push into soft curds with a spatula (about 1 minute)."
-- "Toss everything together; drizzle with soy sauce and salt. Serve when eggs are half-set and silky and vegetables are cooked through."
+- "Add soy sauce and a little salt, folding gently. Cook until the egg sets and reaches 71°C in the center."
 tips:
 - Lower heat after eggs go in for a tender set.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

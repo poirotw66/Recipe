@@ -31,7 +31,7 @@ steps:
   and sear until the surface changes color (about 3 minutes).
 - Add julienned onion and stir-fry 1 minute; pour in the remaining 1.5 tbsp Chuncheon spicy stir-fry sauce and 3
   tbsp water; cover and simmer over medium heat 5 minutes.
-- Uncover, raise heat to high, and reduce, stirring constantly until the sauce thickens and coats the chicken.
+- "Uncover and check several thick pieces of chicken with a thermometer. If below 74°C inside, add a little water and braise longer. Then toss on medium-high until coated."
 - Add scallion segments and a pinch of sesame seeds; toss briefly and serve hot.
 tips:
 - Brown the chicken without crowding and verify 74°C / 165°F at the thickest center. Never spoon sauce that touched

@@ -2196,8 +2196,8 @@
     "name": "貢丸",
     "slug": "fish-ball",
     "aliases": [
-      "魚丸",
-      "花枝丸"
+      "豬肉貢丸",
+      "新竹貢丸"
     ],
     "category": "加工品",
     "description": "貢丸耐煮又入味，常見於湯麵、火鍋與快手湯品，一人份加幾顆就很有飽足感。",
@@ -2205,7 +2205,7 @@
     "proteinPer100g": 12,
     "fatPer100g": 4,
     "carbsPer100g": 8,
-    "storage": "密封冷凍於 -18°C 可保存 3～6 個月；使用前無需提前解凍，直接隨冷水或滾水下鍋煮透浮起即可。",
+    "storage": "依包裝標示冷藏或冷凍。烹調前先確認是生貢丸還是熟貢丸，並依包裝指示加熱。",
     "commonPairings": [
       "麵條",
       "高麗菜",
@@ -2222,9 +2222,9 @@
     ],
     "labels": {
       "zh-TW": "貢丸",
-      "en": "Fish balls",
-      "ja": "魚団子",
-      "ko": "어묵·물고기 완자"
+      "en": "Taiwanese pork meatballs",
+      "ja": "台湾風豚肉団子",
+      "ko": "대만식 돼지고기 완자"
     },
     "categoryLabels": {
       "zh-TW": "加工品",
@@ -2234,16 +2234,16 @@
     },
     "localeCopy": {
       "en": {
-        "description": "Fish balls are easy to keep on hand and add quick substance to noodle soups, hot pots, and simple soup meals.",
-        "storage": "Keep fish balls refrigerated for 2 to 3 days, or freeze them longer; they do not need to thaw completely before cooking."
+        "description": "Taiwanese pork meatballs have a springy bite and soak up broth in noodle soups and hot pots.",
+        "storage": "Refrigerate or freeze as directed on the package. Check whether the meatballs are raw or precooked and follow the heating instructions."
       },
       "ja": {
-        "description": "魚団子は煮崩れしにくく、汁麺、鍋、手早いスープに数個入れるだけで満足感が出ます。",
-        "storage": "冷蔵なら2〜3日、冷凍ならより長く保存できます。調理前に完全解凍する必要はありません。"
+        "description": "台湾風豚肉団子は弾力のある食感が特徴です。汁麺や鍋に入れると、だしのうまみがよく染み込みます。",
+        "storage": "袋の表示に従って冷蔵または冷凍します。生か加熱済みかを確認し、表示に従って加熱してください。"
       },
       "ko": {
-        "description": "어묵·물고기 완자는 오래 두기 좋고 국수, 전골, 간단한 국물 요리에 넣으면 금방 든든해집니다.",
-        "storage": "냉장으로는 2~3일, 냉동하면 더 오래 보관할 수 있으며 조리 전 완전히 해동하지 않아도 됩니다."
+        "description": "대만식 돼지고기 완자는 탱글탱글한 식감이 특징이에요. 국수나 전골에 넣으면 국물 맛이 잘 배어요.",
+        "storage": "포장지에 적힌 대로 냉장 또는 냉동 보관하세요. 생제품인지 익힌 제품인지 확인하고 포장지의 조리법에 따라 가열하세요."
       }
     },
     "intro": "台灣經典豬肉貢丸以新鮮後腿肉捶打製成，口感扎實彈牙、肉汁豐沛。在忙碌沒空熬高湯的平日晚上，只要水滾丟入兩顆貢丸，再撒入小白菜、青蔥與白胡椒粉，5 分鐘便是一碗鮮美甘甜的家常貢丸湯；切十字花刀後與水蓮或高麗菜同炒，也能為蔬菜增添肉香與飽足感。Bloom Kitchen 收錄貢丸湯麵、水蓮貢丸湯等多道快手湯麵料理。"
@@ -3815,9 +3815,9 @@
     ],
     "labels": {
       "zh-TW": "水蓮",
-      "en": "Water lily stem",
+      "en": "Water lily stems",
       "ja": "水蓮",
-      "ko": "연꽃줄기"
+      "ko": "수련 줄기"
     },
     "categoryLabels": {
       "zh-TW": "蔬菜",
@@ -3827,15 +3827,15 @@
     },
     "localeCopy": {
       "en": {
-        "description": "Water lily stem is crisp and lightly fragrant, making it a popular Taiwanese water vegetable for fast stir-fries and simple soups.",
-        "storage": "Wrap water lily stem in a paper towel and refrigerate it, then cook it within 2 to 3 days and wash it right before using."
+        "description": "Water lily stems are crisp and lightly fragrant, making them a popular Taiwanese vegetable for fast stir-fries and simple soups.",
+        "storage": "Wrap the stems in a paper towel and refrigerate them. Cook within 2 to 3 days and wash just before using."
       },
       "ja": {
         "description": "水蓮はしゃきっとした食感とやさしい香りがあり、さっと炒める料理や軽いスープで人気の台湾野菜です。",
         "storage": "キッチンペーパーで包んで冷蔵し、2〜3日以内に調理してください。洗うのは使う直前がおすすめです。"
       },
       "ko": {
-        "description": "연꽃줄기는 아삭한 식감과 은은한 향이 있어 빠른 볶음과 가벼운 국물 요리에 인기 있는 대만 채소입니다.",
+        "description": "수련 줄기는 아삭한 식감과 은은한 향이 있어 빠른 볶음과 가벼운 국물 요리에 인기 있는 대만 채소입니다.",
         "storage": "키친타월로 감싸 냉장 보관하고 2~3일 안에 조리하세요. 씻는 것은 사용 직전에 하는 편이 좋습니다."
       }
     },

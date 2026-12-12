@@ -66,7 +66,7 @@ intro: Cold-smoked salmon stays raw; only the eggs get heat. Keep salmon in neat
 steps:
 - Rest 80 g smoked salmon from the fridge 5 minutes, keeping slices intact; slice 1/2 tomato and set aside.
 - Beat 2 eggs with a pinch each of salt and pepper.
-- "Skillet on low with 1 tbsp olive oil; pour in eggs and push gently from the edges toward the center, scrambling 1–2 minutes until about 70% set (surface still slightly moist), then remove from heat."
+- "Heat 1 tbsp olive oil on low and pour in eggs. Push gently from the rim to the center and check after 1–2 minutes. Cook until the egg sets and reaches 71°C in the center."
 - Layer scrambled eggs on a large plate, top with smoked salmon slices, and arrange tomato alongside; toast bread soft if using and add to the plate.
 - Finish with 1 tsp lemon juice and a little black pepper; serve right away for the best flavor.
 storage: Eat the same day; use opened salmon promptly.

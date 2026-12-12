@@ -32,6 +32,9 @@ ingredients:
   unit: stalk
   isCore: false
 seasonings:
+- name: Water
+  amount: '1'
+  unit: tsp
 - name: Salt
   amount: pinch
   unit: ''
@@ -49,7 +52,7 @@ steps:
 - Slice 120 g mushrooms; beat 2 eggs with 1 tsp water and a pinch of salt; slice 1 scallion into rounds.
 - "Heat 1 tbsp olive oil in a skillet over medium heat; spread mushrooms in one layer and cook 2–3 minutes until they release water, dry again, and edges lightly brown."
 - "Push mushrooms to one side; pour in eggs; when edges set, gently push into soft curds over about 1 minute."
-- "Fold everything together; drizzle 0.5 tsp soy sauce, taste, and scatter scallions; eggs should stay moist around the mushrooms."
+- "Drizzle ½ tsp soy sauce by the mushrooms and gently fold. Cook until the egg sets and reaches 71°C in the center. Sprinkle scallions and serve."
 tips:
 - Another 1 tsp water in the eggs adds silkiness.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

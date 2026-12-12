@@ -51,8 +51,8 @@ featured: false
 publishedAt: "2026-06-09"
 updatedAt: "2026-09-30"
 ingredients:
-  - name: 綜合蕈菇
-    amount: "120"
+  - name: きのこミックス
+    amount: '120'
     unit: g
     isCore: true
   - name: チーズ
@@ -63,6 +63,10 @@ ingredients:
     amount: "180"
     unit: g
     isCore: true
+  - name: にんにく
+    amount: '2'
+    unit: 片
+    isCore: false
 seasonings:
   - name: オリーブオイル
     amount: "1"

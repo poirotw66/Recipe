@@ -53,7 +53,7 @@ steps:
 - Toss chicken strips with 0.75 tsp soy sauce; rest 5–10 minutes (reserve the remaining 0.75 tsp soy sauce for cooking).
 - "Heat 1 tbsp olive oil in a skillet over medium heat; stir-fry onion 2–3 minutes until translucent with lightly caramelized edges."
 - Push onion to the side; lay chicken in a single layer; rest 1 minute, then stir-fry 2 minutes until the surface turns white.
-- Stir-fry over high heat 1–2 minutes until the center shows no pink; drizzle in the remaining 0.75 tsp soy sauce and toss until lightly glazed.
+- "Stir-fry over high heat 1–2 minutes. Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C. Add remaining ¾ tsp soy sauce and toss to reduce."
 - Turn off heat; stir in 1 tsp sesame oil; spoon over rice and serve.
 tips:
 - Add sesame oil last for a cleaner aroma.

@@ -56,7 +56,7 @@ steps:
 - "Heat 1 tbsp olive oil in a skillet over medium heat; sauté garlic 30 seconds until fragrant."
 - "Add preserved radish and stir-fry over medium heat 1–2 minutes until aromatic (do not let it scorch)."
 - "Pour beaten egg down the pan edge; lower to medium-low and gently push from the edges toward the center into soft curds (about 1–2 minutes)."
-- "Turn off heat when eggs are about 70% set (residual heat will finish them); taste—cai po is usually salty enough without extra salt."
+- "Continue stirring on low. Cook until the egg sets and reaches 71°C in the center. Taste before adding salt, as the radish is salty."
 - Spoon cai po egg and juices over rice; optional scallions or white pepper on top.
 storage: Best fresh; microwave reheat about 1 minute.
 faqs:

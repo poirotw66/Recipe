@@ -51,11 +51,11 @@ tags:
 - Main dish
 intro: Use hot-pot slices or thin lean beef; cook noodles al dente and add beef at the end for tenderness.
 steps:
-- Slice beef 100 g thinly against the grain; cut tomato 1 into chunks; prepare noodles 1 serving per package directions.
-- Bring a pot of salted water to a boil; cook noodles 7–10 minutes per package until springy, drain, and portion into a large bowl.
-- Heat 1 tbsp olive oil in a skillet over medium-high heat; cook tomato chunks 2–3 minutes until slightly softened and juicy.
+- "Cut 1 tomato into chunks. On a separate board slice 100 g beef across the grain, 1 cm thick. Wash hands and tools. Set out 1 portion of noodles."
+- "Heat 1 tbsp olive oil over medium in a soup pot. Cook the tomato for 2–3 minutes and crush half with a spatula."
 - Add 1 tbsp tomato paste, 1 tbsp soy sauce, ½ tsp sugar, and 500 ml water; bring to a boil over high heat, then simmer on medium-low 5 minutes until flavors meld.
-- Raise heat to high; add beef slices and separate with chopsticks; cook 1–2 minutes until just colored; turn off heat (do not overcook).
+- "While the soup simmers, boil the noodles in a separate pot according to the package. Drain when springy and place in a large bowl."
+- "Slip the beef slices one by one into the boiling soup and separate them. Simmer, testing the thickest slice sideways with a thermometer. At 63°C transfer to a clean plate and rest for at least 3 minutes."
 - Ladle hot broth and beef over the noodles; top with scallions or black pepper if desired; serve hot.
 tips:
   - "Add beef last—within about 2 minutes of a rolling boil—for the best texture."

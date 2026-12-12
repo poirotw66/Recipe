@@ -53,7 +53,7 @@ seasonings:
   - name: "sea salt"
     amount: "1/2"
     unit: "tsp"
-  - name: "meat sauce"
+  - name: "Beef gravy"
     amount: "150"
     unit: "ml"
   - name: "cheese sauce"

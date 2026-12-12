@@ -30,9 +30,6 @@ relatedIngredients:
 - 雞蛋
 customAdditions: []
 ingredients:
-- name: 水
-  amount: "500"
-  unit: 毫升
 - name: 豆腐
   amount: "100"
   unit: 公克

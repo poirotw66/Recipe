@@ -1,3 +1,4 @@
+import { cooking } from "../i18n/cooking";
 import { trackRecipe } from "./engagement";
 import { checkTimes, clockText, readDuration, remainingSeconds } from "./cook-timer.js";
 
@@ -6,6 +7,17 @@ type Timer = { index: number; end: number | null; left: number };
 export function initCookingMode() {
   const dialog = document.querySelector<HTMLDialogElement>(".cook-mode");
   if (!dialog?.showModal) return;
+  const c = cooking[dialog.dataset.locale as keyof typeof cooking];
+  function durations(text: string) {
+    // Normalize translated units before using the same conservative range parser.
+    if (dialog?.dataset.locale === "zh-TW") return checkTimes(text);
+    if (/less than|shorter|within|refrigerat|冷蔵|以内|短く|냉장|이내|짧게/i.test(text)) return [];
+    return checkTimes(text
+      .replace(/(\d)\s+to\s+(?=\d)/gi, "$1–")
+      .replace(/\b(?:hours?|hrs?)\b|時間|시간/gi, "小時")
+      .replace(/\b(?:minutes?|mins?)\b|分間?|분/gi, "分鐘")
+      .replace(/\b(?:seconds?|secs?)\b|秒間?|초/gi, "秒"));
+  }
   const get = <T extends HTMLElement = HTMLElement>(selector: string) => dialog.querySelector<T>(selector)!;
   const launch = document.querySelector<HTMLElement>(".cook-launch")!;
   const dock = document.querySelector<HTMLButtonElement>(".timer-dock")!;
@@ -55,25 +67,25 @@ export function initCookingMode() {
       timer.end = null;
       timer.left = 0;
       pause.hidden = true;
-      status.textContent = "時間到，請檢查";
+      status.textContent = c.alert;
       chime();
     }
     const text = clockText(left);
     const clock = get('[role="timer"]');
     if (clock.textContent !== text) clock.textContent = text;
     dock.toggleAttribute("data-done", !left);
-    dock.textContent = "第 " + (timer.index + 1) + " 步 · " +
-      (left ? (timer.end === null ? "已暫停 " : "") + text : "時間到，請檢查");
+    dock.textContent = c.step + " " + (timer.index + 1) + " · " +
+      (left ? (timer.end === null ? c.paused + " " : "") + text : c.alert);
   }
 
   function displayTimer() {
     get("[data-setup]").hidden = !!timer;
     get("[data-active]").hidden = !timer;
     dock.hidden = !timer || dialog!.open;
-    get("[data-stage]").textContent = timer ? "第 " + (timer.index + 1) + " 步計時" : "步驟計時";
+    get("[data-stage]").textContent = timer ? c.step + " " + (timer.index + 1) + " · " + c.timer : c.timer;
     pause.hidden = !timer?.left;
-    pause.textContent = timer?.end === null ? "繼續" : "暫停";
-    status.textContent = !timer ? "" : !timer.left ? "時間到，請檢查" : timer.end === null ? "已暫停" : "";
+    pause.textContent = timer?.end === null ? c.resume : c.pause;
+    status.textContent = !timer ? "" : !timer.left ? c.alert : timer.end === null ? c.paused : "";
     tick();
   }
 
@@ -91,7 +103,7 @@ export function initCookingMode() {
   get("[data-start]").onclick = () => {
     const left = readDuration(minutes.value.trim(), seconds.value.trim());
     if (!left) {
-      status.textContent = "請輸入 1 秒至 24 小時，秒數須小於 60。";
+      status.textContent = c.invalid;
       return;
     }
     timer = { index: current, left, end: null };
@@ -123,21 +135,27 @@ export function initCookingMode() {
     }
     progress.max = steps.length;
     progress.value = done;
-    get("[data-completed]").textContent = done === steps.length ? "全部完成" : "已完成 " + done + " 步";
+    get("[data-completed]").textContent = c.done + " " + done + "/" + steps.length;
+    get(".finish").hidden = done !== steps.length;
     const checked = steps[current].box.checked;
     check.setAttribute("aria-pressed", String(checked));
-    check.textContent = checked ? "✓ 已完成，可取消" : "標記這步完成";
+    check.textContent = checked ? c.undo : c.check;
   }
 
   function showStep(index: number) {
     current = index;
     const step = steps[index];
-    get("[data-index]").textContent = "第 " + (index + 1) + " / " + steps.length + " 步";
-    get("[data-instruction]").textContent = step.text;
+    get("[data-index]").textContent = c.step + " " + (index + 1) + " / " + steps.length;
+    const scene = step.row.querySelector(".step-scene")!.cloneNode(true) as HTMLElement;
+    scene.querySelectorAll("img").forEach(img => { img.loading = "eager"; });
+    get("[data-scene]").replaceChildren(scene);
+    get("[data-instruction]").replaceChildren(...Array.from(
+      step.row.querySelector("label span")!.childNodes, node => node.cloneNode(true)
+    ));
     prev.disabled = !index;
-    next.textContent = index === steps.length - 1 ? "回到食譜" : "下一步";
+    next.textContent = index === steps.length - 1 ? c.back : c.next;
     updateChecks();
-    const choices = checkTimes(step.text);
+    const choices = durations(step.text);
     presets.replaceChildren();
     for (const value of choices) {
       const button = document.createElement("button");
@@ -154,12 +172,14 @@ export function initCookingMode() {
   function open(index: number) {
     const list = get("[data-ingredients] ul");
     const size = document.querySelector("#ingredients output")?.textContent;
-    get("[data-ingredients] summary").textContent = "查看食材用量" + (size ? " · " + size : "");
+    get("[data-ingredients] summary").textContent = c.amounts + (size ? " · " + size : "");
     list.replaceChildren();
     for (const item of document.querySelectorAll<HTMLElement>("#ingredients [data-amount]")) {
       const row = document.createElement("li");
       const value = document.createElement("strong");
       value.textContent = item.textContent;
+      const icon = item.closest("li")?.querySelector("img");
+      if (icon) row.append(icon.cloneNode(true));
       row.append(item.dataset.name!, value);
       list.append(row);
     }
@@ -170,6 +190,7 @@ export function initCookingMode() {
   check.onclick = () => {
     steps[current].box.click();
     updateChecks();
+    if (!get(".finish").hidden) get(".mode-content").scrollTop = 0;
   };
   get("[data-close]").onclick = () => dialog.close();
   dialog.onclose = displayTimer;
@@ -180,15 +201,19 @@ export function initCookingMode() {
     const undone = steps.findIndex(step => !step.box.checked);
     open(timer?.index ?? Math.max(0, undone));
   };
-  get("[data-help] div").append(document.querySelector("#rescue .remedy")!.cloneNode(true));
+  const remedy = document.querySelector("#rescue .remedy");
+  if (remedy) get("[data-help] div").append(remedy.cloneNode(true));
   steps.forEach(({ row, text }, index) => {
-    const time = checkTimes(text)[0];
+    const card = row.querySelector<HTMLButtonElement>(".step-open")!;
+    card.disabled = false;
+    card.onclick = () => open(index);
+    const time = durations(text)[0];
     if (!time) return;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "time-check";
-    button.textContent = "計時 " + clockText(time);
-    button.setAttribute("aria-label", "第 " + (index + 1) + " 步開啟計時器");
+    button.textContent = c.timer + " " + clockText(time);
+    button.setAttribute("aria-label", c.step + " " + (index + 1) + " " + c.timer);
     button.onclick = () => open(index);
     row.append(button);
   });

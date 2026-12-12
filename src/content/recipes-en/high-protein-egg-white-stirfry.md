@@ -58,7 +58,7 @@ steps:
 - After pouring, let sit about 10 seconds so the bottom sets slightly, then use a spatula to push gently from the outer edge toward the center; about 1 minute to form large soft curds (better texture than scrambling into fine bits).
 - Turn heat to high, add diced cucumber, and stir-fry about 1 minute until bright green and still slightly crisp.
 - Sprinkle a pinch of white pepper, fold quickly 10 seconds, taste, and add a little more salt if needed.
-- Once the egg whites are fully set with no liquid center, transfer immediately to a plate; serve with rice or sweet potato if desired.
+- "When the whites are set and reach 71°C inside, serve. Spread out thicker curds and keep cooking if any transparent egg remains."
 storage: Best eaten immediately. Cool any leftovers promptly, refrigerate in a sealed container, eat within 1 day, and reheat until steaming hot throughout.
 faqs:
 - question: Can I use liquid egg whites?

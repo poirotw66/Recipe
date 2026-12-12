@@ -30,13 +30,11 @@ steps:
 - Preheat a Korean spicy stew pot or thick-bottomed small pot over medium heat for 1 minute. Add 1 tbsp Korean sesame
   oil, sauté 1 tbsp minced garlic and onion strips until translucent, then add 1.5 tbsp gochujang and stir until
   fragrant and the oil turns red (about 1 minute; do not scorch).
-- Add 6 shrimp and stir-fry over high heat until pink and curled (about 1–2 minutes) to lock in seafood flavor.
-- Pour in 400 ml broth and 1 tbsp soy sauce. Bring to a boil over high heat, then reduce to medium-low. Add clams
-  200 g and squid 150 g, cover, and simmer 5–8 minutes until clams open and squid is cooked through.
+- "Bring 400 ml broth to a boil and add the clams. Boil 3–5 minutes after they open. Remove cooked clams and discard any that remain closed."
+- "Taste with a clean spoon, adding up to 1 tbsp soy sauce gradually. Cook shrimp and squid in the broth until the shrimp turn pearly white and squid is fully cooked."
 - Lower the heat. Scoop 1 pack soft tofu in large chunks into the center of the pot. Gently push along the edge
   so broth flows over the tofu without vigorous stirring (simmer 2 more minutes until piping hot).
-- Before turning off the heat, crack in 1 egg and wait until both the white and yolk are fully set. Top with scallions
-  and 1 tsp sesame seeds and serve boiling hot in the pot.
+- "Add 1 egg, cover and cook on low until white and yolk set. Return cooked clams and heat through. Sprinkle with scallions and 1 tsp sesame seeds."
 tips:
 - Discard clams that remain closed after cooking. Add the tofu near the end and move it gently so it stays in large
   pieces.

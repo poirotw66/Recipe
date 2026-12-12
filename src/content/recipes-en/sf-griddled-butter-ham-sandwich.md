@@ -23,13 +23,13 @@ tags:
   - Handheld mains
 intro: "Butter and toast the cut sides of the rolls over low heat. Warm the ham, fry the eggs, and cook the wedges with the listed olive oil and seasonings; assemble the rolls with cheese, ham, and eggs."
 steps:
-  - "Split 2 bread rolls horizontally and spread butter as needed on the cut sides. Prepare 100 g ham, 40 g cheese, 2 raw eggs, and 250 g potato wedges."
-  - "Heat a skillet over low and toast the cut sides of the rolls until golden; set aside."
-  - "In the same skillet over medium heat, warm 100 g ham through and set aside."
-  - "Melt a little butter in the skillet. Add 2 eggs, cover, and cook for 2–3 minutes. Cook ordinary eggs until both white and yolk are firm; use pasteurized eggs if serving runny."
-  - "Toss 250 g potato wedges with 1 tbsp olive oil. Roast at 350°F (180°C) or pan-fry until golden; season with 1/3 tsp sea salt and 1/4 tsp black pepper."
-  - "Layer 40 g cheese, the ham, and the eggs on the rolls; cover with the other half. If the cheese has not melted, return the sandwich to the skillet, cover, and warm over low heat until melted."
-  - "Drizzle 2 tbsp maple syrup over the sandwich, serve with the wedges, and eat hot."
+  - "Preheat oven to 200°C. Cut potatoes into 1.5 cm wedges. Pat 250 g dry and toss with 1 tbsp olive oil, sea salt and pepper. Spread on a baking tray."
+  - "Roast for 25–30 minutes, turning once halfway. Meanwhile split 2 rolls and spread 8 g butter across the cut faces."
+  - "After turning the potatoes, toast rolls cut-side down in a skillet over low heat until golden. Remove and turn cut-side up."
+  - "In the same pan heat 100 g cooked ham to 74°C in the center. Divide between the bottom halves and add 20 g cheese to each."
+  - "Melt the remaining 4 g butter, crack in 2 eggs and cook covered on low until whites and yolks set."
+  - "Top each roll with an egg and close. Check the biggest potato wedge with a fork. Roast a few more minutes if still firm."
+  - "Serve with potatoes and 1 tbsp maple syrup per sandwich to drizzle just before eating."
 tips:
   - "Spread butter on the cut sides and toast over low heat; set the rolls aside before warming the ham in the same skillet."
   - "Cover the eggs and cook for 2–3 minutes. Cook ordinary eggs until both white and yolk are firm; use pasteurized eggs if serving them runny."
@@ -75,8 +75,8 @@ seasonings:
     amount: "1"
     unit: tbsp
   - name: Butter
-    amount: "as needed"
-    unit: ""
+    amount: '12'
+    unit: g
   - name: sea salt
     amount: 1/3
     unit: tsp

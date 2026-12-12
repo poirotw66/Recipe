@@ -72,13 +72,13 @@ seasonings:
   unit: ''
 intro: Pat cod completely dry before breading; medium-high oil keeps the crust crisp.
 steps:
+- "Dice ½ tomato. Mix 2 tbsp yogurt with 1 tbsp lemon juice and a little salt. Chill the tomato and dressing separately."
 - Pat cod fillet completely dry on both sides; season lightly with salt and pepper; beat 1 egg and spread 3 Tbsp flour on a shallow plate.
-- Dice 1/2 tomato; mix 2 Tbsp yogurt with 1 Tbsp lemon juice and a pinch of salt into tartar-style sauce; chill until needed.
 - Dredge fish in flour, egg, then flour again; pat off excess so the coating stays thin and even.
 - Pour about 0.5 cm olive oil into a skillet; heat over medium to roughly 170°C (small bubbles around a chopstick).
-- Place fish in the pan; fry one side 3 minutes until golden without flipping often; flip and fry 3 more minutes until the other side is golden and the center is opaque and flakes easily with a fork.
+- "Fry cod for 3 minutes until the crust sets, turn and fry for another 3 minutes. Continue cooking until the thickest part reaches 63°C."
 - Transfer to a rack and drain 2 minutes so the crust stays crisp.
-- Plate the fish with tartar sauce and lemon wedges.
+- "Plate with diced tomato and lemon yogurt sauce."
 storage: Best eaten immediately; crust softens when chilled.
 featured: false
 publishedAt: '2026-06-03'

@@ -23,11 +23,11 @@ tags:
   - Open sandwiches
 intro: "Toast the Danish and prepare the smoked beef first. Poach the eggs last, then assemble and use the listed tablespoon of mustard sauce."
 steps:
-  - "Slice 2 Danish pastries crosswise; butter the cut sides and bake at 180°C / 350°F 5–7 minutes until golden and lightly crisp."
-  - "Rest 160 g smoked beef from the fridge until lightly softened, keeping slices intact; measure 1 tbsp mustard sauce into a small bowl and set aside."
-  - "Bring a saucepan of water to a boil with 1 tbsp vinegar; reduce to low, stir a whirlpool with a spoon, crack in 2 eggs, and poach about 3 minutes; drain well."
-  - "Brush 1 tbsp olive oil on toasted Danish; layer smoked beef slices and top with 2 poached eggs."
-  - "Sprinkle 1/3 tsp sea salt and 1/4 tsp cracked black pepper, dot with the measured 1 tbsp mustard sauce, and serve hot."
+  - "Preheat oven to 180°C. Split 2 Danish pastries and toast cut-side up for 5–7 minutes until crisp. Brush with 1 tbsp olive oil in total."
+  - "Spread 160 g cooked smoked beef in a skillet on medium-low, turning until each slice steams. Move to a clean plate."
+  - "Simmer 6 cm water with 1 tbsp white vinegar. Crack 2 eggs into separate bowls and slide in from opposite sides. Poach on low until whites and yolks set."
+  - "Drain with a slotted spoon and blot the bottom of the spoon. Divide smoked beef between the pastries and top each with an egg."
+  - "Use ¼ tsp pepper and 1 tbsp mustard across both servings. Taste the beef before adding up to ⅛ tsp sea salt in total."
 tips:
   - "Brush the toasted pastry with olive oil before adding the beef and eggs; portion the 1 tbsp mustard sauce over the assembled tops."
 storage: Serve freshly made when possible. Refrigerate leftovers within 2 hours
@@ -64,13 +64,16 @@ seasonings:
     amount: "1"
     unit: tbsp
   - name: sea salt
-    amount: 1/3
+    amount: '1/8'
     unit: tsp
   - name: cracked black pepper
     amount: 1/4
     unit: tsp
   - name: mustard sauce
     amount: "1"
+    unit: tbsp
+  - name: White vinegar
+    amount: '1'
     unit: tbsp
 faqs:
   - question: "How can I keep the poached egg from wetting the Danish pastry?"

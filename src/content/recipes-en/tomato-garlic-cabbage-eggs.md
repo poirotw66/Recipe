@@ -49,11 +49,11 @@ tags:
 intro: Cook tomato until it releases juice so cabbage picks up tang before eggs go in.
 steps:
 - Dice tomato 1; slice cabbage 130 g; beat 2 eggs; mince 2 garlic cloves. Have a pinch of salt and 0.5 tsp soy sauce ready.
-- "Heat 1 tbsp olive oil in a skillet over medium heat; sauté garlic 20 seconds until fragrant."
-- "Add tomato; stir-fry over medium heat 2 minutes until slightly soft and juicy, skins curling."
-- Add cabbage and stir-fry 2 minutes until slightly softened and edges translucent but still crisp.
-- "Push vegetables to the side, pour in eggs; over low heat wait for edges to set, then gently push into soft curds with a spatula (about 1 minute)."
-- "Toss everything together; drizzle with soy sauce and salt. Serve when eggs are half-set and silky with clear garlic aroma."
+- "Heat 1 tsp olive oil over medium-low. Pour in eggs and push into large curds once edges set. Cook until the egg sets and reaches 71°C in the center. Remove."
+- "In the remaining 2 tsp oil, sauté half the garlic on medium. Add thinly sliced cabbage stems, then leaves and stir until slightly wilted."
+- "Add tomatoes and remaining garlic. Stir until tomatoes release juice and cabbage stems bend."
+- "Push vegetables aside and reduce tomato juices in the center until slightly thick. Stir in ½ tsp soy sauce and taste for salt."
+- "Return egg curds and fold gently from the bottom until hot and coated in tomato juice. Serve."
 tips:
 - Lower heat after eggs for a softer scramble.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.

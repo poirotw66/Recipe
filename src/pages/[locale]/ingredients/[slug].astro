@@ -1,4 +1,5 @@
 ---
+import IngredientPoster from "../../../components/IngredientPoster.astro";
 import JsonLd from "../../../components/JsonLd.astro";
 import RecipeCard from "../../../components/RecipeCard.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
@@ -12,7 +13,6 @@ import {
   buildIngredientIntro,
   formatIngredientRecipesLead,
   getIngredientBySlug,
-  getIngredientCategoryLabel,
   getIngredientLabel,
   getIngredientStorage,
   getRecipesByIngredient,
@@ -55,7 +55,6 @@ const relatedRecipes = relatedRecipeEntries.slice(0, 6);
 const recipeCount = relatedRecipeEntries.length;
 const ingredientIntro = buildIngredientIntro(ingredient, locale, recipeCount);
 const ingredientName = getIngredientLabel(ingredient, locale);
-const ingredientCategory = getIngredientCategoryLabel(ingredient, locale);
 const canonical = localePath(locale, `/ingredients/${ingredient.slug}`);
 const relatedScenarios = ingredient.relatedScenarios
   .map((scenarioSlug) => getScenarioBySlug(scenarioSlug))
@@ -103,10 +102,9 @@ const relatedRecipeListJsonLd =
         <span>{ingredientName}</span>
       </nav>
 
+      <IngredientPoster item={ingredient} locale={locale} />
       <section class="recipe-hero">
         <div>
-          <p class="eyebrow">{ingredientCategory}</p>
-          <h1 class="page-title">{ingredientName}</h1>
           <p class="page-copy">{ingredientIntro}</p>
           <div class="chip-row">
             {ingredient.aliases.map((alias) => <span class="chip note">{alias}</span>)}

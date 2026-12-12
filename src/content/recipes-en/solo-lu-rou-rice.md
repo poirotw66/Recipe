@@ -44,7 +44,7 @@ ingredients:
   isCore: false
 seasonings:
 - name: Soy sauce
-  amount: '3'
+  amount: '1'
   unit: tbsp
 - name: Rice wine
   amount: '2'
@@ -55,14 +55,17 @@ seasonings:
 - name: Water
   amount: '200'
   unit: ml
+- name: Cooking oil
+  amount: '1'
+  unit: tbsp
 intro: Fried shallot crisps are the soul of the dish; reduce the braising liquid until thick so it clings to rice.
 steps:
 - Peel 2 shallots and slice thin. Place 1 bowl of cooked rice in a large bowl to keep warm.
-- Heat a small saucepan over medium-high heat with 2 tbsp oil (or fat rendered from the pork). Fry the shallot slices until golden and lightly crisp to make fried shallot crisps; set most aside for garnish.
+- "Cook sliced shallots with 1 tbsp oil over medium-low heat until light gold. Lift out with a clean spoon, leaving the oil behind."
 - In the same pot, add ground pork 150 g and stir-fry 3–4 minutes until the color changes, fat releases, and the meat breaks apart slightly.
-- Add 3 tbsp soy sauce, 2 tbsp rice wine, 200 ml water, and 1 tsp rock sugar. Stir well and bring to a boil over high heat.
+- "Turn off heat and move the pot away from the burner. Add a mixture of 1 tbsp soy sauce, 2 tbsp rice wine, 200 ml water and 1 tsp rock sugar. Return to heat and bring to a boil."
 - Lower to a simmer, cover, and braise 12–15 minutes. Every 5 minutes, gently stir once to keep it from sticking to the bottom.
-- Uncover and reduce over medium heat until the sauce is thick enough to coat a spoon. Taste and adjust salt and sweetness.
+- "Uncover and raise to medium. Check that the pork reaches 71°C inside before tasting. Stop when the sauce coats a spoon."
 - Spoon the braised pork with sauce over the rice and top with the reserved fried shallot crisps.
 storage: Refrigerate up to 3 days; add a little water when reheating.
 faqs:

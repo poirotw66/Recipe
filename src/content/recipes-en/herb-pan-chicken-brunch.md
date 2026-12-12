@@ -70,9 +70,9 @@ steps:
 - Split chicken breast 150 g from the side into even thickness and pat dry; cut broccoli 80 g into small florets, rinse, and drain.
 - Toss chicken with 1 tbsp lemon juice, a pinch of salt and black pepper, and 1 minced garlic clove; rest 10 minutes.
 - "Heat 1 tbsp olive oil in a skillet over medium-high; sear chicken 3 minutes on the first side until golden."
-- Flip, reduce to medium, and cook 2–3 minutes more until the center reaches 74°C or shows no pink when cut; rest 2 minutes, then slice against the grain.
+- "Flip and cook over medium 2–3 minutes more. Check the thickest piece with a food thermometer and continue cooking and checking until its center reaches 74°C. Rest for 2 minutes, then slice across the grain."
 - Add 1 tbsp olive oil to the same pan; stir-fry broccoli over medium heat 2 minutes until deep green and stems still slightly crisp.
-- Fry egg 1 sunny-side up (set whites, runny yolk) or scrambled in a clean spot over low heat; plate chicken, egg, and broccoli separately; drizzle remaining lemon juice.
+- "Fry 1 egg on low until white and yolk set or scramble it. Plate chicken, egg and vegetables separately and drizzle with remaining lemon juice."
 storage: "Refrigerate for 1-2 days. Reheat gently in a lightly oiled pan over medium-low heat or on medium microwave power."
 featured: false
 publishedAt: '2026-06-03'

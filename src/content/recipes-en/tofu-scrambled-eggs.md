@@ -51,7 +51,7 @@ steps:
 - In the same pan, add a little more oil if needed. Stir-fry the scallion whites until fragrant, about 20 seconds.
 - Pour in the eggs and lower to medium-low. Gently push from the edges inward into soft scrambled eggs, about 1–2 minutes—do not overcook.
 - Return the tofu. Add 1 tsp soy sauce and gently toss 30 seconds so the sauce clings.
-- Taste and add a pinch of salt if needed. Sprinkle the scallion greens and toss evenly.
+- "Cook until the egg sets and reaches 71°C in the center. Taste, add a pinch of salt if needed and stir in scallion greens."
 - Plate while hot and serve with rice.
 tips:
 - Keep tofu in large pieces so the pan does not turn mushy.

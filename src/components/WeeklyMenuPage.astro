@@ -1,0 +1,119 @@
+---
+import { weekLabels } from "../i18n/weekly-menu";
+import { localePath, type Locale } from "../lib/i18n";
+import { listRecipesForLocale } from "../lib/recipe-locale";
+import { buildLocalizedFridgeIngredients } from "../lib/fridge-tool";
+import { pantrySlug } from "../lib/recipe-art";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { budgets, defaults, partySizes, timeLimits, toMeal } from "../lib/weekly-menu.js";
+import "../styles/weekly-menu.css";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const w = weekLabels(locale);
+const weekdays = w.days.split(" ");
+const prefix = locale === "zh-TW" ? "" : "/" + locale;
+const originals = new Map((await listRecipesForLocale("zh-TW")).map(entry => [entry.slug, toMeal(entry)]));
+const catalog = (await listRecipesForLocale(locale)).map(entry => {
+  const original = originals.get(entry.slug)!;
+  return { ...toMeal(entry), cost: original.cost, dinner: original.dinner };
+})
+  .sort((a, b) => a.minutes - b.minutes || a.title.localeCompare(b.title, locale));
+const pictures = Object.fromEntries(catalog.flatMap(meal =>
+  [...meal.food, ...meal.pantry].map(([name]) => [name, pantrySlug(name)])
+));
+const context = { locale, prefix, w, ingredients: buildLocalizedFridgeIngredients(locale), pictures };
+const example = [
+  "garlic-tomato-tofu-eggs", "scallion-chicken-rice-bowl", "ten-minute-udon-soup",
+  "solo-ginger-pork-rice", "garlic-mushroom-tofu-rice-bowl", "beef-broccoli-stirfry", "tomato-garlic-pasta"
+].map(slug => catalog.find(item => item.slug === slug)!);
+---
+<BaseLayout title={w.title+" · "+w.shopping} description={w.intro} locale={locale}
+  canonicalPath={localePath(locale,"/weekly-menu")} alternatePath="/weekly-menu/">
+  <div class="container weekly">
+    <p class="eyebrow">Bloom Kitchen</p>
+    <h1>{w.title}</h1>
+    <p>{w.intro} <a href="#shopping">{w.shopping} ↓</a></p>
+    <noscript>{w.js}</noscript>
+    <section id="incoming" class="note-row" hidden>
+      <strong id="incoming-title"></strong>
+      <label>{w.day}<select id="target-day"></select></label>
+      <button type="button" class="button primary" id="place-recipe">{w.place}</button>
+      <button type="button" class="button" id="dismiss-recipe">{w.cancel}</button>
+    </section>
+    <div class="settings" hidden>
+      <label>{w.size}
+        <select id="party-size">{partySizes.map(n => <option selected={n === defaults.people} value={n}>{w.people.replace("%", String(n))}</option>)}</select>
+      </label>
+      <label>{w.budget}
+        <select id="week-budget">{budgets.map(n => <option selected={n === defaults.budget} value={n}>{n ? "NT$" + n : w.any}</option>)}</select>
+      </label>
+      <label>{w.time}
+        <select id="minutes">{timeLimits.map(n => <option selected={n === defaults.minutes} value={n}>{n ? w.min.replace("%", String(n)) : w.any}</option>)}</select>
+      </label>
+      <button class="button primary" id="generate" type="button">{w.generate}</button>
+    </div>
+    <p id="notice" role="status"></p>
+    <p id="storage"></p>
+    <div class="week-columns">
+      <section>
+        <div class="heading-row"><h2>{w.meals}</h2><strong id="cost"></strong></div>
+        <p id="caution" role="status"></p>
+        <ol class="days">
+          {example.map((meal, i) => (
+            <li data-slug={meal.slug}>
+              <span class="day">{weekdays[i]}</span>
+              <a href={`${prefix}/recipes/${meal.slug}/`}>
+                <img src={meal.image} alt="" width="80" height="64" loading="lazy" />
+                <span><strong>{meal.title}</strong>
+                  <small>{w.min.replace("%", String(meal.minutes))} · {meal.equipment} · {w.each.replace("%", String(meal.cost))}</small>
+                </span>
+              </a>
+              <div class="actions" hidden>
+                <button type="button" data-swap aria-label={weekdays[i] + " " + w.swap}>{w.swap}</button>
+                <button type="button" data-pick aria-label={weekdays[i] + " " + w.pick}>{w.pick}</button>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <details>
+          <summary>{w.estimate}</summary>
+          <p>{w.pricing}</p>
+        </details>
+      </section>
+      <section id="shopping" hidden>
+        <div class="heading-row"><h2>{w.shopping}</h2><strong id="progress" aria-live="polite"></strong></div>
+        <p id="quantities"></p>
+        <div class="stock-note">
+          <span id="stock-message"></span>
+          <a href={localePath(locale, "/tools/fridge-recipe")}>{w.fridge} ↗</a>
+        </div>
+        <progress id="shopping-meter" aria-label={w.shopping}></progress>
+        <div class="copy-row">
+          <button type="button" class="button primary" id="copy">{w.copy}</button>
+          <button type="button" class="button" id="uncheck">{w.reset}</button>
+        </div>
+        <p id="copy-status" role="status"></p>
+        <textarea id="manual-copy" rows="6" aria-label={w.fallback} readonly hidden></textarea>
+        <h3>{w.food}</h3>
+        <div id="food"></div>
+        <h3>{w.pantry}</h3>
+        <div id="pantry"></div>
+      </section>
+    </div>
+    <dialog id="picker" aria-labelledby="pick-title">
+      <div class="heading-row">
+        <h2 id="pick-title">{w.pick}</h2>
+        <button type="button" id="close-picker" class="button">{w.close}</button>
+      </div>
+      <input type="search" id="meal-search" aria-label={w.search} placeholder={w.search} autofocus />
+      <div id="results"></div>
+    </dialog>
+    <script type="application/json" id="weekly-context" is:inline set:html={JSON.stringify(context).replace(/</g, "\\u003c")} />
+    <script type="application/json" id="weekly-data" is:inline set:html={JSON.stringify(catalog).replace(/</g, "\\u003c")} />
+  </div>
+</BaseLayout>
+<script>
+  import { startWeeklyMenu } from "../lib/weekly-menu-client";
+  startWeeklyMenu();
+</script>

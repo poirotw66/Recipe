@@ -57,7 +57,7 @@ steps:
 - Heat a skillet over medium-high heat with no oil or just a tiny drizzle. Add the ground pork, spread it in an even layer, and press apart with a spatula.
 - Stir-fry 3–4 minutes until the pork changes color and parts turn lightly browned and fragrant (moisture should dry out so it resembles minced pork topping).
 - Add the ginger shreds and stir-fry over medium heat for 1 minute until the ginger aroma is clear.
-- Add the remaining 1 tbsp soy sauce, 1/2 tsp sugar, and 2–3 tbsp water. Stir-fry over high heat until the sauce thickens and coats the meat.
+- "Add remaining 1 tbsp soy sauce, ½ tsp sugar and 2–3 tbsp water. Stir-fry on high until thick and glossy. Gather the pork and check for 71°C inside in several places before tasting."
 - Taste and adjust salt and sweetness. Spoon the pork topping with sauce over the rice; serve with blanched greens if you like.
 storage: Refrigerate topping up to 2 days; splash a little water when reheating.
 faqs:

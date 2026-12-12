@@ -34,13 +34,16 @@ ingredients:
 seasonings:
 - name: Cooking oil
   amount: '1'
-  unit: Tbsp
+  unit: tbsp
 - name: Soy sauce
   amount: '1'
-  unit: Tbsp
+  unit: tbsp
 - name: Sugar
   amount: 1/2
   unit: tsp
+- name: Water
+  amount: '2'
+  unit: tbsp
 tags:
 - One-bowl rice
 - Budget
@@ -51,7 +54,7 @@ steps:
 - Heat a skillet over medium heat with 1 Tbsp oil. When hot, add the onion and cook 3–4 minutes until translucent, soft, and lightly caramelized at the edges.
 - Pour in half the sauce and simmer about 30 seconds so the onion picks up flavor.
 - Pour the eggs evenly into the pan. Lower the heat, cover or keep on low, and cook 1–2 minutes until the eggs are about 70% set—surface firm, center still slightly runny.
-- Add the remaining sauce and gently swirl the pan to coat evenly. Taste and adjust salt or sweetness if needed.
+- "Add the other half of the sauce around the edge on low. Cook until the egg sets and reaches 71°C in the center."
 - Slide the onion and eggs with all the sauce over the rice. Serve right away while hot.
 tips:
 - Leave a little extra sauce if you like a moister bowl.

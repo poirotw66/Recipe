@@ -22,7 +22,7 @@ equipment:
 ingredients:
 - name: White rice
   amount: '2'
-  unit: cups
+  unit: cup
   isCore: true
 - name: Cabbage
   amount: 1/4
@@ -33,9 +33,15 @@ ingredients:
   unit: bowl
   isCore: true
 seasonings:
+- name: Water in inner pot
+  amount: 'to the fill line'
+  unit: ''
+- name: Water in outer pot
+  amount: '1'
+  unit: cup
 - name: Soy sauce
   amount: '1.5'
-  unit: Tbsp
+  unit: tbsp
 - name: Salt
   amount: pinch
   unit: ''

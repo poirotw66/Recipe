@@ -31,8 +31,7 @@ steps:
 - In the same pan, stir-fry julienned onion 1 minute until translucent; add carrot slices and stir 1 minute.
 - Add 1 tbsp soy sauce, 1 tsp sugar, and 3 tbsp water; boil over high heat, then simmer over medium-low 1–2 minutes
   until slightly thickened.
-- Gently return fish to the pan; spoon sauce over the fillets and swirl the pan off heat to coat (avoid flipping
-  hard so the fish does not break apart).
+- "Return fish and spoon sauce over it. Cook over medium-low until the thickest piece reads 63°C in the center from the side. Remove thinner pieces as they finish."
 - Transfer to a plate and serve hot while the glaze is hot.
 tips:
 - Check each fillet because thickness varies. Cook to 63°C / 145°F, or until opaque and easily flaked.

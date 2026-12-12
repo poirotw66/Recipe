@@ -29,7 +29,7 @@ intro: This recipe is for a pork knuckle labeled fully cooked; the oven step
 steps:
   - "Check that the pork knuckle is labeled fully cooked; thaw frozen product completely as directed on the package. Pat the skin dry. Preheat the oven to the package temperature, or 180°C / 350°F if no oven direction is given."
   - "Halve the potatoes, toss with a little oil, and roast until they begin to soften, about 15 minutes. Add the knuckle skin-side up and the corn, following the package heating directions. Remove sides once tender and hot through."
-  - "Reheat the knuckle for the package time and check the thickest center for 74°C / 165°F. If the skin is still soft, broil for 2–4 minutes to crisp it, watching closely to prevent scorching."
+  - "Reheat the knuckle for the package time and check with a thermometer for 74°C in the thickest part. If the skin is still soft, broil for 2–4 minutes, watching closely to prevent scorching."
   - "Warm the sauerkraut. Rest the knuckle for a few minutes, then serve with the potatoes, corn, sauerkraut, and mustard."
 tips:
   - Buy a product labeled fully cooked. Reheating time varies by weight and

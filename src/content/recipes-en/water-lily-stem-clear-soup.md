@@ -1,7 +1,7 @@
 ---
-title: Water Dropwort Clear Soup
+title: Water Lily Stems Clear Soup
 recipeId: water-lily-stem-clear-soup
-description: Minimal clear soup with water dropwort and tofu—low oil, low salt, light meals.
+description: Minimal clear soup with water lily stems and tofu—low oil, low salt, light meals.
 coverImage: /images/recipes/water-lily-stem-clear-soup.webp
 servings: 1
 prepTime: 5
@@ -21,13 +21,13 @@ equipment:
 tags:
 - Clear soup
 - Lighter meals
-intro: Little oil and seasoning—flavor from water dropwort and tofu themselves.
+intro: Little oil and seasoning—flavor from water lily stems and tofu themselves.
 steps:
-- Rinse 150 g water dropwort and cut into about 5 cm lengths. Cut 100 g tofu into 2 cm cubes. Rinse 2 ginger slices and set aside.
+- Rinse 150 g water lily stems and cut into about 5 cm lengths. Cut 100 g tofu into 2 cm cubes. Rinse 2 ginger slices and set aside.
 - Pour 600 ml water into a pot and bring to a rolling boil over high heat.
 - Add 2 ginger slices; simmer over medium-low 1 minute to release aroma.
 - Add tofu cubes; cook 2 minutes until heated through.
-- Add water dropwort; boil over high heat 1–2 minutes until bright green and still crisp.
+- Add water lily stems; boil over high heat 1–2 minutes until bright green and still crisp.
 - Lower heat; add 1/4 tsp salt and a pinch of white pepper; stir gently to combine.
 - Taste and ladle into a bowl. For extra aroma, drizzle a few drops of sesame oil before serving.
 tips:
@@ -53,7 +53,7 @@ featured: false
 publishedAt: "2026-06-03"
 updatedAt: "2026-12-12"
 ingredients:
-- name: Water dropwort
+- name: Water lily stems
   amount: "150"
   unit: g
   isCore: true

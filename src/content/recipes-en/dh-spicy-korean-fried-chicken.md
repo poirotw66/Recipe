@@ -31,9 +31,7 @@ steps:
   to marinate.
 - Spread 150 g Korean fried chicken mix in a deep plate; coat each piece evenly, press lightly, and shake off excess
   flour.
-- Fill the fryer with about 1.5 L neutral oil, or enough to fully submerge the chicken and use a kitchen thermometer
-  to confirm 170°C; fry chicken in batches over medium heat about 7 minutes until set on the outside and cooked
-  through inside (avoid crowding to keep oil temperature steady).
+- "Use up to 1.5 L neutral oil, staying below the fryer’s maximum fill line. Check for 170°C, then fry in batches for about 7 minutes. Lift out the thickest piece in each batch and check for 74°C inside. Continue cooking and recheck as needed."
 - Drain and rest on a wire rack 3–5 minutes so steam escapes from inside.
 - Raise oil temperature to 185°C; return chicken for a second fry 1.5–2 minutes until golden and crispy, then drain
   on a wire rack.

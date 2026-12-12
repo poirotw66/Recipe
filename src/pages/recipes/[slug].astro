@@ -7,13 +7,16 @@ import SocialCard from "../../components/SocialCard.astro";
 import trials from "../../data/kitchen-trials.json";
 import BatchList from "../../components/BatchList.astro";
 import PortionPicker from "../../components/PortionPicker.astro";
+import StepCard from "../../components/StepCard.astro";
+import { storyboard } from "../../lib/step-art";
 import CookingMode from "../../components/CookingMode.astro";
 import remedies from "../../data/recipe-remedies.json";
 import { adsenseReady } from "../../lib/site";
 import AdSlot from "../../components/AdSlot.astro";
 import JsonLd from "../../components/JsonLd.astro";
 import RecipeCard from "../../components/RecipeCard.astro";
-import RecipeImage from "../../components/RecipeImage.astro";
+import RecipePoster from "../../components/RecipePoster.astro";
+import { recipeArt } from "../../lib/recipe-art";
 import RecipeLayout from "../../layouts/RecipeLayout.astro";
 import { localesWithRecipeTranslation } from "../../lib/recipe-locale";
 import { getRelatedRecipes } from "../../lib/recipes";
@@ -44,6 +47,8 @@ const relatedGuides = guides.filter(guide => guide.recipes.includes(recipe.slug)
 const remedyMap: Record<string, string[]> = remedies;
 const [problem, cause, rescue] = remedyMap[recipe.slug];
 const pilot = relatedGuides.some(guide => guide.path === "/guides/stir-fry-moisture/" && guide.recipes.includes(recipe.slug));
+const art = recipeArt(recipe);
+const frames = storyboard(recipe.data.steps, [...art.rows, ...art.pieces], "zh-TW", recipe.slug);
 const references = recipe.data.references ?? [];
 const allRecipes = await getCollection("recipes");
 const relatedRecipes = getRelatedRecipes(allRecipes, recipe.slug, 3);
@@ -84,14 +89,28 @@ const introTailLink = getRecipeIntroTailLink(
         <span>{recipe.data.title}</span>
       </nav>
 
-      <section class="recipe-hero">
-        <div>
-          <div class="recipe-actions">
-            <p class="eyebrow">{recipe.data.category}</p>
-            <span data-save-detail={recipe.slug}></span>
+      <RecipePoster recipe={recipe} art={art} locale="zh-TW">
+        <span slot="save" data-save-detail={recipe.slug}></span>
+        <Fragment slot="zoom"><button type="button" data-view-photo hidden aria-haspopup="dialog">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/>
+            </svg>
+            放大示意圖
+          </button>
+          <dialog class="food-photo" aria-label={`${recipe.data.title}料理示意圖`}>
+            <form method="dialog"><strong>{recipe.data.title} · 料理示意圖</strong><button>關閉大圖</button></form>
+            <div><img alt={`${recipe.data.title}料理示意圖`} loading="lazy" src={recipe.data.coverImage} /></div>
+          </dialog></Fragment>
+        <div class="recipe-key-facts" aria-label="快速判斷資訊">
+            <span class="chip chip-emphasis">總時間 {recipe.data.totalTime} 分鐘</span>
+            <span class="chip chip-tool">{recipe.data.equipment[0] ?? recipe.data.category}</span>
+            <span class="chip">{recipe.data.difficulty}</span>
+            <span class="chip note">原配方 {recipe.data.servings} 人份</span>
+            {recipe.data.calories && <span class="chip note">{recipe.data.calories} kcal</span>}
           </div>
-          <h1 class="page-title">{recipe.data.title}</h1>
-          <p class="page-copy">{recipe.data.description}</p>
+      </RecipePoster>
+      <div class="recipe-overview">
+        <p class="page-copy">{recipe.data.description}</p>
           {
             recipe.data.restaurantSource && (
               <p class="page-copy note">
@@ -101,21 +120,7 @@ const introTailLink = getRecipeIntroTailLink(
               </p>
             )
           }
-
-          <div class="recipe-key-facts" aria-label="快速判斷資訊">
-            <span class="chip chip-emphasis">總時間 {recipe.data.totalTime} 分鐘</span>
-            <span class="chip chip-tool">{recipe.data.equipment[0] ?? recipe.data.category}</span>
-            <span class="chip">{recipe.data.difficulty}</span>
-            <span class="chip note">原配方 {recipe.data.servings} 人份</span>
-            {recipe.data.calories && <span class="chip note">{recipe.data.calories} kcal</span>}
-          </div>
-
-          <nav class="cook-links" aria-label="食譜快速導覽">
-            <a href="#ingredients">食材與人份</a>
-            <a href="#method">做法 {recipe.data.steps.length} 步</a>
-            <a href="#tips">保存與替代</a>
-          </nav>
-          <div class="chip-row recipe-detail-tags">
+        <div class="chip-row recipe-detail-tags">
             {recipe.data.equipment.slice(1).map((item) => <span class="chip note">{item}</span>)}
             {scenarioLinks.map((item) => <a class="chip" href={`/scenarios/${item.slug}/`}>{item.name}</a>)}
             {topicHubLinks.map((hub) => (
@@ -132,22 +137,7 @@ const introTailLink = getRecipeIntroTailLink(
               用這些食材試算冰箱料理
             </a>
           </div>
-        </div>
-
-        <div class="card recipe-hero__image">
-          <RecipeImage src={recipe.data.coverImage} alt={`${recipe.data.title}料理示意圖`} large />
-          <button type="button" data-view-photo hidden aria-haspopup="dialog">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/>
-            </svg>
-            放大示意圖
-          </button>
-          <dialog class="food-photo" aria-label={`${recipe.data.title}料理示意圖`}>
-            <form method="dialog"><strong>{recipe.data.title} · 料理示意圖</strong><button>關閉大圖</button></form>
-            <div><img alt={`${recipe.data.title}料理示意圖`} loading="lazy" src={recipe.data.coverImage} /></div>
-          </dialog>
-        </div>
-      </section>
+      </div>
 
       <section class="section section-compact">
         <div class="article recipe-intro">
@@ -203,11 +193,12 @@ const introTailLink = getRecipeIntroTailLink(
                 <p class="eyebrow">食材清單</p>
                 <h2>主要食材</h2>
                 <ul class="detail-list">
-                  {recipe.data.ingredients.map((item) => {
+                  {recipe.data.ingredients.map((item, index) => {
                     const ingredient = relatedGuides.length > 0 && getIngredientByName(item.name);
                     return (
                     <li class={item.isCore ? "core-ingredient" : ""}>
                       <span>
+                        {art.rows[index] && <img class="food-icon" src={"/pantry/"+art.rows[index]+".webp"} alt="" width="42" height="42" loading="lazy"/>}
                         {ingredient ? <a href={`/ingredients/${ingredient.slug}/`} style="text-decoration: underline">{item.name}</a> : item.name}
                         {item.isCore && <span class="badge-core">核心</span>}
                       </span>
@@ -224,9 +215,12 @@ const introTailLink = getRecipeIntroTailLink(
                 <p class="eyebrow">調味準備</p>
                 <h2>調味與醬料</h2>
                 <ul class="detail-list">
-                  {recipe.data.seasonings.map((item) => (
+                  {recipe.data.seasonings.map((item, index) => (
                     <li>
-                      <span>{item.name}</span>
+                      <span>
+                        {art.seasonings[index] && <img class="food-icon" src={"/pantry/"+art.seasonings[index]+".webp"} alt="" width="42" height="42" loading="lazy"/>}
+                        {item.name}
+                      </span>
                       <strong data-name={item.name} data-amount={item.amount} data-unit={item.unit}>{item.amount}{item.unit}</strong>
                     </li>
                   ))}
@@ -253,8 +247,8 @@ const introTailLink = getRecipeIntroTailLink(
                 <ol class="steps-list steps-list--numbered">
                   {recipe.data.steps.map((step, index) => (
                     <li id={`step-${index + 1}`}>
-                      <label><span>{step}</span><input type="checkbox" aria-label={`完成第 ${index + 1} 步`} /></label>
-                    </li>
+                    <StepCard frame={frames[index]} text={step} index={index} locale={"zh-TW"} cover={recipe.data.coverImage} />
+                  </li>
                   ))}
                 </ol>
                 </form>
@@ -373,10 +367,7 @@ const introTailLink = getRecipeIntroTailLink(
   }
 </script>
 <style>
-  .recipe-actions, .food-photo form { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
-  .recipe-actions { min-height: 44px; }
-  .recipe-actions p { margin: 0; }
-  .recipe-hero__image { position: relative; }
+  .food-photo form { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
   [data-view-photo]:not([hidden]), .food-photo button {
     display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; cursor: pointer;
     background: var(--porcelain); border: 1px solid var(--bran-line); border-radius: var(--radius-md);
@@ -390,20 +381,7 @@ const introTailLink = getRecipeIntroTailLink(
   .food-photo button { flex: none; }
   .food-photo div { overflow: auto; overscroll-behavior: contain; }
   .food-photo img { display: block; width: 800px; max-width: none; }
-  @media (max-width: 900px) {
-    .recipe-hero > div:first-child { display: contents; }
-    .recipe-hero { gap: .7rem; }
-    .recipe-hero__image { grid-row: 3; }
-    .recipe-hero .page-title, .recipe-hero .page-copy, .recipe-hero .recipe-key-facts { margin: 0; }
-  }
-  .cook-links {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin-top: var(--space-4);
-    border-radius: var(--radius-md);
-    background: var(--note);
-  }
-  .cook-links a, .back-to-list {
+  .back-to-list {
     display: grid;
     place-items: center;
     min-height: 48px;
@@ -411,7 +389,7 @@ const introTailLink = getRecipeIntroTailLink(
     font-weight: 700;
     font-size: .94rem;
   }
-  .cook-links a:hover, .back-to-list { text-decoration: underline; text-underline-offset: .25em; }
+  .back-to-list { text-decoration: underline; text-underline-offset: .25em; }
   #ingredients, #method, #rescue, #tips, .cook-progress li { scroll-margin-top: 7rem; }
   #rescue { background: var(--note); border-top: 3px solid var(--egg-yolk); }
   .remedy h2 { font-size: 1.25rem; line-height: 1.5; margin: .4rem 0; }
@@ -438,6 +416,6 @@ const introTailLink = getRecipeIntroTailLink(
   .cook-progress li:has(:checked)::before { background: var(--note); color: var(--scallion-deep); }
   .back-to-list { margin-top: 1rem; }
   @media print {
-    .progress-actions, .cook-progress input, .back-to-list, .cook-links { display: none; }
+    .progress-actions, .cook-progress input, .back-to-list { display: none; }
   }
 </style>

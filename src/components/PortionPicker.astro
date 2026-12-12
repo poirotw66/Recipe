@@ -1,36 +1,42 @@
 ---
-interface Props { servings: number; baking: boolean; hasEgg: boolean }
-const { servings, baking, hasEgg } = Astro.props;
+import { cooking } from "../i18n/cooking";
+import type { Locale } from "../lib/i18n";
+interface Props { servings: number; baking: boolean; hasEgg: boolean; locale?: Locale }
+const { servings, baking, hasEgg, locale = "zh-TW" } = Astro.props;
+const c = cooking[locale];
 ---
-<section class="portions" data-portions={servings} aria-label="調整備料人份" hidden>
+<section class="portions" data-portions={servings} aria-label={c.portions} data-locale={locale} hidden>
   <div class="row">
-    <h2>今天煮幾人份？</h2>
-    <button type="button" data-original>還原 {servings} 人份</button>
+    <h2>{c.portions}</h2>
+    <button type="button" data-original>{c.reset} {servings}</button>
   </div>
   <div class="stepper">
-    <button type="button" data-less aria-label="減少一人份">−</button>
-    <output aria-live="polite">{servings} 人份</output>
-    <button type="button" data-more aria-label="增加一人份">＋</button>
+    <button type="button" data-less aria-label={c.less}>−</button>
+    <output aria-live="polite">{servings} {c.serving}</output>
+    <button type="button" data-more aria-label={c.more}>＋</button>
   </div>
-  <p>可選 1 至 12 人份。下方食材和調味料會一起換算。</p>
+  <p>{c.range}</p>
   <div data-guidance hidden>
-    <p>原食譜為 {servings} 人份。調味先留一部分，鍋子太小就分批做，時間和火力不按比例增加。</p>
+    <p>{c.original} {servings} {c.serving}{locale === "en" || locale === "ko" ? ". " : "。"}{c.note}</p>
     {hasEgg && <p>遇到半顆蛋，做蛋液時可打勻取一半。需要整顆煎或煮時可自行增減顆數。</p>}
     {baking && <p>烘焙請依原配方與模具分批製作，換算量只供估算採買。</p>}
-    <a href="#method">去看原版做法 ↓</a>
+    <a href="#method">{c.step} ↓</a>
   </div>
 </section>
 <script>
+  import { cooking as messages } from "../i18n/cooking";
   import { portion } from "../lib/portion.js";
   const picker = document.querySelector<HTMLElement>("[data-portions]");
   if (picker) {
+    const locale = picker.dataset.locale as keyof typeof messages;
+    const copy = messages[locale];
     const original = Number(picker.dataset.portions);
     const less = picker.querySelector<HTMLButtonElement>("[data-less]")!;
     const more = picker.querySelector<HTMLButtonElement>("[data-more]")!;
     const reset = picker.querySelector<HTMLButtonElement>("[data-original]")!;
     const label = picker.querySelector("output")!;
     const guidance = picker.querySelector<HTMLElement>("[data-guidance]")!;
-    const note = document.querySelector<HTMLElement>("[data-method-note]")!;
+    const note = document.querySelector<HTMLElement>("[data-method-note]");
     const items = document.querySelectorAll<HTMLElement>("#ingredients [data-amount]");
     let people = original;
     function update(count: number) {
@@ -39,12 +45,21 @@ const { servings, baking, hasEgg } = Astro.props;
       less.disabled = people === 1;
       more.disabled = people === 12;
       reset.disabled = !changed;
-      label.value = people + " 人份";
-      guidance.hidden = note.hidden = !changed;
-      note.querySelector("a")!.textContent = "查看 " + people + " 人份用量";
+      label.value = people + " " + copy.serving;
+      guidance.hidden = !changed;
+      if (note) note.hidden = !changed;
+      if (note) note.querySelector("a")!.textContent = "查看 " + people + " 人份用量";
       for (const item of items) {
         const { name, amount, unit } = item.dataset;
-        item.textContent = portion(name!, amount!, unit!, original, people);
+        const fixed = /outer pot|deep.frying oil|外鍋|外釜|揚げ油|튀김용 기름|외솥/i.test(name!);
+        const suffix = (locale === "en" && unit ? " " : "") + (unit ?? "");
+        if (locale === "zh-TW") {
+          item.textContent = portion(name!, amount!, suffix, original, people);
+        } else if (fixed && changed) {
+          item.textContent = amount! + suffix + copy.batch;
+        } else {
+          item.textContent = portion(name!, amount!, suffix, original, people).replace(" 又 ", " ");
+        }
       }
     }
     less.addEventListener("click", () => update(people - 1));

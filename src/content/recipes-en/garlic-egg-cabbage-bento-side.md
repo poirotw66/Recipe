@@ -51,7 +51,7 @@ steps:
 - Add cabbage over high heat; stir-fry about 2 minutes until leaves soften slightly and edges turn translucent (still a little crisp).
 - Push cabbage to the side; pour eggs into the center. When the bottom sets, gently fold into chunks (about 1 minute).
 - Toss cabbage and egg together; drizzle in the soy sauce and salt mixture.
-- When egg is fully set and cabbage still has some crunch, serve. Let cool before packing bento to reduce moisture.
+- "Cook until the egg sets and reaches 71°C in the center. Divide between two bento compartments."
 tips:
 - For bento, cook the egg a bit more thoroughly.
 - Spread chilled rice or cooked noodles before cooking so they separate instead of clumping and take on sauce evenly.
