@@ -1,0 +1,40 @@
+---
+import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
+import lessons from "../../data/cooking-lessons.json";
+import problems from "../../data/troubleshooting.json";
+import {getCollection} from "astro:content";
+import {getIngredientBySlug} from "../../lib/taxonomy";
+export function getStaticPaths() {
+  return lessons.map(lesson=>({params:{slug:lesson.slug},props:{lesson}}));
+}
+const {lesson}=Astro.props;
+const all = await getCollection("recipes");
+const practice=lesson.recipes.map(id=>all.find(r=>r.slug===id)!);
+const problem=problems.find(t=>t.slug===lesson.problem);
+const related=lessons.filter(l=>l.group===lesson.group && l.slug!==lesson.slug);
+---
+<StaticArticleLayout title={lesson.title} description={lesson.lead} canonicalPath={lesson.path} alternateLocales={["zh-TW"]} eyebrow={"料理知識庫 · "+lesson.group}>
+  <nav class="chip-row"><a href="/guides/">← 所有指南</a>{lesson.ingredients.map(id=><a class="chip note" href={"/ingredients/"+id+"/"}>{getIngredientBySlug(id)?.name}</a>)}</nav>
+  {lesson.sections.map(([heading,body],i)=><section>
+    <h2><span>{String(i+1).padStart(2,"0")}</span>{heading}</h2><p>{body}</p>
+  </section>)}
+  {problem && <aside class="note-block">遇到狀況了？ <a href={"/troubleshooting/"+problem.slug+"/"}>{problem.title}</a></aside>}
+  <section><h2>換一道菜練習</h2>
+    {practice.map(r=><a class="practice" href={"/recipes/"+r.slug+"/"}>
+       <img src={r.data.coverImage} alt="" width="78" height="64" loading="lazy"/>
+       <div><strong>{r.data.title}</strong><small>{r.data.totalTime} 分鐘 · {r.data.servings} 人份 · {r.data.difficulty}</small></div>
+    </a>)}
+    <a class="button note" href={"/tools/compare/#recipes="+lesson.recipes.slice(0,2).join(",")}>比較前兩道的用料與時間</a>
+  </section>
+  <section><h2>延伸閱讀</h2>
+    <ul class="article-list">{related.map(l=><li><a href={l.path}>{l.title}</a></li>)}</ul>
+  </section>
+  <p class="caption">食安參考　<a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">食物中心溫度</a> · <a href="https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety">生熟分開與冷藏</a></p>
+</StaticArticleLayout>
+<style>
+ h2 span {display:inline-block;margin-right:.6em;font:600 .95rem system-ui;color:var(--scallion-deep)}
+ .practice {display:flex;gap:1rem;align-items:center;padding:.8rem 0;border-top:1px solid var(--bran-line);text-decoration:none}
+ .practice:hover strong {text-decoration:underline}
+ img {object-fit:cover;border-radius:8px}small{display:block;color:var(--mushroom)}
+ .button{margin-top:1rem}
+</style>

@@ -1,6 +1,7 @@
 ---
 import IngredientPoster from "../../components/IngredientPoster.astro";
 import { getCollection } from "astro:content";
+import lessons from "../../data/cooking-lessons.json";
 import guides from "../../data/kitchen-guides.json";
 import JsonLd from "../../components/JsonLd.astro";
 import RecipeCard from "../../components/RecipeCard.astro";
@@ -45,7 +46,7 @@ const recipes = sortRecipesByPublishedDate(await getCollection("recipes"));
 const alternateLocales = await localesWithVisibleIngredient(slug);
 const relatedRecipeEntries = getRecipesByIngredient(recipes, ingredient.slug);
 const relatedRecipes = relatedRecipeEntries.slice(0, 6);
-const relatedGuides = guides.filter(guide => guide.ingredients.includes(slug));
+const relatedGuides = [...guides, ...lessons].filter(guide => guide.ingredients.includes(slug));
 const recipeCount = relatedRecipeEntries.length;
 const ingredientIntro = buildIngredientIntro(ingredient, "zh-TW", recipeCount);
 const relatedScenarios = ingredient.relatedScenarios

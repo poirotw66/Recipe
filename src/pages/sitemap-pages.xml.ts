@@ -1,11 +1,13 @@
 import type { APIRoute } from "astro";
 import { localePath } from "../lib/i18n";
 import { renderUrlSet } from "../lib/sitemap";
+import lessons from "../data/cooking-lessons.json";
 import guides from "../data/kitchen-guides.json";
 import topics from "../data/troubleshooting.json";
 import topicHubs from "../data/topic-hubs.json";
 
 const defaultPages = [
+  "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path),
   "/",
   "/recipes/",
   ...guides.map(guide => guide.path),

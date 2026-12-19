@@ -41,6 +41,11 @@ const c = cooking[locale];
     let people = original;
     function update(count: number) {
       people = Math.max(1, Math.min(12, count));
+      document.querySelectorAll<HTMLAnchorElement>("[data-meal-tool]").forEach(link => {
+        const hash = new URLSearchParams(link.hash.slice(1));
+        hash.set("people", String(people));
+        link.hash = hash.toString();
+      });
       const changed = people !== original;
       less.disabled = people === 1;
       more.disabled = people === 12;

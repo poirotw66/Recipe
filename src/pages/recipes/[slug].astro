@@ -1,5 +1,6 @@
 ---
 import { getCollection, getEntry } from "astro:content";
+import lessons from "../../data/cooking-lessons.json";
 import guides from "../../data/kitchen-guides.json";
 import topics from "../../data/troubleshooting.json";
 import IngredientSwaps from "../../components/IngredientSwaps.astro";
@@ -45,7 +46,7 @@ if (!recipe) {
   return new Response(null, { status: 404, statusText: "Not Found" });
 }
 
-const relatedGuides = guides.filter(guide => guide.recipes.includes(recipe.slug) || guide.comparisons?.includes(recipe.slug));
+const relatedGuides = [...guides.filter(guide => guide.recipes.includes(recipe.slug) || guide.comparisons?.includes(recipe.slug)) , ...lessons.filter(lesson => lesson.recipes.includes(recipe.slug))];
 const remedyMap: Record<string, string[]> = remedies;
 const [problem, cause, rescue] = remedyMap[recipe.slug];
 const help = topics.filter(topic=>topic.recipes.includes(slug));
@@ -135,6 +136,8 @@ const introTailLink = getRecipeIntroTailLink(
 
           <div class="section-links">
             <a class="button" rel="nofollow" href={`/weekly-menu/?recipe=${recipe.slug}`}>排進一週菜單</a>
+            <a class="button" data-meal-tool href={"/tools/compare/#recipes="+recipe.slug}>比較食譜</a>
+            <a class="button" data-meal-tool href={"/tools/cost/#recipes="+recipe.slug}>算料理成本</a>
             <a class="button note" href="/recipes/">返回食譜列表</a>
             <a class="button note" rel="nofollow" href={`/tools/fridge-recipe/?ingredients=${encodeURIComponent(ingredientQuery)}#fridge-results`}>
               用這些食材試算冰箱料理

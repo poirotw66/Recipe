@@ -66,6 +66,7 @@ const resultCountAll = content.resultCountAll.replace("{count}", String(recipes.
       hasRecipes ? (
         <>
           <p class="page-copy">{content.pageCopy}</p>
+          {locale === "zh-TW" && <nav class="chip-row" aria-label="料理工具"><a class="chip note" href="/guides/">料理知識庫</a><a class="chip note" href="/tools/compare/">食譜比較</a><a class="chip note" href="/tools/cost/">料理成本計算機</a></nav>}
 
           <div
             class="search-panel"

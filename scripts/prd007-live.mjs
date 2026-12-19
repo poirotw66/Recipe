@@ -10,7 +10,8 @@ const topicPaths = topics.map(t => "/troubleshooting/" + t.slug + "/");
 const pilot = guides.find(g => g.path === "/guides/stir-fry-moisture/");
 const recipes = new Set(guides.flatMap(g => [...g.recipes, ...(g.comparisons ?? [])]));
 const ingredients = new Set(guides.flatMap(g => g.ingredients));
-const priority = ["/", ...guides.map(g => g.path), ...Array.from(recipes, s => "/recipes/" + s + "/"),
+const lessons = JSON.parse(readFileSync("src/data/cooking-lessons.json","utf8"));
+const priority = ["/", "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path), ...guides.map(g => g.path), ...Array.from(recipes, s => "/recipes/" + s + "/"),
   ...Array.from(ingredients, s => "/ingredients/" + s + "/")];
 async function get(path) {
   const response = await fetch(origin + path, { redirect: "manual", signal: AbortSignal.timeout(20000) });
@@ -38,6 +39,12 @@ const checks = await Promise.all(paths.map(async path => {
   const { body, robots } = await get(path);
   const clean = path.split("?")[0];
   if (path === "/") for (const target of [...core, ...helpPages]) assert.ok(body.includes('href="'+target+'"'), target);
+  if (path === "/guides/") {
+    for (const lesson of [...guides,...lessons]) assert.ok(body.includes('href="'+lesson.path+'"'),lesson.path);
+  }
+  if (path === "/tools/compare/" || path === "/tools/cost/") {
+    assert.ok(body.includes('data-planner="'+path.split("/")[2]+'"') && body.includes('id="kitchen-catalog"'),path);
+  }
   if (path === "/tools/substitutions/") assert.ok(body.includes('id="swap-search"') && body.includes("search-signals.js"),path);
   if (path === "/troubleshooting/") for (const target of topicPaths) assert.ok(body.includes('href="'+target+'"'),target);
   if (topicPaths.includes(path)) {
@@ -64,6 +71,7 @@ const checks = await Promise.all(paths.map(async path => {
   if (path.startsWith("/recipes/")) {
     assert.ok(body.includes("data-swaps") && body.includes('href="/tools/substitutions/"'),path);
     assert.ok(body.includes("data-recipe-credit"), path);
+    for (const mode of ["cost","compare"]) assert.ok(body.includes('href="/tools/'+mode+'/#recipes='+path.split("/")[2]+'"'),path);
     assert.ok(body.includes('href="/weekly-menu/?recipe=' + path.split("/")[2] + '"'), path);
   }
   return { path, status: 200, canonical: clean, excluded };

@@ -1,0 +1,31 @@
+---
+import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
+import classics from "../../data/kitchen-guides.json";
+import lessons from "../../data/cooking-lessons.json";
+import {getCollection} from "astro:content";
+const all = [...classics.map(g=>({...g,group:"基礎技巧"})),...lessons];
+const groups = [...new Set(all.map(g=>g.group))];
+const covers = new Map((await getCollection("recipes")).map(r=>[r.slug,r.data.coverImage]));
+---
+<StaticArticleLayout title="料理知識庫" description="從切菜、掌握鍋底水分到決定起鍋時機。選一篇學做法，再挑一道家常菜練習。" canonicalPath="/guides/" alternateLocales={["zh-TW"]} eyebrow={all.length+" 篇小廚房筆記"}>
+  <nav class="chip-row" aria-label="按主題閱讀">
+    {groups.map((group,i)=><a class="chip note" href={"#lesson-"+i}>{group}</a>)}
+  </nav>
+  {groups.map((group,i)=><section id={"lesson-"+i}>
+    <h2>{group}</h2>
+    {all.filter(g=>g.group===group).map(g=><a class="lesson" href={g.path}>
+      <img src={covers.get(g.recipes[0])} alt="" width="88" height="68" loading="lazy"/>
+      <span>{g.title}<small>搭配 {g.recipes.length} 道料理</small></span>
+      <span aria-hidden="true">›</span>
+    </a>)}
+  </section>)}
+  <nav class="chip-row"><a href="/troubleshooting/">料理失敗救援中心</a><a href="/tools/compare/">比較兩道食譜</a><a href="/tools/cost/">算每人餐費</a></nav>
+</StaticArticleLayout>
+<style>
+ section {scroll-margin-top:7rem}
+ .lesson {display:grid;grid-template-columns:auto 1fr auto;gap:1rem;padding:1rem 0;align-items:center;border-bottom:1px solid var(--bran-line);font-weight:600;color:var(--soy-ink);text-decoration:none}
+ img {object-fit:cover;border-radius:.5rem}
+ small {display:block;color:var(--mushroom);font-weight:400;margin-top:.25rem}
+ .lesson:hover {text-decoration:underline}
+ @media(max-width:480px){.lesson {gap:.65rem}img{width:68px;height:64px}}
+</style>
