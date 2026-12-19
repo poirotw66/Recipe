@@ -1,8 +1,9 @@
 {
   "slug": "cabbage-egg-stir-fry",
   "title": "高麗菜炒蛋",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "依菜量留出煎蛋空間，提醒鹽已加入蛋液。"
 }

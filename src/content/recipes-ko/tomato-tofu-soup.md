@@ -5,8 +5,8 @@ description: 토마토의 새콤달콤함과 두부의 단백질이 어우러진
 coverImage: /images/recipes/tomato-tofu-soup.webp
 servings: 2
 prepTime: 6
-cookTime: 12
-totalTime: 18
+cookTime: 18
+totalTime: 24
 difficulty: 쉬움
 calories: 210
 protein: 15
@@ -74,7 +74,7 @@ relatedIngredients:
 - 대파
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-19"
 customAdditions:
 - 어묵
 - 조개

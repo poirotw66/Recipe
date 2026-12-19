@@ -1,8 +1,9 @@
 {
   "slug": "tomato-garlic-pasta",
   "title": "番茄蒜香義大利麵",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "說明預留麵水與實際加入量的差別。"
 }

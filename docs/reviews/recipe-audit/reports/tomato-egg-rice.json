@@ -1,8 +1,9 @@
 {
   "slug": "tomato-egg-rice",
   "title": "番茄雞蛋飯",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "用飯粒硬度決定如何潤鬆，區分熱飯與冷藏飯。"
 }

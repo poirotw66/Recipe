@@ -1,8 +1,9 @@
 {
   "slug": "creamy-mushroom-pasta",
   "title": "奶香菇類義大利麵",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "以菇汁和湯匙上的流動性判斷何時倒牛奶與拌麵。"
 }

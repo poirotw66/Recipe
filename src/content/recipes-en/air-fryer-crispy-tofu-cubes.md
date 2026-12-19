@@ -4,9 +4,9 @@ recipeId: air-fryer-crispy-tofu-cubes
 description: Firm tofu cubed and air-fried until crisp outside and tender inside—soy paste or teriyaki drizzle over rice.
 coverImage: /images/recipes/air-fryer-crispy-tofu-cubes.webp
 servings: 1
-prepTime: 10
-cookTime: 16
-totalTime: 26
+prepTime: 15
+cookTime: 17
+totalTime: 32
 difficulty: Easy
 calories: 260
 protein: 18
@@ -68,7 +68,7 @@ faqs:
   answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 ---
 
 One of the easiest ways to use tofu from the fridge.

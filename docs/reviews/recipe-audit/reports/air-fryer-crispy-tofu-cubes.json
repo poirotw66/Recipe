@@ -1,8 +1,9 @@
 {
   "slug": "air-fryer-crispy-tofu-cubes",
   "title": "氣炸酥炸豆腐丁",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "區分乾白粉和濕粉衣，外語版補計壓水與預熱時間。"
 }

@@ -5,8 +5,8 @@ description: トマトの甘酸っぱさと豆腐のタンパク質が楽しめ�
 coverImage: /images/recipes/tomato-tofu-soup.webp
 servings: 2
 prepTime: 6
-cookTime: 12
-totalTime: 18
+cookTime: 18
+totalTime: 24
 difficulty: かんたん
 calories: 210
 protein: 15
@@ -74,7 +74,7 @@ relatedIngredients:
 - 青ねぎ
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-19"
 customAdditions:
 - 肉だんご
 - あさり

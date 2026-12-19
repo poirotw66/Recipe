@@ -1,6 +1,7 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import lessons from "../../data/cooking-lessons.json";
+import pairings from "../../data/recipe-pairings.json";
 import guides from "../../data/kitchen-guides.json";
 import topics from "../../data/troubleshooting.json";
 import IngredientSwaps from "../../components/IngredientSwaps.astro";
@@ -55,7 +56,11 @@ const art = recipeArt(recipe);
 const frames = storyboard(recipe.data.steps, [...art.rows, ...art.pieces], "zh-TW", recipe.slug);
 const references = recipe.data.references ?? [];
 const allRecipes = await getCollection("recipes");
-const relatedRecipes = getRelatedRecipes(allRecipes, recipe.slug, 3);
+const pairing = Object.hasOwn(pairings, recipe.slug) ? pairings[recipe.slug as keyof typeof pairings] : undefined;
+const nextRecipe = pairing && allRecipes.find(item => item.slug === pairing.slug);
+const relatedRecipes = getRelatedRecipes(allRecipes, recipe.slug, 4)
+  .filter(item => item.slug !== nextRecipe?.slug).slice(0, 3);
+const note = recipe.data.kitchenNote;
 const primaryIngredients = recipe.data.ingredients.slice(0, 4);
 const ingredientQuery = primaryIngredients.map((item) => item.name).join(",");
 const scenarioLinks = recipe.data.scenarios
@@ -157,6 +162,11 @@ const introTailLink = getRecipeIntroTailLink(
               </>
             )}
           </p>
+          {note && <aside class="note-block kitchen-note" aria-labelledby="kitchen-question">
+            <h2 id="kitchen-question">{note[0]}</h2>
+            <p>{note[1]}</p>
+            <p>{note[2]}</p>
+          </aside>}
           {relatedGuides.map(guide => <p><a href={guide.path}>{guide.title}</a></p>)}
           <RecipeCredit locale="zh-TW" slug={recipe.slug} updated={recipe.data.updatedAt} />
           {Object.hasOwn(trials, recipe.slug) && <a href="#trial">參與本期試做，查看觀察重點 ↓</a>}
@@ -325,6 +335,9 @@ const introTailLink = getRecipeIntroTailLink(
           <div class="container">
             <p class="eyebrow">相關食譜</p>
             <h2>同樣適合這批食材與情境的其他做法</h2>
+            {nextRecipe && pairing && <p class="note-block next-dish">
+              {pairing.reason} <a href={"/recipes/" + nextRecipe.slug + "/"}>{nextRecipe.data.title} →</a>
+            </p>}
             <div class="grid">
               {relatedRecipes.map((relatedRecipe) => <RecipeCard recipe={relatedRecipe} />)}
             </div>

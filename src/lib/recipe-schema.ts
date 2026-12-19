@@ -62,6 +62,7 @@ export function defineRecipeSchema(
       references: z.array(recipeReferenceShape).default([]),
       intro: z.string().min(1),
       steps: z.array(z.string().min(1)).min(3),
+      kitchenNote: z.tuple([z.string().min(1), z.string().min(1), z.string().min(1)]).optional(),
       tips: z.array(z.string().min(1)).default([]),
       storage: z.string().min(1),
       substitutions: z.array(z.string().min(1)).default([]),

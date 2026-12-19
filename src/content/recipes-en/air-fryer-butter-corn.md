@@ -5,8 +5,8 @@ description: Corn brushed with butter and salt, air-fried until fragrant—a sid
 coverImage: /images/recipes/air-fryer-butter-corn.webp
 servings: 1
 prepTime: 5
-cookTime: 12
-totalTime: 17
+cookTime: 16
+totalTime: 21
 difficulty: Easy
 calories: 180
 protein: 4
@@ -60,7 +60,7 @@ faqs:
   answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 ---
 
 Fragrant and fast—a renter-friendly extra side.

@@ -561,6 +561,25 @@ textarea {
   padding-top: 0;
 }
 
+.kitchen-note h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+.kitchen-note p {
+  margin: .65rem 0 0;
+}
+
+.next-dish {
+  margin-bottom: var(--space-4);
+}
+
+.next-dish a {
+  font-weight: 700;
+  color: var(--scallion-deep);
+}
+
 .recipe-content-grid {
   display: grid;
   gap: var(--space-4);

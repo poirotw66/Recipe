@@ -1,8 +1,9 @@
 {
   "slug": "air-fryer-garlic-mushrooms",
   "title": "氣炸蒜香菇類",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "補上混合菇大小差異與蒜油加入順序，核對三語步驟。"
 }

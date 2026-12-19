@@ -5,8 +5,8 @@ description: コーンにバターと塩を塗ってエアフライヤーで仕�
 coverImage: /images/recipes/air-fryer-butter-corn.webp
 servings: 1
 prepTime: 5
-cookTime: 12
-totalTime: 17
+cookTime: 16
+totalTime: 21
 difficulty: かんたん
 calories: 180
 protein: 4
@@ -60,7 +60,7 @@ faqs:
   answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 ---
 
 香ばしいバターコーンは、一人暮らしで手早く副菜を足したいときに重宝する一品です。

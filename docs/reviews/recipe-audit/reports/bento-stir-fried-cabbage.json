@@ -1,9 +1,9 @@
 {
   "slug": "bento-stir-fried-cabbage",
   "title": "便當炒高麗菜",
-  "reviewed_at": "2026-12-12",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
   "confidence_score": 85,
   "issues": [],
-  "revision_note": "用厚梗脆度決定是否省略燜煮，葉熟梗硬時先夾出葉片。"
+  "revision_note": "補上盤底積水的辨識方式和兩份菜的分鍋原則。"
 }

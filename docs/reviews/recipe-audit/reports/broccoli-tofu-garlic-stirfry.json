@@ -1,8 +1,9 @@
 {
   "slug": "broccoli-tofu-garlic-stirfry",
   "title": "青花菜豆腐蒜炒",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "粗梗和小花分開加熱，統一份量單位的空格。"
 }

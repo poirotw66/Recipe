@@ -4,9 +4,9 @@ title: 에어프라이어 바삭 두부 큐브
 description: 단단한 두부를 큐브로 잘라 겉은 바삭, 속은 부드럽게 구워 간장이나 데리야끼 소스에 찍어 먹기 좋습니다.
 coverImage: /images/recipes/air-fryer-crispy-tofu-cubes.webp
 servings: 1
-prepTime: 10
-cookTime: 16
-totalTime: 26
+prepTime: 15
+cookTime: 17
+totalTime: 32
 difficulty: 쉬움
 calories: 260
 protein: 18
@@ -68,7 +68,7 @@ faqs:
   answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 ---
 
 에어프라이어 바삭 두부 큐브는 냉장고에 두부만 있을 때 가장 손쉬운 요리 중 하나입니다.

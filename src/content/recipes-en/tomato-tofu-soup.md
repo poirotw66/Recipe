@@ -5,8 +5,8 @@ description: A light soup for one or two—tangy tomato and tofu for easy protei
 coverImage: /images/recipes/tomato-tofu-soup.webp
 servings: 2
 prepTime: 6
-cookTime: 12
-totalTime: 18
+cookTime: 18
+totalTime: 24
 difficulty: Easy
 calories: 210
 protein: 15
@@ -55,7 +55,7 @@ steps:
 - "Heat 1 tsp olive oil in the pot over medium; stir-fry tomatoes about 2 minutes until slightly soft and juicy."
 - "Pour in 600 ml water; bring to a boil over high heat, then cover and simmer on medium about 8 minutes until tomatoes break down."
 - Uncover; add tofu and simmer 3 minutes more until heated through (nudge gently so it does not break).
-- Season with 1/3 tsp salt, drizzle a pinch of sesame oil, scatter scallions, taste, and serve.
+- Season with 1/3 tsp salt, drizzle in a few drops of sesame oil, scatter scallions, taste, and serve.
 tips:
 - Sauté tomatoes briefly before adding water for a deeper flavor.
 - Season soup at the end because reducing the liquid concentrates salt and makes the final balance easier to control.
@@ -74,7 +74,7 @@ relatedIngredients:
 - 青蔥
 featured: false
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-19"
 customAdditions:
 - Fish balls
 - Clams

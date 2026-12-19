@@ -1,8 +1,9 @@
 {
   "slug": "tofu-scrambled-eggs",
   "title": "豆腐炒蛋",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "用豆腐攤平的面積判斷鍋具容量，補上蛋塊大小的控制。"
 }

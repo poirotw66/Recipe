@@ -4,9 +4,9 @@ title: エアフライヤーでサクサク豆腐の角切り
 description: 木綿豆腐を角切りにしてエアフライヤーで外はサクッと中はしっとり。醤油や照り焼きソースをつければご飯のおかずに。
 coverImage: /images/recipes/air-fryer-crispy-tofu-cubes.webp
 servings: 1
-prepTime: 10
-cookTime: 16
-totalTime: 26
+prepTime: 15
+cookTime: 17
+totalTime: 32
 difficulty: かんたん
 calories: 260
 protein: 18
@@ -68,7 +68,7 @@ faqs:
   answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 ---
 
 冷蔵庫に豆腐があるとき、いちばん手軽に作れるエアフライヤーおかずのひとつです。

@@ -1,8 +1,9 @@
 {
   "slug": "air-fryer-butter-corn",
   "title": "氣炸奶油玉米",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "分開判斷玉米粗、細兩端的熟度，外語版補計預熱。"
 }

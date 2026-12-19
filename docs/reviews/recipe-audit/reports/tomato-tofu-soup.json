@@ -1,8 +1,9 @@
 {
   "slug": "tomato-tofu-soup",
   "title": "番茄豆腐湯",
-  "reviewed_at": "2026-07-29",
+  "reviewed_at": "2026-12-19",
   "status": "Pass",
-  "confidence_score": 92,
-  "issues": []
+  "confidence_score": 85,
+  "issues": [],
+  "revision_note": "原烹調時間短於步驟合計，四語均改估烹調 18 分鐘，含備料共 24 分鐘。"
 }

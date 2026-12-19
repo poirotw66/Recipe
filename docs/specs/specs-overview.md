@@ -46,6 +46,7 @@
 | 028 | 營運追蹤、試做原照與分享圖卡 | ops/tools | 廣告關閉，待實測 | prd-007 | 027 | [營運流程](028-growth/spec.md) |
 | 029 | 食材替換、料理救援與站內搜尋 | content/tools | 已實作，待累積數據 | prd-007 | 028 | [內容與分析](029-kitchen-help/spec.md) |
 | 030 | 食譜比較、料理知識庫與成本計算 | content/tools | 已實作 | prd-007 | 029 | [選菜與計價](030-meal-planning/spec.md) |
+| 031 | 搜尋收錄、內部連結、四語審查與核心食譜 | seo/content | 已實作，持續觀察收錄 | prd-007 | 030 | [複查紀錄](031-recipe-discovery/spec.md) |
 
 ## Suggested Order
 

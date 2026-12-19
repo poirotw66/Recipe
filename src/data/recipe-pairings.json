@@ -1,0 +1,282 @@
+{
+  "sf-kids-cream-chicken-penne": {
+    "slug": "air-fryer-butter-corn",
+    "reason": "剩下的玉米還沒切粒？整根刷奶油，改做一道配菜。"
+  },
+  "beef-tofu-braise": {
+    "slug": "air-fryer-crispy-tofu-cubes",
+    "reason": "同樣是豆腐，想把吸湯汁的軟口感換成酥皮，可以試試薄裹粉氣炸。"
+  },
+  "beef-mushroom-stirfry": {
+    "slug": "air-fryer-garlic-mushrooms",
+    "reason": "菇類還有半盒，下一餐用氣炸鍋做蒜香配菜。"
+  },
+  "high-protein-shrimp-tofu-bowl": {
+    "slug": "air-fryer-garlic-shrimp",
+    "reason": "蝦仁也能單獨做成一道蒜香小菜。"
+  },
+  "air-fryer-butter-corn": {
+    "slug": "air-fryer-honey-sweet-potato",
+    "reason": "氣炸鍋做甜味點心，換地瓜看看翻面和上色時機。"
+  },
+  "mushroom-beef-rice-bowl": {
+    "slug": "beef-mushroom-stirfry",
+    "reason": "想把蓋飯拆成白飯配菜，試試牛肉和菇類一起快炒。"
+  },
+  "tomato-beef-rice-bowl": {
+    "slug": "beef-tomato-noodles",
+    "reason": "同樣用牛肉和番茄，換成湯麵看看湯底怎麼調。"
+  },
+  "curry-beef-rice": {
+    "slug": "bento-black-pepper-beef",
+    "reason": "同一批牛肉和洋蔥，隔天可改成黑胡椒口味帶便當。"
+  },
+  "electricpot-broccoli-chicken-bento": {
+    "slug": "bento-ginger-chicken",
+    "reason": "還有雞胸肉，想換掉電鍋做法，可以切片配薑快炒。"
+  },
+  "solo-ginger-pork-rice": {
+    "slug": "bento-honey-soy-pork",
+    "reason": "豬絞肉除了配薑絲，還能煮成鹹甜的便當主菜。"
+  },
+  "garlic-egg-cabbage-bento-side": {
+    "slug": "bento-stir-fried-cabbage",
+    "reason": "高麗菜單獨裝一格時，看看怎麼留住梗的脆度。"
+  },
+  "mushroom-scallion-soft-eggs": {
+    "slug": "broccoli-mushroom-egg",
+    "reason": "想多吃一種蔬菜，試試把青花菜和菇類一起配蛋。"
+  },
+  "onion-bacon-style-egg-pasta": {
+    "slug": "butter-garlic-instant-noodles",
+    "reason": "同樣有蛋和麵，趕時間時可以換成蒜香泡麵。"
+  },
+  "mushroom-cabbage-rice-bowl": {
+    "slug": "cabbage-mushroom-rice",
+    "reason": "換成炊飯，看看菇和菜釋出的水怎麼算進米裡。"
+  },
+  "cabbage-egg-stir-fry": {
+    "slug": "cabbage-onion-eggs",
+    "reason": "冰箱還有半顆洋蔥，可以用它替高麗菜炒蛋添甜味。"
+  },
+  "fried-trio-platter": {
+    "slug": "cajun-fries",
+    "reason": "想單做薯條，試試用肯瓊香料調味。"
+  },
+  "scallion-egg-rice": {
+    "slug": "canned-tuna-rice-bowl",
+    "reason": "白飯和雞蛋也能搭配常備的鮪魚罐頭。"
+  },
+  "dh-kimchi-soondubu": {
+    "slug": "dh-curry-soondubu",
+    "reason": "同是豬肉片和嫩豆腐，湯底也能改成咖哩口味。"
+  },
+  "dh-kimchi-tofu-pancake": {
+    "slug": "dh-deep-fried-tofu",
+    "reason": "想讓嫩豆腐吃起來外酥內軟，換個裹粉方式。"
+  },
+  "dh-steamed-eggs-with-cheese-roe": {
+    "slug": "dh-korean-cheese-egg-roll",
+    "reason": "起司和飛魚卵也能包進蛋捲，換成分層煎的口感。"
+  },
+  "dh-bbq-korean-fried-chicken": {
+    "slug": "dh-korean-fried-chicken-combo",
+    "reason": "同一批雞腿肉想吃兩種味道，試試分開裹醬。"
+  },
+  "dh-royal-stir-fried-rice-cake": {
+    "slug": "dh-korean-sweet-and-sour-pork",
+    "reason": "配韓式年糕想加一道酸甜主菜，可以一起準備洋蔥和胡蘿蔔。"
+  },
+  "dh-cheese-soondubu": {
+    "slug": "dh-ox-bone-soup",
+    "reason": "喜歡韓式牛肉湯底，也可以看看從牛骨開始的版本。"
+  },
+  "dh-french-fries-with-korean-flavored-sauce": {
+    "slug": "dh-potato-pancake-with-cheese",
+    "reason": "馬鈴薯換個切法，可以煎成帶起司的薄餅。"
+  },
+  "dh-kimchi-seafood-soondubu": {
+    "slug": "dh-seafood-pancake",
+    "reason": "透抽和蝦除了煮豆腐煲，也能鋪在煎餅上。"
+  },
+  "dh-cheese-stuffed-rice-cake-with-fresh-fish-seaweed": {
+    "slug": "dh-seaweed-oyster-soondubu",
+    "reason": "保留海帶芽和嫩豆腐，換鮮蚵做海味湯底。"
+  },
+  "dh-seafood-soondubu": {
+    "slug": "dh-spicy-pan-fried-squid",
+    "reason": "多留一份透抽，下一餐改和洋蔥、青蔥辣炒。"
+  },
+  "dh-cajun-korean-fried-chicken": {
+    "slug": "dh-spicy-stired-fried-chicken",
+    "reason": "同樣是去骨雞腿肉，想省去炸的步驟可改用炒鍋。"
+  },
+  "dh-plant-based-fried-chicken-with-mushroom-soondubu": {
+    "slug": "dh-steamed-eggs-with-cheese-roe",
+    "reason": "想為豆腐煲加一道滑嫩配菜，留些高湯來蒸蛋。"
+  },
+  "dh-vegetable-pancake": {
+    "slug": "dh-stired-fried-fish-fillet-with-vegetables",
+    "reason": "搭配蔬菜煎餅的魚主菜也用到洋蔥和胡蘿蔔。"
+  },
+  "sf-american-cheesecake": {
+    "slug": "dh-tofu-ice-cream-with-tapioca",
+    "reason": "鮮奶油換個用途，和豆腐做成冰涼甜點。"
+  },
+  "dh-korean-cheese-egg-roll": {
+    "slug": "dh-truffle-cheese-egg-roll",
+    "reason": "想換掉飛魚卵的鹹香，可以試試松露風味的蛋捲。"
+  },
+  "dh-cheese-stuffed-rice-cake-soondubu": {
+    "slug": "dh-truffle-jjajang-cheese-rice-cake",
+    "reason": "起司年糕從湯煲改成拌醬，看看醬汁要收多濃。"
+  },
+  "dh-fried-glass-noodle": {
+    "slug": "dh-vegetable-pancake",
+    "reason": "把備好的蔬菜絲留一份，也能用來煎餅。"
+  },
+  "budget-cabbage-noodle-soup": {
+    "slug": "fridge-bottom-soup-noodles",
+    "reason": "高麗菜和麵條不變，再加幾種蔬菜煮成一鍋。"
+  },
+  "garlic-cabbage-tofu-braise": {
+    "slug": "garlic-beef-cabbage-stirfry",
+    "reason": "高麗菜和蒜頭還有剩，下餐換牛肉快炒。"
+  },
+  "tofu-scrambled-eggs": {
+    "slug": "garlic-tomato-tofu-eggs",
+    "reason": "多一顆番茄，就能把板豆腐和雞蛋變成帶汁版本。"
+  },
+  "high-protein-tofu-steak-plate": {
+    "slug": "high-protein-shrimp-tofu-bowl",
+    "reason": "豆腐想換種吃法，可以搭蝦仁做成一碗主餐。"
+  },
+  "air-fryer-soy-chicken-wings": {
+    "slug": "honey-cajun-chicken-wings",
+    "reason": "同樣用雞翅，想換甜香的醃料可以看這道。"
+  },
+  "cabbage-tofu-egg-drop-soup": {
+    "slug": "instant-miso-egg-soup",
+    "reason": "蛋花湯加味噌時，調味的順序也要跟著換。"
+  },
+  "onion-beef-rice-bowl": {
+    "slug": "onion-beef-slices",
+    "reason": "把牛肉片和洋蔥另盛一盤，當作家常配菜。"
+  },
+  "clearout-veggie-egg-fried-rice": {
+    "slug": "quick-pickled-cucumber-egg-rice",
+    "reason": "剩飯和蛋再加一點菜脯，試試不同的鹹香。"
+  },
+  "pesto-salmon-broccoli-pasta": {
+    "slug": "salmon-garlic-pasta",
+    "reason": "想把鮭魚的味道放在前面，可以試試配料較少的蒜香版。"
+  },
+  "solo-oyster-sauce-beef-rice": {
+    "slug": "scallion-beef-fried-rice",
+    "reason": "牛肉配飯也可以改成蔥香炒飯。"
+  },
+  "pan-seared-flap-steak-brunch": {
+    "slug": "scallion-beef-stirfry",
+    "reason": "下一餐想用薄牛肉片，看看蔥段和肉片下鍋的順序。"
+  },
+  "garlic-oil-pasta": {
+    "slug": "scallion-garlic-pasta",
+    "reason": "蒜油麵加一把青蔥，看看蔥白和蔥綠怎麼分開用。"
+  },
+  "egg-scallion-oil-noodles": {
+    "slug": "sesame-cold-noodles-solo",
+    "reason": "同樣用油麵，天熱時換麻醬涼拌。"
+  },
+  "sf-greek-campfire-grilled-chicken-brunch": {
+    "slug": "sf-campfire-lemon-zucchini-fish-fillet",
+    "reason": "檸檬除了配雞胸，還能搭櫛瓜和魚排。"
+  },
+  "sf-homestyle-meat-sauce-penne-with-meatballs": {
+    "slug": "sf-kids-cream-chicken-penne",
+    "reason": "長管麵換成溫和的奶油醬，配雞肉和玉米。"
+  },
+  "sf-avocado-local-sausage-danish-open": {
+    "slug": "sf-poached-egg-smoked-beef-danish-open",
+    "reason": "丹麥麵包改做開放式，試試燻牛肉配水波蛋。"
+  },
+  "sf-salted-egg-yolk-fries": {
+    "slug": "sf-poutine-meat-sauce-fries",
+    "reason": "薯條想換成濃肉醬口味，看看何時淋醬。"
+  },
+  "sf-balsamic-mushroom-pasta": {
+    "slug": "sf-salted-egg-bitter-melon-pasta",
+    "reason": "喜歡菇類的嚼勁，也可以試試杏鮑菇搭鹹蛋和苦瓜。"
+  },
+  "sf-cheesy-local-sausage-cream-pasta": {
+    "slug": "sf-salted-egg-seafood-pizza",
+    "reason": "九層塔也能配海鮮，換成適合分食的披薩。"
+  },
+  "sf-classic-caesar-salad": {
+    "slug": "sf-second-floor-saltwater-chicken-salad",
+    "reason": "綜合生菜還有剩，試試雞胸、苦瓜和玉米的組合。"
+  },
+  "sf-brownie-ice-cream": {
+    "slug": "sf-strong-chocolate-cake",
+    "reason": "想把巧克力做成適合切片分享的甜點，可以看這款蛋糕。"
+  },
+  "sf-spicy-spanish-surf-and-turf-rice": {
+    "slug": "sf-white-wine-garlic-clam-squid-ink-pasta",
+    "reason": "蛤蜊也適合搭蒜香麵，試試用酒提味。"
+  },
+  "sf-mushroom-cheese-omelette": {
+    "slug": "sf-worcester-meat-sauce-omelette",
+    "reason": "同樣以歐包配歐姆蕾，把菇類內餡換成肉醬。"
+  },
+  "smoked-salmon-brunch": {
+    "slug": "smoked-salmon-caesar-salad",
+    "reason": "煙燻鮭魚改搭凱薩沙拉，口感更清爽。"
+  },
+  "solo-pan-fried-pork-cutlet-rice": {
+    "slug": "solo-three-cup-chicken-rice",
+    "reason": "同一鍋白飯，下一餐換成三杯雞蓋飯。"
+  },
+  "garlic-cream-shrimp-pasta": {
+    "slug": "spicy-garlic-bacon-pasta",
+    "reason": "蒜香麵想少一點奶味，換橄欖油和培根來拌。"
+  },
+  "pesto-chicken-broccoli-pasta": {
+    "slug": "ten-minute-udon-soup",
+    "reason": "想換一碗清湯麵，留些青蔥配柴魚湯底。"
+  },
+  "garden-vegetable-pasta": {
+    "slug": "tofu-tomato-pasta",
+    "reason": "番茄義大利麵也可以拌進豆腐，看看何時放才不易碎。"
+  },
+  "onion-tomato-egg-fried-rice": {
+    "slug": "tomato-egg-rice",
+    "reason": "同樣有飯、番茄和雞蛋，想吃濕潤一點就用番茄汁拌飯。"
+  },
+  "salmon-garlic-pasta": {
+    "slug": "tomato-garlic-pasta",
+    "reason": "蒜香麵換鮮番茄做醬，看看何時該留麵水。"
+  },
+  "water-lily-stem-tofu-braise": {
+    "slug": "water-lily-stem-clear-soup",
+    "reason": "水蓮和豆腐也可以煮清湯，保留爽脆口感。"
+  },
+  "water-lily-stem-chicken-rice-bowl": {
+    "slug": "water-lily-stem-fish-ball-noodles",
+    "reason": "水蓮換成湯麵配料，搭貢丸就是一餐。"
+  },
+  "water-lily-stem-mushroom-stirfry": {
+    "slug": "water-lily-stem-oyster-sauce",
+    "reason": "想單吃水蓮的脆感，用蒜和蠔油簡單快炒。"
+  },
+  "water-lily-stem-clear-soup": {
+    "slug": "water-lily-stem-pork-soup",
+    "reason": "水蓮清湯加肉片時，看看薑和肉片怎麼下鍋。"
+  },
+  "cabbage-mushroom-clear-soup": {
+    "slug": "weight-loss-clear-mushroom-soup",
+    "reason": "清湯想以菇香為主，可以試試這種搭配。"
+  },
+  "garlic-mushroom-chicken": {
+    "slug": "weight-loss-zucchini-chicken",
+    "reason": "雞胸肉下一餐搭櫛瓜，留意瓜片的厚薄。"
+  }
+}
