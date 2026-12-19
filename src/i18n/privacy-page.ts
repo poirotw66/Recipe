@@ -38,6 +38,7 @@ const zhTW: PrivacyPageContent = {
     {
       heading: "流量分析",
       paragraphs: [
+        "食譜列表、冰箱工具和食材替換查詢的搜尋分析會記錄所在功能、預設食材或料理分類、結果數、無結果原因和首次點選的食譜代號。搜尋事件不含輸入原文。",
         "本站使用 Google Analytics（GA4）了解瀏覽與功能使用情況。收藏、點選推薦、使用料理模式、下載圖卡或試做檔案時，自訂事件可能包含食譜代號、操作位置或圖卡尺寸。網站不會透過這些事件傳送整份清單、試做筆記、檔名、原照或自行輸入的食材。照片打包在瀏覽器內完成，若自行寄送檔案，請留意照片中的位置資訊。"
       ]
     },
@@ -83,6 +84,7 @@ const en: PrivacyPageContent = {
     {
       heading: "Analytics",
       paragraphs: [
+        "Search events include the tool, a predefined food category, result count, reason for no results and first recipe selected. They exclude the typed query.",
         "We may use Google Analytics (GA4) or similar tools to understand page views, device types, and general navigation paths. Data is aggregated and anonymized to improve content and site flow—not sold as personal data."
       ]
     },
@@ -128,6 +130,7 @@ const ja: PrivacyPageContent = {
     {
       heading: "アクセス解析",
       paragraphs: [
+        "検索イベントには機能名、既定の食品分類、件数、該当なしの理由、最初に選んだレシピの識別子を使用します。入力した検索語は含めません。",
         "Google Analytics（GA4）などを利用し、ページビュー、端末種別、概ねの閲覧経路を把握する場合があります。データは集計・匿名化され、コンテンツと導線改善に使い、個人情報の販売には使いません。"
       ]
     },
@@ -173,6 +176,7 @@ const ko: PrivacyPageContent = {
     {
       heading: "트래픽 분석",
       paragraphs: [
+        "검색 이벤트에는 도구, 미리 지정한 식품 분류, 결과 수, 결과가 없는 이유와 처음 선택한 레시피 식별자가 포함됩니다. 입력한 검색어 원문은 보내지 않습니다.",
         "Google Analytics(GA4) 등을 사용해 페이지뷰, 기기 유형, 대략적인 이용 경로를 파악할 수 있습니다. 데이터는 집계·익명화되어 콘텐츠와 사이트 동선 개선에 사용되며 개인정보 판매에는 사용하지 않습니다."
       ]
     },

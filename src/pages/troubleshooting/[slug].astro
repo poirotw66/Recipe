@@ -1,0 +1,35 @@
+---
+import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
+import topics from "../../data/troubleshooting.json";
+import guides from "../../data/kitchen-guides.json";
+import {getCollection} from "astro:content";
+export function getStaticPaths() {
+  return topics.map(topic=>({params:{slug:topic.slug},props:{topic}}));
+}
+const {topic} = Astro.props;
+const guide = guides.find(g=>g.path==="/guides/"+topic.guide+"/");
+const recipes = new Map((await getCollection("recipes")).map(r => [r.slug,r.data.title]));
+---
+<StaticArticleLayout title={topic.title} description={topic.lead} eyebrow={"料理救援 · "+topic.group}
+  canonicalPath={"/troubleshooting/"+topic.slug+"/"} alternateLocales={["zh-TW"]}>
+  <section>
+    <h2>看看鍋裡是哪一種情況</h2>
+    {topic.cases.map(([symptom,action]) => <div class="remedy">
+      <h3>{symptom}</h3><p>{action}</p>
+    </div>)}
+  </section>
+  <section><h2>什麼時候可以停手？</h2><p>{topic.done}</p></section>
+  <section><h2>下一鍋怎麼調整</h2><p>{topic.next}</p>
+    {guide && <a href={guide.path}>{guide.title} →</a>}
+  </section>
+  <section><h2>回到食譜看步驟</h2>
+    <div class="chip-row">{topic.recipes.map(id=><a class="chip" href={"/recipes/"+id+"/#method"}>{recipes.get(id)}</a>)}</div>
+  </section>
+  <nav class="chip-row"><a href="/troubleshooting/">← 其他料理問題</a><a href="/tools/substitutions/">食材替換查詢</a></nav>
+  <p class="caption">補救方法適用於正在烹調、保存狀況正常的食物。<a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">食物中心溫度參考</a></p>
+</StaticArticleLayout>
+<style>
+  .remedy {margin-top:1rem;padding:1rem 1.25rem;border-inline-start:4px solid var(--egg-yolk);background:var(--note);border-radius:0 .6rem .6rem 0}
+  .remedy h3 {color:var(--scallion-deep);font-size:1.1rem}
+  nav {justify-content:space-between}
+</style>

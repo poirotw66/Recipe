@@ -95,6 +95,7 @@ const htmlLang = localeToHtmlLang[locale];
       />
     )}
     <script is:inline src="/scripts/site-analytics.js" defer></script>
+    {/^\/(?:en\/|ja\/|ko\/)?(?:recipes|tools\/(?:fridge-recipe|substitutions))\/?$/.test(Astro.url.pathname) && <script is:inline src="/scripts/search-signals.js" defer></script>}
   </head>
   <body>
     <Header locale={locale} alternateLocales={alternateLocales} />

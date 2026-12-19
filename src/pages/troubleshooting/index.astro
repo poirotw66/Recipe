@@ -1,0 +1,32 @@
+---
+import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
+import topics from "../../data/troubleshooting.json";
+import {getCollection} from "astro:content";
+const covers = new Map((await getCollection("recipes")).map(r => [r.slug,r.data.coverImage]));
+const groups = [...new Set(topics.map(t => t.group))];
+---
+<StaticArticleLayout title="料理失敗救援中心" canonicalPath="/troubleshooting/" alternateLocales={["zh-TW"]}
+  eyebrow="小廚房急救筆記" description="炒飯太濕、煎魚破皮，還是湯太鹹？從鍋裡看到的狀況找做法，先救這一餐，再看下次怎麼調整。">
+  <nav class="chip-row" aria-label="按料理類型查看">
+    {groups.map((group,i) => <a class="chip note" href={"#group-"+i}>{group}</a>)}
+  </nav>
+  {groups.map((group,i) => <section id={"group-"+i}>
+    <h2>{group}</h2>
+    {topics.filter(t=>t.group===group).map(t =>
+      <a class="entry" href={"/troubleshooting/"+t.slug+"/"}>
+        <img src={covers.get(t.recipes[0])} alt="" width="84" height="70" loading="lazy"/>
+        <span><strong>{t.title}</strong><small>{t.cases[0][0]} · {t.cases[1][0]}</small></span>
+        <span aria-hidden="true">›</span>
+      </a>
+    )}
+  </section>)}
+  <p>少了食材？<a href="/tools/substitutions/">查替換用量與火候</a></p>
+</StaticArticleLayout>
+<style>
+  section {scroll-margin-top:7rem}
+  .entry { display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--bran-line);color:var(--soy-ink);text-decoration:none }
+  .entry:hover strong {text-decoration:underline}
+  img {object-fit:cover;border-radius:.5rem}
+  small { display:block;color:var(--mushroom);margin-top:.3rem;line-height:1.5 }
+  @media(max-width:500px){.entry{gap:.6rem}img{width:60px;height:60px}}
+</style>

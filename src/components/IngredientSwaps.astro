@@ -1,0 +1,31 @@
+---
+import rules from "../data/ingredient-swaps.json";
+import type { CollectionEntry } from "astro:content";
+interface Props { recipe: CollectionEntry<"recipes"> }
+const {recipe} = Astro.props;
+const ingredients = [...recipe.data.ingredients,...recipe.data.seasonings];
+const choices = rules.filter(rule => rule.recipes.includes(recipe.slug)).map(rule => {
+  const item = ingredients.find(i => rule.from.includes(i.name));
+  if (!item) throw new Error("替換來源不符 " + recipe.slug);
+  return { item, rule };
+});
+---
+<section class="swaps" data-swaps>
+  <h3>可替換做法</h3>
+  <p class="caption">依原配方估算，一次先換一樣。調整份數時，以食材表的新用量為準。</p>
+  {choices.map(({item,rule}) =>
+    <details>
+      <summary>{item.name} → {rule.to}</summary>
+      <p><strong>原配方 {item.amount}{item.unit}</strong> · {rule.ratio}</p>
+      <p>{rule.how}</p>
+    </details>
+  )}
+  <a href="/tools/substitutions/">查其他食材的替換方式 →</a>
+</section>
+<style>
+  .swaps { margin-top:1.2rem; }
+  details { border-bottom:1px solid var(--bran-line); }
+  summary,a { display:list-item; padding:.75rem 0; color:var(--scallion-deep); font-weight:600; cursor:pointer; }
+  a {display:inline-block}
+  p { margin:0 0 .7rem; }
+</style>

@@ -175,6 +175,8 @@ function search(track = true, scroll = true) {
     missing.value ? Number(missing.value) : Infinity,
     strict.checked ? selectedPreferences.size : 0
   );
+  window.bloomSearch?.("fridge", tokens.join(" "), results.length,
+    allMatches.length ? "filters" : unresolved.length ? "unknown" : "", track || scroll);
   if (track) {
     window.bloomTrack?.("fridge_search", {
       ingredient_count: tokens.length,
@@ -211,6 +213,7 @@ function changed() {
 }
 
 function clearResults(updateUrl = true) {
+  window.bloomSearch?.("fridge", "", 0);
   fridgeEmptyState.hidden = false;
   fridgeNoResults.hidden = fridgeResults.hidden = fridgeLowHitHint.hidden = true;
   fridgeResultGrid.replaceChildren();

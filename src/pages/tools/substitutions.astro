@@ -1,0 +1,68 @@
+---
+import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
+import rules from "../../data/ingredient-swaps.json";
+import {getCollection} from "astro:content";
+const titles = new Map((await getCollection("recipes")).map(r=>[r.slug,r.data.title]));
+---
+<StaticArticleLayout title="食材替換查詢" canonicalPath="/tools/substitutions/" alternateLocales={["zh-TW"]}
+  eyebrow="廚房小工具" description="缺一樣食材，先查能用什麼換、份量怎麼抓。也可以輸入手邊的食材，找出哪些料理用得上。">
+  <div class="finder">
+    <label for="swap-search">想查哪一樣食材？</label>
+    <div class="line">
+      <input type="search" id="swap-search" maxlength="60" placeholder="例如豆腐、雞腿肉、奶油" autocomplete="off"/>
+      <button type="button" class="button" data-clear>清除</button>
+    </div>
+    <div class="chip-row">
+      {["豆腐","雞胸肉","奶油","韓式辣椒醬","高麗菜"].map(item=><button type="button" class="chip" data-example>{item}</button>)}
+    </div>
+    <p aria-live="polite" role="status" id="swap-count">共 {rules.length} 種替換做法</p>
+    <p id="swap-empty" hidden>試試較短的名稱，例如把「去骨雞腿肉」改成「雞腿」。也可以<a href="/tools/fridge-recipe/">用現有食材找料理</a>。</p>
+  </div>
+  <p class="caption">比例是備料起點，請依下方適用料理調整。等重指相同可食重量，乾料和熟料分開計算。替換可能改變過敏原與營養，請先看包裝標示。</p>
+  <div data-swap-list>
+    {rules.map(rule=><section data-rule data-terms={[...rule.from,rule.to].join(" ")}>
+      <h2>{rule.from.join("、")} <span>→</span> {rule.to}</h2>
+      <p class="ratio">{rule.ratio}</p><p>{rule.how}</p>
+      <details><summary>適用食譜（{rule.recipes.length} 道）</summary>
+        <div class="chip-row">{rule.recipes.map(id=><a class="chip" href={"/recipes/"+id+"/#tips"}>{titles.get(id)}</a>)}</div>
+      </details>
+    </section>)}
+  </div>
+  <p><a href="/troubleshooting/">料理失敗救援中心</a> · <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">食物中心溫度參考</a></p>
+</StaticArticleLayout>
+<script>
+  const field = document.querySelector<HTMLInputElement>("#swap-search")!;
+  const rows = [...document.querySelectorAll<HTMLElement>("[data-rule]")];
+  const clean = (s:string) => s.normalize("NFKC").toLowerCase().trim().replaceAll("蕃茄","番茄").replaceAll("西紅柿","番茄").replaceAll("洋芋","馬鈴薯").replaceAll("綠花椰菜","青花菜");
+  function filter() {
+    const key = clean(field.value);
+    let count = 0;
+    for (const row of rows) {
+      row.hidden = !clean(row.dataset.terms!).includes(key);
+      if (!row.hidden) count++;
+    }
+    document.querySelector("#swap-count")!.textContent = "共 " + count + " 種替換做法";
+    document.querySelector<HTMLElement>("#swap-empty")!.hidden = count > 0;
+    (window as Window & {bloomSearch?:(source:string,term:string,count:number)=>void}).bloomSearch?.("swaps",key,count);
+  }
+  field.addEventListener("input", e=>{ if (!(e as InputEvent).isComposing) filter(); });
+  field.addEventListener("compositionend",filter);
+  document.querySelectorAll<HTMLButtonElement>("[data-example],[data-clear]").forEach(button=>{
+    button.onclick=()=>{field.value=button.hasAttribute("data-clear")?"":button.textContent!.trim();filter();field.focus()};
+  });
+</script>
+<style>
+  .finder {min-width:0;border-radius:.65rem;padding:1rem;background:var(--note);border:1px solid var(--caramel-line)}
+  #swap-count {margin-top:.65rem;font-size:.92rem}
+  #swap-search {width:0}
+  label {font-weight:700}
+  .line {display:flex;gap:.5rem;margin:.6rem 0}
+  input {min-width:0;flex:1;padding:.65rem;border-radius:.45rem;border:1px solid var(--caramel-line);font-size:1rem}
+  .finder button,summary {min-height:44px;cursor:pointer}
+  [data-rule] {border-top:1px solid var(--bran-line);padding:1.15rem 0}
+  [data-rule] h2 {font-size:1.18rem}
+  [data-rule] .ratio {margin-bottom:.5rem}
+  .ratio,summary {font-weight:600;color:var(--scallion-deep)}
+  summary {padding:.65rem 0}
+  h2 span {color:var(--mushroom)}
+</style>

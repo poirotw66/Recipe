@@ -37,7 +37,15 @@
 | `language_change` | 切換網站語言 | `target_locale`, `target_path` |
 | `outbound_link_click` | 點擊站外連結 | `link_domain`, `link_url` |
 
-冰箱工具只記錄數量，不把使用者輸入的食材文字送進 GA4，以避免高基數維度與不必要的原始輸入收集。
+冰箱的 fridge_search 保留原本的數量統計。另有三種站內搜尋事件，僅使用預設類別與數量，開啟食譜時會附食譜代號。自訂事件不傳搜尋原文。食譜列表與冰箱工具網址仍可能包含查詢字串，記錄或分享時須先移除。
+
+| 事件 | 何時觸發 |
+| --- | --- |
+| `kitchen_search` | 食譜列表或替換工具停輸 800 毫秒、冰箱搜尋與帶入食材的結果頁。若提早點選結果會先補送搜尋 |
+| `kitchen_search_empty` | 上述搜尋為零筆。依 search_outcome 分辨 filtered_out、unrecognized、no_match |
+| `kitchen_search_open` | 有結果後第一次點開食譜，下一次搜尋才重新計算 |
+
+2026-12-19 已在 Bloom Kitchen 建立三個事件範圍的維度 search_surface、food_topic、search_outcome。詳見[匯出與分析流程](../specs/029-kitchen-help/spec.md)。
 
 下載事件只表示瀏覽器觸發下載。要確認 GA4 入庫，請在[即時報表](https://analytics.google.com/analytics/web/)查看本次事件，並在後續報表依日期核對。[每週彙整與計算口徑](../specs/028-growth/spec.md)分開記錄工作階段與各事件次數。
 

@@ -5,7 +5,11 @@ import { getVisibleIngredientSlugsByLocale } from "./lib/visible-ingredients.mjs
 
 const root = process.cwd();
 const distDir = join(root, "dist");
-const zhOnlyPaths = new Set(["/editorial/", ...JSON.parse(readFileSync(join(root, "src/data/kitchen-guides.json"), "utf8")).map(guide => guide.path)]);
+const zhOnlyPaths = new Set([
+  "/editorial/", "/tools/substitutions/", "/troubleshooting/",
+  ...JSON.parse(readFileSync(join(root, "src/data/kitchen-guides.json"), "utf8")).map(guide => guide.path),
+  ...JSON.parse(readFileSync(join(root, "src/data/troubleshooting.json"), "utf8")).map(topic => "/troubleshooting/"+topic.slug+"/")
+]);
 const locales = ["zh-TW", "en", "ja", "ko"];
 const nonDefaultLocales = ["en", "ja", "ko"];
 

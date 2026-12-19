@@ -1,6 +1,8 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import guides from "../../data/kitchen-guides.json";
+import topics from "../../data/troubleshooting.json";
+import IngredientSwaps from "../../components/IngredientSwaps.astro";
 import RecipeCredit from "../../components/RecipeCredit.astro";
 import KitchenTrial from "../../components/KitchenTrial.astro";
 import SocialCard from "../../components/SocialCard.astro";
@@ -46,6 +48,7 @@ if (!recipe) {
 const relatedGuides = guides.filter(guide => guide.recipes.includes(recipe.slug) || guide.comparisons?.includes(recipe.slug));
 const remedyMap: Record<string, string[]> = remedies;
 const [problem, cause, rescue] = remedyMap[recipe.slug];
+const help = topics.filter(topic=>topic.recipes.includes(slug));
 const pilot = relatedGuides.some(guide => guide.path === "/guides/stir-fry-moisture/" && guide.recipes.includes(recipe.slug));
 const art = recipeArt(recipe);
 const frames = storyboard(recipe.data.steps, [...art.rows, ...art.pieces], "zh-TW", recipe.slug);
@@ -265,6 +268,8 @@ const introTailLink = getRecipeIntroTailLink(
                   <p>{cause}</p>
                   <h3>現在怎麼救</h3>
                   <p>{rescue}</p>
+                  {help.map(topic=><p><a href={"/troubleshooting/"+topic.slug+"/"}>{topic.title}</a></p>)}
+                  <a href="/troubleshooting/">查看所有料理補救方法 →</a>
                 </div>
               </div>
             </article>
@@ -276,14 +281,7 @@ const introTailLink = getRecipeIntroTailLink(
                   {recipe.data.tips.map((tip) => <li>{tip}</li>)}
                 </ul>
                 <p class="note-block">{recipe.data.storage}</p>
-                {recipe.data.substitutions.length > 0 && (
-                  <>
-                    <h3>可替換做法</h3>
-                    <div class="chip-row">
-                      {recipe.data.substitutions.map((item) => <span class="chip note">{item}</span>)}
-                    </div>
-                  </>
-                )}
+                <IngredientSwaps recipe={recipe} />
                 {recipe.data.customAdditions && recipe.data.customAdditions.length > 0 && (
                   <>
                     <h3 style="margin-top: var(--space-4);">推薦加料（自由搭配）</h3>

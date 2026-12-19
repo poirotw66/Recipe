@@ -89,9 +89,10 @@ if (
       template
     );
 
-  const applyFilter = () => {
+  const applyFilter = (report = true) => {
     const keyword = normalize(state.keyword);
     let visibleCount = 0;
+    let keywordCount = 0;
 
     recipeCards.forEach((card) => {
       const haystack = (card.getAttribute("data-recipe-search") ?? "").toLowerCase();
@@ -100,6 +101,7 @@ if (
       const equipment = card.getAttribute("data-recipe-equipment") ?? "";
 
       const keywordMatched = keyword.length === 0 || haystack.includes(keyword);
+      if (keywordMatched) keywordCount++;
       const categoryMatched = state.category === filterAll || category === state.category;
       const timeFilterMatched = timeMatched(state.time, totalTime);
       const toolMatched = state.tool === filterAll || equipment.includes(state.tool);
@@ -134,6 +136,10 @@ if (
         : formatTemplate(resultCountAll, { count: recipeCards.length });
     emptyState.hidden = visibleCount > 0;
     markActiveChip();
+    if (report) {
+      const filters = [state.category, state.time, state.tool].some(value => value !== filterAll);
+      window.bloomSearch?.("list", keyword, visibleCount, filters && keywordCount ? "filters" : "");
+    }
   };
 
   const params = new URLSearchParams(window.location.search);
@@ -142,13 +148,15 @@ if (
   state.time = params.get("time")?.trim() || filterAll;
   state.tool = params.get("tool")?.trim() || filterAll;
   keywordInput.value = state.keyword;
-  applyFilter();
+  applyFilter(false);
 
-  keywordInput.addEventListener("input", () => {
+  const updateKeyword = () => {
     state.keyword = keywordInput.value.trim();
     applyFilter();
     syncParams();
-  });
+  };
+  keywordInput.addEventListener("input", e => { if (!e.isComposing) updateKeyword(); });
+  keywordInput.addEventListener("compositionend", updateKeyword);
 
   filterButtons.forEach((button) => {
     if (!(button instanceof HTMLElement)) return;

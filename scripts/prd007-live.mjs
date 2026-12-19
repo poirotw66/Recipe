@@ -4,6 +4,9 @@ import assert from "node:assert/strict";
 // Public HTTP observations only. Indexing and Google-selected canonicals require GSC.
 const origin = "https://recipe.bloss0m.com";
 const guides = JSON.parse(readFileSync("src/data/kitchen-guides.json", "utf8"));
+const topics = JSON.parse(readFileSync("src/data/troubleshooting.json", "utf8"));
+const helpPages = ["/tools/substitutions/", "/troubleshooting/"];
+const topicPaths = topics.map(t => "/troubleshooting/" + t.slug + "/");
 const pilot = guides.find(g => g.path === "/guides/stir-fry-moisture/");
 const recipes = new Set(guides.flatMap(g => [...g.recipes, ...(g.comparisons ?? [])]));
 const ingredients = new Set(guides.flatMap(g => g.ingredients));
@@ -30,11 +33,18 @@ assert.deepEqual(core?.slice().sort(),pilot.recipes.map(s=>"/recipes/"+s+"/").so
 const urls = new Set(groups.flat());
 assert.equal(urls.size, groups.flat().length);
 const states = ["/tools/fridge-recipe/?ingredients=egg", "/weekly-menu/?recipe=" + pilot.recipes[0]];
-const paths = [...priority, "/about/", "/editorial/", "/weekly-menu/", "/tools/fridge-recipe/", ...states];
+const paths = [...priority, ...helpPages, ...topicPaths, "/about/", "/editorial/", "/weekly-menu/", "/tools/fridge-recipe/", ...states];
 const checks = await Promise.all(paths.map(async path => {
   const { body, robots } = await get(path);
   const clean = path.split("?")[0];
-  if (path === "/") for (const target of core) assert.ok(body.includes('href="'+target+'"'), target);
+  if (path === "/") for (const target of [...core, ...helpPages]) assert.ok(body.includes('href="'+target+'"'), target);
+  if (path === "/tools/substitutions/") assert.ok(body.includes('id="swap-search"') && body.includes("search-signals.js"),path);
+  if (path === "/troubleshooting/") for (const target of topicPaths) assert.ok(body.includes('href="'+target+'"'),target);
+  if (topicPaths.includes(path)) {
+    const topic = topics[topicPaths.indexOf(path)];
+    assert.ok(body.includes(topic.done),path);
+    for (const slug of topic.recipes) assert.ok(body.includes('/recipes/'+slug+'/#method'),slug);
+  }
   assert.ok(body.includes('rel="canonical" href="' + origin + clean + '"'), path);
   assert.ok(urls.has(clean), clean);
   const excluded = /noindex/i.test(robots) || /<meta[^>]+name="robots"[^>]+noindex/i.test(body);
@@ -52,6 +62,7 @@ const checks = await Promise.all(paths.map(async path => {
     }
   }
   if (path.startsWith("/recipes/")) {
+    assert.ok(body.includes("data-swaps") && body.includes('href="/tools/substitutions/"'),path);
     assert.ok(body.includes("data-recipe-credit"), path);
     assert.ok(body.includes('href="/weekly-menu/?recipe=' + path.split("/")[2] + '"'), path);
   }

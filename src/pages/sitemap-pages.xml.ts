@@ -2,12 +2,16 @@ import type { APIRoute } from "astro";
 import { localePath } from "../lib/i18n";
 import { renderUrlSet } from "../lib/sitemap";
 import guides from "../data/kitchen-guides.json";
+import topics from "../data/troubleshooting.json";
 import topicHubs from "../data/topic-hubs.json";
 
 const defaultPages = [
   "/",
   "/recipes/",
   ...guides.map(guide => guide.path),
+  "/troubleshooting/",
+  ...topics.map(topic => "/troubleshooting/" + topic.slug + "/"),
+  "/tools/substitutions/",
   "/ingredients/",
   "/scenarios/",
   "/brunch/",

@@ -1,0 +1,1377 @@
+[
+  {
+    "from": [
+      "雞胸肉",
+      "去皮雞胸肉"
+    ],
+    "to": "去骨去皮雞腿肉",
+    "ratio": "等重，去掉多餘脂肪後再秤",
+    "how": "沿厚處剖開，切成與原配方同厚的片。腿肉較多汁，先檢查最厚一塊，中心未達 74°C 就繼續加熱再測，別只照原分鐘數起鍋。",
+    "recipes": [
+      "air-fryer-crispy-chicken-bites",
+      "airfryer-garlic-chicken-broccoli",
+      "bento-ginger-chicken",
+      "broccoli-mushroom-chicken-rice-bowl",
+      "broccoli-onion-chicken-soup",
+      "cabbage-carrot-chicken-rice-bowl",
+      "carrot-chicken-rice-bowl",
+      "chicken-broccoli-pasta",
+      "classic-caesar-chicken-salad",
+      "electricpot-broccoli-chicken-bento",
+      "electricpot-mushroom-chicken-bento",
+      "garlic-mushroom-chicken",
+      "garlic-tofu-chicken-pan-main",
+      "garlic-tomato-chicken-rice-bowl",
+      "herb-pan-chicken-brunch",
+      "high-protein-chicken-broccoli-bowl",
+      "pesto-chicken-broccoli-pasta",
+      "pesto-chicken-mushroom-pasta",
+      "pesto-chicken-pasta",
+      "scallion-chicken-rice-bowl",
+      "sesame-onion-chicken-rice-bowl",
+      "sf-cheesy-chicken-egg-rice",
+      "sf-chicken-quesadilla",
+      "sf-dawn-shrimp-chicken-linguine",
+      "sf-greek-campfire-grilled-chicken-brunch",
+      "sf-roasted-sesame-chicken-salad",
+      "sf-second-floor-saltwater-chicken-salad",
+      "solo-sesame-chicken-rice",
+      "soy-garlic-chicken-breast-pan",
+      "steamed-chicken-bento",
+      "water-lily-stem-chicken-rice-bowl",
+      "weight-loss-zucchini-chicken",
+      "white-sauce-chicken-pasta"
+    ]
+  },
+  {
+    "from": [
+      "去骨雞腿肉"
+    ],
+    "to": "雞胸肉",
+    "ratio": "等重，切塊厚度一致",
+    "how": "胸肉油脂較少，把尖薄的尾端分開煮，提早分批量中心溫度。每批最厚處達 74°C 才能起鍋，裹粉炸雞仍需遵守複炸步驟。",
+    "recipes": [
+      "dh-bbq-korean-fried-chicken",
+      "dh-cajun-korean-fried-chicken",
+      "dh-creamy-onion-korean-fried-chicken",
+      "dh-golden-chicken-stone-pot-rice",
+      "dh-honey-garlic-korean-fried-chicken",
+      "dh-korean-fried-chicken-combo",
+      "dh-original-korean-fried-chicken",
+      "dh-spicy-korean-fried-chicken",
+      "dh-spicy-stired-fried-chicken",
+      "sf-salsa-black-curry-fried-chicken",
+      "sf-south-sea-spiced-chicken-rice"
+    ]
+  },
+  {
+    "from": [
+      "白飯",
+      "熟白飯"
+    ],
+    "to": "熟糙米飯",
+    "ratio": "熟飯等重，或用原來的碗量取",
+    "how": "糙米有嚼勁，先撥散再下鍋。拌飯時把醬分兩次加，炒飯時先炒散再調味，避免外層太濕、裡面還成團。",
+    "recipes": [
+      "broccoli-mushroom-chicken-rice-bowl",
+      "budget-simple-egg-fried-rice",
+      "budget-tofu-rice-bowl",
+      "cabbage-carrot-chicken-rice-bowl",
+      "canned-tuna-rice-bowl",
+      "carrot-chicken-rice-bowl",
+      "clearout-veggie-egg-fried-rice",
+      "curry-beef-rice",
+      "garlic-mushroom-tofu-rice-bowl",
+      "garlic-tomato-chicken-rice-bowl",
+      "high-protein-chicken-broccoli-bowl",
+      "leftover-mixed-veggie-fried-rice",
+      "leftover-rice-egg-pancake",
+      "microwave-steamed-egg-rice",
+      "mixed-leftover-congee",
+      "mushroom-beef-rice-bowl",
+      "mushroom-cabbage-rice-bowl",
+      "onion-beef-rice-bowl",
+      "onion-egg-rice-bowl",
+      "onion-tomato-egg-fried-rice",
+      "quick-kimchi-fried-rice",
+      "quick-pickled-cucumber-egg-rice",
+      "scallion-beef-fried-rice",
+      "scallion-chicken-rice-bowl",
+      "scallion-egg-rice",
+      "sesame-onion-chicken-rice-bowl",
+      "sf-baked-thick-cut-pork-cream-rice",
+      "sf-black-pepper-hamburg-rice",
+      "sf-bloody-mary-spicy-rice",
+      "sf-cheesy-chicken-egg-rice",
+      "sf-moon-view-bitter-melon-cream-rice",
+      "sf-south-sea-spiced-chicken-rice",
+      "sf-sweet-savory-rice",
+      "solo-ginger-pork-rice",
+      "solo-lu-rou-rice",
+      "solo-oyster-sauce-beef-rice",
+      "solo-pan-fried-pork-cutlet-rice",
+      "solo-sesame-chicken-rice",
+      "solo-three-cup-chicken-rice",
+      "tofu-egg-savory-rice-bowl",
+      "tomato-beef-rice-bowl",
+      "tomato-broccoli-egg-rice",
+      "tomato-egg-rice"
+    ]
+  },
+  {
+    "from": [
+      "嫩豆腐"
+    ],
+    "to": "板豆腐",
+    "ratio": "瀝水後等重",
+    "how": "板豆腐較紮實，切成較薄的小塊讓湯汁沾到更多切面。放入熱湯後多留一點入味時間，中心熱透再分碗。",
+    "recipes": [
+      "dh-cheese-kimchi-mushroom-soondubu",
+      "dh-cheese-soondubu",
+      "dh-cheese-stuffed-rice-cake-soondubu",
+      "dh-cheese-stuffed-rice-cake-with-fresh-fish-seaweed",
+      "dh-cheese-vegetable-soondubu",
+      "dh-clams-shrimp-soondubu",
+      "dh-classic-soondubu",
+      "dh-combo-soondubu",
+      "dh-curry-soondubu",
+      "dh-fish-soondubu",
+      "dh-kimchi-seafood-soondubu",
+      "dh-kimchi-soondubu",
+      "dh-korean-dumpling-soondubu",
+      "dh-plant-based-fried-chicken-with-mushroom-soondubu",
+      "dh-seafood-soondubu",
+      "dh-seaweed-oyster-soondubu",
+      "dh-vegetable-soondubu"
+    ]
+  },
+  {
+    "from": [
+      "豆腐"
+    ],
+    "to": "傳統硬豆腐",
+    "ratio": "瀝乾後等重",
+    "how": "選紮實的板豆腐，按乾再切，煎炒時等接觸鍋底的一面定形再翻。做湯可切薄片，吃起來會比嫩豆腐有嚼勁。",
+    "recipes": [
+      "beef-tofu-braise",
+      "bento-braised-tofu-egg",
+      "broccoli-tofu-garlic-stirfry",
+      "budget-tofu-rice-bowl",
+      "cabbage-tofu-egg-drop-soup",
+      "clearout-tofu-veggie-soup",
+      "electricpot-tofu-egg-bento-side",
+      "garlic-cabbage-tofu-braise",
+      "garlic-tofu-chicken-pan-main",
+      "high-protein-shrimp-tofu-bowl",
+      "instant-miso-egg-soup",
+      "mixed-leftover-congee",
+      "onion-garlic-tofu-eggs",
+      "solo-mapo-tofu-rice-bowl",
+      "tofu-cabbage-mushroom-stirfry",
+      "tofu-egg-savory-rice-bowl",
+      "tofu-tomato-pasta",
+      "tomato-egg-tofu-light-soup",
+      "tomato-onion-tofu-soup",
+      "tomato-tofu-soup",
+      "water-lily-stem-clear-soup",
+      "water-lily-stem-tofu-braise"
+    ]
+  },
+  {
+    "from": [
+      "菇類",
+      "蘑菇",
+      "鮮香菇",
+      "香菇"
+    ],
+    "to": "杏鮑菇",
+    "ratio": "去掉硬底後等重",
+    "how": "菇柄縱剖再橫切薄片，口感較有彈性。煎炒或氣炸時攤開讓水氣散掉。煮湯先下厚片，煮到中心柔軟。",
+    "recipes": [
+      "air-fryer-garlic-mushrooms",
+      "airfryer-tofu-mushroom-main",
+      "beef-mushroom-stirfry",
+      "broccoli-mushroom-egg",
+      "cabbage-mushroom-clear-soup",
+      "cabbage-mushroom-rice",
+      "creamy-mushroom-pasta",
+      "dh-cheese-kimchi-mushroom-soondubu",
+      "dh-cheese-vegetable-soondubu",
+      "dh-ginseng-chicken-hot-pot",
+      "dh-golden-chicken-stone-pot-rice",
+      "dh-kimchi-mushroom-soondubu",
+      "dh-plant-based-fried-chicken-with-mushroom-soondubu",
+      "dh-vegetable-soondubu",
+      "electricpot-mushroom-chicken-bento",
+      "garlic-mushroom-chicken",
+      "garlic-mushroom-tofu-rice-bowl",
+      "mushroom-beef-rice-bowl",
+      "mushroom-cabbage-rice-bowl",
+      "mushroom-scallion-soft-eggs",
+      "mushroom-soft-egg-brunch",
+      "onion-cabbage-mushroom-saute",
+      "pesto-chicken-mushroom-pasta",
+      "scallion-mushroom-egg-pan",
+      "sf-classic-ham-mushroom-eggs-benedict",
+      "sf-mushroom-cheese-omelette",
+      "sf-orange-danish-mushroom-poached-potato",
+      "sf-orange-danish-poached-seafood-potato",
+      "sf-sichuan-chicken-mushroom-eggs-benedict",
+      "sf-smoked-salmon-mushroom-eggs-benedict",
+      "tofu-cabbage-mushroom-stirfry",
+      "truffle-mushroom-farfalle",
+      "water-lily-stem-mushroom-stirfry",
+      "weight-loss-clear-mushroom-soup"
+    ]
+  },
+  {
+    "from": [
+      "青花菜"
+    ],
+    "to": "白花椰菜",
+    "ratio": "修掉粗皮後等重",
+    "how": "分成小朵，厚梗切薄。若分批煮，厚梗先下。白花椰菜不會轉翠綠，改用筷子穿過梗心確認軟硬，別等花球散開。",
+    "recipes": [
+      "air-fryer-salmon-broccoli",
+      "airfryer-garlic-chicken-broccoli",
+      "beef-broccoli-stirfry",
+      "broccoli-mushroom-egg",
+      "broccoli-onion-chicken-soup",
+      "broccoli-tofu-garlic-stirfry",
+      "chicken-broccoli-pasta",
+      "electricpot-broccoli-chicken-bento",
+      "herb-pan-chicken-brunch",
+      "high-protein-tofu-steak-plate",
+      "pan-seared-flap-steak-brunch",
+      "pesto-chicken-broccoli-pasta",
+      "roasted-lemon-salmon-brunch",
+      "salmon-broccoli-garlic-main",
+      "steamed-chicken-bento",
+      "tomato-broccoli-egg-rice"
+    ]
+  },
+  {
+    "from": [
+      "高麗菜"
+    ],
+    "to": "大白菜",
+    "ratio": "先取原菜重的八成，視鍋內空間再補",
+    "how": "白菜水分多，梗和葉分開，先煮梗再放葉。炒菜先不補水，湯品等菜葉軟後再試鹹淡。成品較軟甜。",
+    "recipes": [
+      "bento-stir-fried-cabbage",
+      "budget-cabbage-noodle-soup",
+      "cabbage-egg-stir-fry",
+      "cabbage-mushroom-clear-soup",
+      "cabbage-onion-eggs",
+      "cabbage-tofu-egg-drop-soup",
+      "chefs-daily-soup",
+      "clearout-tofu-veggie-soup",
+      "dh-duck-jerky-stone-pot-rice",
+      "fridge-bottom-soup-noodles",
+      "garlic-beef-cabbage-stirfry",
+      "garlic-cabbage-tofu-braise",
+      "garlic-egg-cabbage-bento-side",
+      "leftover-mixed-veggie-fried-rice",
+      "onion-cabbage-mushroom-saute",
+      "random-veggie-egg-pancake",
+      "tomato-cabbage-soft-eggs",
+      "tomato-garlic-cabbage-eggs"
+    ]
+  },
+  {
+    "from": [
+      "義大利麵",
+      "墨魚麵"
+    ],
+    "to": "扁麵",
+    "ratio": "乾麵等重，選與手邊醬料相配的麵形",
+    "how": "扁麵較能帶起濃醬，清炒時則要多翻拌幾次。依新包裝的時間提前一分鐘試咬，保留麵水，醬太緊再逐匙補。",
+    "recipes": [
+      "creamy-mushroom-pasta",
+      "garden-vegetable-pasta",
+      "garlic-cream-shrimp-pasta",
+      "garlic-oil-pasta",
+      "onion-bacon-style-egg-pasta",
+      "pesto-chicken-pasta",
+      "pesto-salmon-broccoli-pasta",
+      "pesto-salmon-pasta",
+      "pesto-shrimp-pasta",
+      "pesto-style-scallion-pasta",
+      "salmon-garlic-pasta",
+      "scallion-garlic-pasta",
+      "sf-balsamic-mushroom-pasta",
+      "sf-cheesy-local-sausage-cream-pasta",
+      "sf-classic-pesto-shrimp-pasta",
+      "sf-dawn-shrimp-chicken-linguine",
+      "sf-salted-egg-bitter-melon-pasta",
+      "sf-spicy-pepper-karaage-pasta",
+      "sf-truffle-mushroom-cream-pasta",
+      "sf-white-wine-garlic-clam-squid-ink-pasta",
+      "spicy-garlic-bacon-pasta",
+      "tofu-tomato-pasta",
+      "tomato-garlic-pasta",
+      "truffle-mushroom-farfalle",
+      "white-sauce-chicken-pasta"
+    ]
+  },
+  {
+    "from": [
+      "長管麵"
+    ],
+    "to": "螺旋麵",
+    "ratio": "乾重相同",
+    "how": "螺旋會夾住醬料，先保留少量麵水。依包裝建議時間試咬最厚的彎折處，拌好若偏乾再用麵水調開。",
+    "recipes": [
+      "sf-homestyle-meat-sauce-penne-with-meatballs",
+      "sf-kids-cream-chicken-penne",
+      "sf-second-floor-fiesta-shrimp-penne",
+      "sf-spicy-tomato-bacon-penne"
+    ]
+  },
+  {
+    "from": [
+      "番茄"
+    ],
+    "to": "小番茄",
+    "ratio": "去蒂後等重",
+    "how": "對半切開，想快點出汁可切四瓣。小番茄通常較甜，先不額外加糖，做沙拉時切面朝上、吃前才拌，做醬則煮到果肉能輕壓成泥。",
+    "recipes": [
+      "chefs-daily-soup",
+      "crispy-cod-brunch",
+      "garden-vegetable-pasta",
+      "onion-tomato-egg-fried-rice",
+      "seasonal-greens-salad-bowl",
+      "sf-salsa-black-curry-fried-chicken",
+      "sf-spicy-tomato-bacon-penne",
+      "surf-turf-brunch",
+      "tomato-beef-rice-bowl",
+      "tomato-cabbage-soft-eggs",
+      "tomato-egg-rice",
+      "tomato-egg-tofu-light-soup",
+      "tomato-garlic-cabbage-eggs",
+      "tomato-onion-scrambled-eggs",
+      "tomato-onion-tofu-soup",
+      "tomato-tofu-soup",
+      "weight-loss-shrimp-veg-salad"
+    ]
+  },
+  {
+    "from": [
+      "水蓮"
+    ],
+    "to": "空心菜",
+    "ratio": "摘去老梗後等重",
+    "how": "菜梗切段、葉片另放。先把梗炒或煮到略軟，再下葉片至熟。空心菜葉較多，起鍋前再決定要不要補水。",
+    "recipes": [
+      "water-lily-stem-chicken-rice-bowl",
+      "water-lily-stem-clear-soup",
+      "water-lily-stem-egg-stirfry",
+      "water-lily-stem-fish-ball-noodles",
+      "water-lily-stem-garlic-stirfry",
+      "water-lily-stem-mushroom-stirfry",
+      "water-lily-stem-oyster-sauce",
+      "water-lily-stem-pork-soup",
+      "water-lily-stem-sesame-toss",
+      "water-lily-stem-shrimp-stirfry",
+      "water-lily-stem-tofu-braise"
+    ]
+  },
+  {
+    "from": [
+      "蝦仁"
+    ],
+    "to": "去殼白蝦",
+    "ratio": "以去殼去腸後的淨重計，等重",
+    "how": "大蝦從背部剖開，吸乾表面水分再料理。厚處熟得較慢，中心要緊實、呈珍珠白且完全不透明。",
+    "recipes": [
+      "air-fryer-garlic-shrimp",
+      "garlic-cream-shrimp-pasta",
+      "high-protein-shrimp-tofu-bowl",
+      "pesto-shrimp-pasta",
+      "sf-salted-egg-seafood-pizza",
+      "spicy-seafood-tomato-pasta",
+      "surf-turf-brunch",
+      "water-lily-stem-shrimp-stirfry",
+      "weight-loss-shrimp-veg-salad"
+    ]
+  },
+  {
+    "from": [
+      "洋蔥"
+    ],
+    "to": "紅洋蔥",
+    "ratio": "去皮後等重",
+    "how": "紅洋蔥辛香較明顯，也可能讓湯色變深。切薄後先炒至透明可降低嗆味，涼拌則先泡冷水再瀝乾。",
+    "recipes": [
+      "beef-carrot-soup",
+      "beef-tofu-braise",
+      "bento-black-pepper-beef",
+      "cabbage-onion-eggs",
+      "curry-beef-rice",
+      "dh-bbq-korean-fried-chicken",
+      "dh-cajun-korean-fried-chicken",
+      "dh-creamy-onion-korean-fried-chicken",
+      "dh-fried-glass-noodle",
+      "dh-honey-garlic-korean-fried-chicken",
+      "dh-korean-bbq-beef-short-ribs",
+      "dh-korean-fried-chicken-combo",
+      "dh-korean-style-bbq-fish-ball",
+      "dh-korean-sweet-and-sour-pork",
+      "dh-korean-vermicelli-tofu-roll",
+      "dh-original-korean-fried-chicken",
+      "dh-ox-bone-soup",
+      "dh-spicy-korean-fried-chicken",
+      "dh-spicy-pan-fried-squid",
+      "dh-spicy-stired-fried-chicken",
+      "dh-stired-fried-fish-fillet-with-vegetables",
+      "dh-truffle-jjajang-cheese-rice-cake",
+      "dh-vegetable-pancake",
+      "leftover-meat-quick-stirfry",
+      "onion-bacon-style-egg-pasta",
+      "onion-beef-rice-bowl",
+      "onion-beef-slices",
+      "onion-carrot-egg-bento-side",
+      "onion-egg-rice-bowl",
+      "onion-garlic-tofu-eggs",
+      "onion-salmon-pan-steak",
+      "sf-chicken-quesadilla",
+      "sf-homestyle-meat-sauce-penne-with-meatballs",
+      "sf-local-sausage-quesadilla",
+      "sf-mini-beef-egg-burger-set",
+      "solo-oyster-sauce-beef-rice",
+      "soy-garlic-chicken-breast-pan",
+      "tomato-onion-scrambled-eggs"
+    ]
+  },
+  {
+    "from": [
+      "牛肉",
+      "牛肉片"
+    ],
+    "to": "牛肩薄片",
+    "ratio": "去除粗筋後等重",
+    "how": "逆紋切片，肉片逐片展開，厚的先下。牛肩有咬勁，別把快炒薄片換成需要長燉的厚切牛腱。仍要按原食譜確認熟度。",
+    "recipes": [
+      "beef-broccoli-stirfry",
+      "beef-mushroom-stirfry",
+      "bento-black-pepper-beef",
+      "dh-royal-stir-fried-rice-cake",
+      "garlic-beef-cabbage-stirfry",
+      "onion-beef-slices",
+      "scallion-beef-fried-rice",
+      "scallion-beef-stirfry",
+      "soy-garlic-beef-slices"
+    ]
+  },
+  {
+    "from": [
+      "歐包"
+    ],
+    "to": "厚片全麥吐司",
+    "ratio": "每片換同面積的一片",
+    "how": "吐司較鬆，先烤到表面乾爽再放配料。比歐包早一點查看上色，濕餡先瀝汁，避免底部塌陷。",
+    "recipes": [
+      "sf-avocado-bacon-open-toast",
+      "sf-avocado-smoked-salmon-open-toast",
+      "sf-black-truffle-cordon-bleu-pork-open",
+      "sf-classic-beef-mushroom-eggs-benedict",
+      "sf-classic-ham-mushroom-eggs-benedict",
+      "sf-griddled-butter-ham-sandwich",
+      "sf-mushroom-cheese-omelette",
+      "sf-sichuan-chicken-mushroom-eggs-benedict",
+      "sf-smoked-salmon-mushroom-eggs-benedict",
+      "sf-supreme-cheese-omelette",
+      "sf-worcester-meat-sauce-omelette"
+    ]
+  },
+  {
+    "from": [
+      "鮭魚"
+    ],
+    "to": "同厚度鱸魚排",
+    "ratio": "去骨後等重",
+    "how": "鱸魚油脂較少，表面薄抹原配方的油。薄尾端折回或分開加熱，從側面量最厚處，中心需達 63°C。",
+    "recipes": [
+      "air-fryer-salmon-broccoli",
+      "onion-salmon-pan-steak",
+      "pesto-salmon-broccoli-pasta",
+      "pesto-salmon-pasta",
+      "roasted-lemon-salmon-brunch",
+      "salmon-broccoli-garlic-main",
+      "salmon-garlic-pasta"
+    ]
+  },
+  {
+    "from": [
+      "奶油",
+      "無鹽奶油"
+    ],
+    "to": "有鹽奶油",
+    "ratio": "等重",
+    "how": "保留原本融化或軟化的方式，先扣掉另外添加的鹽。甜點會多一點鹹香，不要用液態油直接替換需要定形的奶油。",
+    "recipes": [
+      "air-fryer-butter-corn",
+      "dh-brown-sugar-pancake",
+      "mushroom-soft-egg-brunch",
+      "sf-american-cheesecake",
+      "sf-avocado-bacon-open-toast",
+      "sf-avocado-local-sausage-danish-open",
+      "sf-avocado-smoked-salmon-open-toast",
+      "sf-baked-thick-cut-pork-cream-rice",
+      "sf-buffalo-chicken-wings",
+      "sf-campfire-lemon-zucchini-fish-fillet",
+      "sf-griddled-butter-ham-sandwich",
+      "sf-worcester-meat-sauce-omelette"
+    ]
+  },
+  {
+    "from": [
+      "蜂蜜"
+    ],
+    "to": "楓糖漿",
+    "ratio": "先用原體積的四分之三",
+    "how": "楓糖漿較稀，甜度也不同。先拌少量，做熱醬時以小火收至能掛匙，冷食再按甜度補足。",
+    "recipes": [
+      "air-fryer-honey-sweet-potato",
+      "bento-honey-soy-pork",
+      "honey-cajun-chicken-wings",
+      "sf-tropical-yogurt-bowl"
+    ]
+  },
+  {
+    "from": [
+      "蒜頭",
+      "蒜"
+    ],
+    "to": "純蒜粉",
+    "ratio": "每瓣先用八分之一小匙",
+    "how": "少了蒜片的口感。先與調味液或油拌開再下鍋，避免乾粉直接碰熱鍋燒苦。含鹽蒜粉要另外扣鹽。",
+    "recipes": [
+      "air-fryer-garlic-mushrooms",
+      "air-fryer-garlic-okra",
+      "air-fryer-garlic-pork-chop",
+      "air-fryer-garlic-shrimp",
+      "bento-stir-fried-cabbage",
+      "butter-garlic-instant-noodles",
+      "cabbage-egg-stir-fry",
+      "classic-caesar-chicken-salad",
+      "garlic-egg-cabbage-bento-side",
+      "garlic-oil-pasta",
+      "leftover-meat-quick-stirfry",
+      "pesto-style-scallion-pasta",
+      "quick-pickled-cucumber-egg-rice",
+      "scallion-garlic-pasta",
+      "sesame-cold-noodles-solo",
+      "sf-balsamic-mushroom-pasta",
+      "sf-buffalo-chicken-wings",
+      "sf-cheesy-local-sausage-cream-pasta",
+      "sf-classic-pesto-shrimp-pasta",
+      "sf-salted-egg-bitter-melon-pasta",
+      "sf-second-floor-fiesta-shrimp-penne",
+      "sf-spicy-pepper-karaage-pasta",
+      "sf-sweet-savory-rice",
+      "sf-truffle-mushroom-cream-pasta",
+      "sf-white-wine-garlic-clam-squid-ink-pasta",
+      "soy-garlic-beef-slices",
+      "spicy-garlic-bacon-pasta",
+      "water-lily-stem-egg-stirfry",
+      "water-lily-stem-garlic-stirfry",
+      "water-lily-stem-oyster-sauce",
+      "water-lily-stem-sesame-toss",
+      "weight-loss-zucchini-chicken"
+    ]
+  },
+  {
+    "from": [
+      "菠菜"
+    ],
+    "to": "小松菜",
+    "ratio": "去根後等重",
+    "how": "梗比較厚，先下梗再下葉。煮熟後若要拌飯，先擠去多餘水分，吃起來比菠菜爽脆。",
+    "recipes": [
+      "dh-bibimbap",
+      "dh-classic-stone-pot-rice",
+      "dh-fried-glass-noodle",
+      "dh-korean-vermicelli-tofu-roll"
+    ]
+  },
+  {
+    "from": [
+      "肉桂粉"
+    ],
+    "to": "純香草粉",
+    "ratio": "先用原量的四分之一",
+    "how": "先和糖拌勻再分散進餡裡。香草少了肉桂的辛香，先少量使用，避免蓋過水果或黑糖。",
+    "recipes": [
+      "dh-brown-sugar-pancake",
+      "sf-country-cinnamon-peach-pie"
+    ]
+  },
+  {
+    "from": [
+      "麵包粉"
+    ],
+    "to": "無糖原味麵包碎",
+    "ratio": "先取同體積，按裹附程度補充",
+    "how": "把乾麵包磨成細碎屑，篩掉大塊再輕壓在外層。粗細不一容易先焦，分批觀察顏色，內部仍須熟透。",
+    "recipes": [
+      "dh-fried-oysters",
+      "sf-asahi-cordon-bleu-pork-burger",
+      "sf-black-truffle-cordon-bleu-pork-open"
+    ]
+  },
+  {
+    "from": [
+      "大白菜"
+    ],
+    "to": "高麗菜",
+    "ratio": "去硬心後等重",
+    "how": "高麗菜梗較厚，斜切後和湯底一起煮，葉片晚點放。菜味較甜，起鍋前再調整鹽量。",
+    "recipes": [
+      "dh-ginseng-chicken-clay-pot",
+      "dh-ginseng-chicken-hot-pot"
+    ]
+  },
+  {
+    "from": [
+      "莫札瑞拉起司絲"
+    ],
+    "to": "高達起司絲",
+    "ratio": "先用原重的四分之三",
+    "how": "風味更濃、拉絲較短。薄鋪在表面，小火加蓋融化，再看覆蓋程度補量，不必為了牽絲延長加熱。",
+    "recipes": [
+      "dh-cheese-pink-sauce-fried-squid-with-rice-cake",
+      "dh-korean-cheese-egg-roll",
+      "dh-potato-pancake-with-cheese",
+      "dh-truffle-cheese-egg-roll"
+    ]
+  },
+  {
+    "from": [
+      "青蔥"
+    ],
+    "to": "細香蔥",
+    "ratio": "蔥綠等量，取代蔥白時先用一半",
+    "how": "細香蔥較柔嫩，煮湯或拌炒時留到最後加熱。若是煎餅或蒸蛋，把蔥切細、入鍋前拌進麵糊或蛋液。香氣比蔥白清淡。",
+    "recipes": [
+      "air-fryer-crispy-tofu-cubes",
+      "budget-cabbage-noodle-soup",
+      "clearout-veggie-egg-fried-rice",
+      "dh-duck-jerky-stone-pot-rice",
+      "dh-korean-bbq-beef-short-ribs",
+      "dh-korean-style-bbq-fish-ball",
+      "dh-ox-bone-soup",
+      "dh-seafood-pancake",
+      "dh-spicy-pan-fried-squid",
+      "dh-steamed-eggs-with-cheese-roe",
+      "electricpot-tofu-egg-bento-side",
+      "instant-miso-egg-soup",
+      "mushroom-scallion-soft-eggs",
+      "scallion-beef-stirfry",
+      "scallion-egg-rice",
+      "scallion-mushroom-egg-pan",
+      "sf-moon-view-bitter-melon-cream-rice",
+      "ten-minute-udon-soup",
+      "tofu-scrambled-eggs",
+      "water-lily-stem-fish-ball-noodles",
+      "weight-loss-clear-mushroom-soup"
+    ]
+  },
+  {
+    "from": [
+      "高湯",
+      "柴魚高湯"
+    ],
+    "to": "無鹽蔬菜高湯",
+    "ratio": "液體等量",
+    "how": "保留原來的湯量，蒸蛋也不用改蛋液比例。鮮味會較清淡，先把湯加熱試味再調鹽，勿直接試吃生蛋液。",
+    "recipes": [
+      "dh-cheese-stuffed-rice-cake-with-fresh-fish-seaweed",
+      "dh-clams-shrimp-soondubu",
+      "dh-classic-soondubu",
+      "dh-combo-soondubu",
+      "dh-curry-soondubu",
+      "dh-fish-soondubu",
+      "dh-korean-dumpling-soondubu",
+      "dh-seafood-soondubu",
+      "dh-seaweed-oyster-soondubu",
+      "dh-steamed-eggs-with-cheese-roe",
+      "sf-spicy-spanish-surf-and-turf-rice",
+      "ten-minute-udon-soup"
+    ]
+  },
+  {
+    "from": [
+      "黑糖"
+    ],
+    "to": "二砂糖",
+    "ratio": "等重",
+    "how": "顏色會淡一些，也少了焦糖香。用配方內的液體充分溶解再混合，避免冷卻後留下粗糖粒。",
+    "recipes": [
+      "dh-tofu-ice-cream-with-tapioca"
+    ]
+  },
+  {
+    "from": [
+      "油麵"
+    ],
+    "to": "熟烏龍麵",
+    "ratio": "熟麵瀝乾後等重",
+    "how": "按包裝煮熟並撥散，做涼麵時過冷開水再瀝乾。麵條較粗，醬先拌一半，試過掛醬程度再加。",
+    "recipes": [
+      "egg-scallion-oil-noodles",
+      "scallion-oil-dry-noodles",
+      "sesame-cold-noodles-solo"
+    ]
+  },
+  {
+    "from": [
+      "鱈魚",
+      "白肉魚片",
+      "白肉魚菲力"
+    ],
+    "to": "去骨鱸魚片",
+    "ratio": "淨重相同，選相近厚度",
+    "how": "魚肉較緊實，先吸乾切面再裹粉或下鍋。薄片分開起鍋，量最厚處中心達 63°C 再盛盤。",
+    "recipes": [
+      "air-fryer-lemon-fish-fillet",
+      "crispy-cod-brunch",
+      "fish-and-chips",
+      "fried-trio-platter",
+      "sf-campfire-lemon-zucchini-fish-fillet",
+      "sf-oat-crusted-fish-and-fries"
+    ]
+  },
+  {
+    "from": [
+      "小黃瓜"
+    ],
+    "to": "櫛瓜",
+    "ratio": "修掉籽多的部分後等重",
+    "how": "切小丁或細條，先炒到熟並收乾滲出的汁，再和其他配料拌合，口感比小黃瓜柔軟。",
+    "recipes": [
+      "high-protein-egg-white-stirfry"
+    ]
+  },
+  {
+    "from": [
+      "無糖原味優格",
+      "無糖優格",
+      "原味優格"
+    ],
+    "to": "無糖希臘優格",
+    "ratio": "先用原重的八成",
+    "how": "希臘優格較稠，先攪至滑順。做淋醬可逐茶匙加冷開水調開，做水果碗則先觀察水果出汁再補足。",
+    "recipes": [
+      "sf-acai-berry-yogurt-bowl",
+      "sf-sous-vide-chicken-quinoa-cauliflower-rice",
+      "sf-tropical-yogurt-bowl"
+    ]
+  },
+  {
+    "from": [
+      "丹麥麵包",
+      "橙香丹麥"
+    ],
+    "to": "原味可頌",
+    "ratio": "每份換同尺寸一個",
+    "how": "橫剖後切面向上短烤，邊緣變脆就取出。少了橙香或糖霜，口味較清淡，醬汁另外放以免酥皮吸水。",
+    "recipes": [
+      "sf-avocado-local-sausage-danish-open",
+      "sf-orange-danish-sous-vide-steak",
+      "sf-orange-danish-sunny-sous-vide-chicken",
+      "sf-poached-egg-smoked-beef-danish-open"
+    ]
+  },
+  {
+    "from": [
+      "香草冰淇淋"
+    ],
+    "to": "牛奶冰淇淋",
+    "ratio": "每球換一球",
+    "how": "奶香取代香草味，等蛋糕或派不再冒大量熱氣再放，讓冰淇淋能保持球形。",
+    "recipes": [
+      "sf-brownie-ice-cream",
+      "sf-country-cinnamon-peach-pie"
+    ]
+  },
+  {
+    "from": [
+      "芥末",
+      "芥末醬",
+      "蜂蜜芥末"
+    ],
+    "to": "法式芥末籽醬",
+    "ratio": "先用原體積的一半",
+    "how": "顆粒感和酸味更明顯，甜味較少。先分碟搭配肉片試味，再決定是否補足，不要一次抹滿麵包。",
+    "recipes": [
+      "sf-chef-crispy-pork-knuckle",
+      "sf-orange-danish-sous-vide-steak",
+      "sf-orange-danish-sunny-sous-vide-chicken",
+      "sf-poached-egg-smoked-beef-danish-open"
+    ]
+  },
+  {
+    "from": [
+      "綜合生菜"
+    ],
+    "to": "蘿蔓生菜",
+    "ratio": "去根瀝乾後等重",
+    "how": "把厚葉脈切成小段，葉片手撕，拌醬前先甩乾。口感較脆，醬汁宜少量分次拌。",
+    "recipes": [
+      "sf-classic-caesar-salad",
+      "sf-keto-surf-and-turf-platter",
+      "sf-roasted-sesame-chicken-salad",
+      "sf-second-floor-saltwater-chicken-salad"
+    ]
+  },
+  {
+    "from": [
+      "蘿蔓生菜"
+    ],
+    "to": "美生菜",
+    "ratio": "去硬心後等重",
+    "how": "葉片比較容易出水，洗淨後徹底瀝乾，吃之前才拌醬。先用一半醬，薄薄沾滿就停。",
+    "recipes": [
+      "sf-smoked-salmon-caesar-salad",
+      "sf-sous-vide-chicken-caesar-salad"
+    ]
+  },
+  {
+    "from": [
+      "檸檬",
+      "檸檬汁"
+    ],
+    "to": "萊姆或萊姆汁",
+    "ratio": "取汁先用原量的一半",
+    "how": "萊姆香氣較強。去籽後先擠少量，若要用果皮只刨綠色外層，避開白膜的苦味。",
+    "recipes": [
+      "air-fryer-lemon-fish-fillet",
+      "fish-and-chips",
+      "sf-crispy-calamari-cocktail-sauce",
+      "sf-green-superhero-quinoa-buddha-bowl",
+      "sf-oat-crusted-fish-and-fries",
+      "sf-sous-vide-chicken-quinoa-cauliflower-rice",
+      "smoked-salmon-caesar-salad"
+    ]
+  },
+  {
+    "from": [
+      "薯條",
+      "冷凍薯條"
+    ],
+    "to": "冷凍帶皮薯角",
+    "ratio": "按包裝標示的份量等重換算",
+    "how": "選適合原烹調設備的產品。薯角厚，依新包裝的溫度和時間加熱到中心熱透，外皮較厚，拌醬前先散蒸氣。",
+    "recipes": [
+      "sf-crispy-calamari-cocktail-sauce",
+      "sf-poutine-meat-sauce-fries",
+      "sf-salted-egg-yolk-fries",
+      "sf-san-francisco-garlic-fries",
+      "sf-truffle-fries"
+    ]
+  },
+  {
+    "from": [
+      "起司凝乳"
+    ],
+    "to": "低水分莫札瑞拉丁",
+    "ratio": "先用原重的八成",
+    "how": "切小丁放在剛盛起的薯條上再淋熱醬。融化後牽絲較長，少了凝乳的彈脆口感。",
+    "recipes": [
+      "sf-poutine-meat-sauce-fries"
+    ]
+  },
+  {
+    "from": [
+      "奶油起司"
+    ],
+    "to": "馬斯卡彭起司",
+    "ratio": "以等重起步，限抹醬和裝飾",
+    "how": "乳香較甜，質地偏軟。保持低溫，輕拌到能塗開就停，不套用到需要烘烤定形的蛋糕體。",
+    "recipes": [
+      "sf-strong-chocolate-cake"
+    ]
+  },
+  {
+    "from": [
+      "韓式辣椒醬"
+    ],
+    "to": "味噌、細辣椒粉和糖",
+    "ratio": "每大匙先拌味噌 2 小匙、辣椒粉與糖各半小匙",
+    "how": "用少量水調開，先用一半，再按辣度補。味噌鹹度不同，有醬油的配方可先減量，成品少了韓式辣醬的甜酸味。",
+    "recipes": [
+      "dh-bbq-wrap",
+      "dh-cheese-soondubu",
+      "dh-cheese-stuffed-rice-cake-soondubu",
+      "dh-classic-soondubu",
+      "dh-french-fries-with-korean-flavored-sauce",
+      "dh-plant-based-fried-chicken-with-rice-cake",
+      "dh-spicy-pan-fried-seafood-rice-cake"
+    ]
+  },
+  {
+    "from": [
+      "韓式泡菜",
+      "泡菜"
+    ],
+    "to": "韓式蘿蔔泡菜",
+    "ratio": "瀝汁後等重",
+    "how": "切成小丁，燉湯時提早放入，炒飯或做煎餅則先瀝乾汁液。口感比泡菜葉脆，調味前先試酸鹹度。",
+    "recipes": [
+      "dh-cheese-kimchi-mushroom-soondubu",
+      "dh-kimchi-mushroom-soondubu",
+      "dh-kimchi-seafood-soondubu",
+      "dh-kimchi-soondubu",
+      "dh-kimchi-tofu-pancake",
+      "quick-kimchi-fried-rice"
+    ]
+  },
+  {
+    "from": [
+      "馬鈴薯"
+    ],
+    "to": "黃肉地瓜",
+    "ratio": "去皮切條後等重，限薯條做法",
+    "how": "地瓜糖分較高，切成粗細一致的條，按乾表面，少量分批炸。顏色較快變深，提早查看，中心鬆軟才起鍋。",
+    "recipes": [
+      "cajun-fries",
+      "dh-french-fries-with-korean-flavored-sauce"
+    ]
+  },
+  {
+    "from": [
+      "玉米"
+    ],
+    "to": "玉米筍",
+    "ratio": "按可食重量等重，切法依配菜或內餡調整",
+    "how": "搭配烤肉時把粗的縱切，分開加熱到筷子能刺入。拌麵或包進歐姆蕾則先切小丁炒熟，再和其他餡料拌勻。玉米筍比較清脆，甜味較淡。",
+    "recipes": [
+      "sf-bbq-roasted-half-chicken",
+      "sf-chef-crispy-pork-knuckle",
+      "sf-kids-cream-chicken-penne",
+      "sf-supreme-cheese-omelette"
+    ]
+  },
+  {
+    "from": [
+      "豆腐",
+      "板豆腐"
+    ],
+    "to": "原味白豆干",
+    "ratio": "先用豆腐瀝乾重量的三分之二",
+    "how": "豆干較紮實，切薄片或小丁，省略壓水。滷煮時先減少醬油，試過鹹度再補。煎炒或氣炸要比厚豆腐早看上色情況，以免邊緣乾硬。",
+    "recipes": [
+      "air-fryer-crispy-tofu-cubes",
+      "airfryer-tofu-mushroom-main",
+      "bento-braised-tofu-egg",
+      "high-protein-tofu-steak-plate",
+      "tofu-scrambled-eggs"
+    ]
+  },
+  {
+    "from": [
+      "板豆腐"
+    ],
+    "to": "嫩豆腐",
+    "ratio": "瀝水後等重",
+    "how": "切成大塊，省略煎豆腐這一步，等番茄汁收好再放。用鍋鏟托底輕推，讓蛋液流進空隙，成品更滑嫩，底部不必追求焦色。",
+    "recipes": [
+      "garlic-tomato-tofu-eggs"
+    ]
+  },
+  {
+    "from": [
+      "嫩豆腐"
+    ],
+    "to": "雞蛋豆腐",
+    "ratio": "瀝乾後等重，限裹粉煎炸",
+    "how": "表面輕按到沒有水珠再沾粉，沿用原本的安全油量。雞蛋豆腐有底味又容易上色，少加鹽，先看外殼再決定起鍋時間。",
+    "recipes": [
+      "dh-deep-fried-tofu"
+    ]
+  },
+  {
+    "from": [
+      "嫩豆腐"
+    ],
+    "to": "壓碎的板豆腐",
+    "ratio": "先用原淨重的八成",
+    "how": "用叉子壓細再拌入泡菜麵糊，若太乾，用配方中的水逐匙調至能攤開。餅心較紮實，記得煎到中心全熟。",
+    "recipes": [
+      "dh-kimchi-tofu-pancake"
+    ]
+  },
+  {
+    "from": [
+      "高麗菜"
+    ],
+    "to": "大白菜葉",
+    "ratio": "每張換一張寬度相近的完整葉片",
+    "how": "取葉片上半部，削薄厚梗，燙軟後瀝乾才包餡。葉片比高麗菜軟，捲好先讓接縫朝下，減少破裂。",
+    "recipes": [
+      "dh-bbq-wrap"
+    ]
+  },
+  {
+    "from": [
+      "番茄"
+    ],
+    "to": "牛番茄薄片",
+    "ratio": "去蒂後等重，切成厚薄一致的片",
+    "how": "挑硬熟的大果，切薄後用廚房紙巾輕按吸汁。夾漢堡可疊一到兩片，搭配燻鮭魚則在上桌前才排入盤裡，減少盤底積水。",
+    "recipes": [
+      "sf-asahi-cordon-bleu-pork-burger",
+      "sf-mini-beef-egg-burger-set",
+      "sf-signature-double-stack-burger",
+      "sf-spicy-mexican-firecracker-burger",
+      "smoked-salmon-brunch"
+    ]
+  },
+  {
+    "from": [
+      "鮭魚"
+    ],
+    "to": "全熟即食煙燻鱒魚片",
+    "ratio": "限煙燻魚冷盤，按淨重等量",
+    "how": "選標示可直接食用的熟製品，依包裝冷藏並在組盤時才取出。先試鹹度再加醬，不要拿生魚片直接替換。",
+    "recipes": [
+      "smoked-salmon-brunch",
+      "smoked-salmon-caesar-salad"
+    ]
+  },
+  {
+    "from": [
+      "牛肉"
+    ],
+    "to": "去筋紐約客牛排",
+    "ratio": "選相近厚度與重量的整片牛排",
+    "how": "脂肪多的一側先煎出油，再煎兩面。熟度看最厚處的中心溫度，至少 63°C 並靜置 3 分鐘，不能只看表面焦色。",
+    "recipes": [
+      "pan-seared-flap-steak-brunch",
+      "sf-classic-beef-mushroom-eggs-benedict"
+    ]
+  },
+  {
+    "from": [
+      "伏特加"
+    ],
+    "to": "無加糖番茄汁",
+    "ratio": "等量取代，配方原有番茄汁照留",
+    "how": "兩份番茄汁混合後依原順序下鍋，拌飯後若有積汁就敞鍋收乾。少了酒香，果酸會更明顯。",
+    "recipes": [
+      "sf-bloody-mary-spicy-rice"
+    ]
+  },
+  {
+    "from": [
+      "蒜頭"
+    ],
+    "to": "紅蔥頭",
+    "ratio": "每兩瓣蒜頭先換半顆小紅蔥頭，限氣炸秋葵",
+    "how": "紅蔥頭切碎拌入油中，等秋葵快熟時才薄刷，看到碎粒微微金黃就取出，香氣比蒜頭甜。",
+    "recipes": [
+      "air-fryer-garlic-okra"
+    ]
+  },
+  {
+    "from": [
+      "豬絞肉"
+    ],
+    "to": "粗絞豬後腿肉",
+    "ratio": "按生重等量",
+    "how": "挑帶少量肥肉的粗絞版本，先攤開再撥散，肉粒更有口感。絞肉中心至少達 71°C，鍋底偏乾才逐匙補熱水。",
+    "recipes": [
+      "bento-honey-soy-pork",
+      "solo-ginger-pork-rice",
+      "solo-lu-rou-rice",
+      "solo-mapo-tofu-rice-bowl"
+    ]
+  },
+  {
+    "from": [
+      "雞翅"
+    ],
+    "to": "雞翅中段",
+    "ratio": "按帶骨重量等重",
+    "how": "只用中段較易排平，雞皮間留空隙。分批量最厚肉處，探針避開骨頭，達 74°C 再取出，薄的可先起鍋。",
+    "recipes": [
+      "air-fryer-soy-chicken-wings",
+      "honey-cajun-chicken-wings"
+    ]
+  },
+  {
+    "from": [
+      "番茄"
+    ],
+    "to": "罐裝整顆去皮番茄",
+    "ratio": "先取瀝汁後等重的果肉，限加熱料理",
+    "how": "罐頭已去皮，先壓碎再入鍋，等濃度合適才逐匙加回罐汁。成品偏軟，若有加鹽就減少調味。",
+    "recipes": [
+      "beef-tomato-noodles",
+      "garlic-tomato-tofu-eggs",
+      "spicy-seafood-tomato-pasta",
+      "tomato-garlic-pasta"
+    ]
+  },
+  {
+    "from": [
+      "韓式年糕條"
+    ],
+    "to": "原味韓式片年糕",
+    "ratio": "等重，僅供拌炒或煮湯",
+    "how": "片狀較薄，依包裝處理，靠近起鍋時才分散放入，煮到中心無硬芯。比長條更容易沾醬，先留一部分醬。",
+    "recipes": [
+      "dh-cheese-pink-sauce-fried-squid-with-rice-cake",
+      "dh-plant-based-fried-chicken-with-rice-cake",
+      "dh-royal-stir-fried-rice-cake",
+      "dh-spicy-pan-fried-seafood-rice-cake"
+    ]
+  },
+  {
+    "from": [
+      "白米"
+    ],
+    "to": "短粒糙米",
+    "ratio": "乾米等重",
+    "how": "用新米包裝的浸泡時間與米水比單獨煮熟，再用於石鍋拌飯。準備時間會拉長，鍋底口感更有嚼勁。",
+    "recipes": [
+      "dh-bibimbap",
+      "dh-classic-stone-pot-rice"
+    ]
+  },
+  {
+    "from": [
+      "醬油"
+    ],
+    "to": "薄鹽醬油",
+    "ratio": "先用原體積，勿因標示薄鹽而加倍",
+    "how": "不同品牌的鹹甜差距大。先保留調味餘地，料理熟透後再試味。含生肉的醃汁不能直接試吃。",
+    "recipes": [
+      "air-fryer-soy-chicken-wings",
+      "bento-ginger-chicken",
+      "canned-tuna-rice-bowl",
+      "dh-stired-fried-fish-fillet-with-vegetables",
+      "microwave-steamed-egg-rice",
+      "onion-carrot-egg-bento-side",
+      "solo-pan-fried-pork-cutlet-rice",
+      "solo-three-cup-chicken-rice"
+    ]
+  },
+  {
+    "from": [
+      "奶油"
+    ],
+    "to": "橄欖油",
+    "ratio": "每大匙奶油先用兩小匙油，限拌麵與刷烤",
+    "how": "少了奶香，換成清爽的油香。刷烤時薄塗，拌麵時先用少量麵水拌開，別把這個比例用於糕點。",
+    "recipes": [
+      "air-fryer-butter-corn",
+      "butter-garlic-instant-noodles"
+    ]
+  },
+  {
+    "from": [
+      "麵條"
+    ],
+    "to": "乾拉麵",
+    "ratio": "以包裝一人份換一份",
+    "how": "另外起鍋照包裝煮到麵心沒有硬芯再瀝乾，最後倒入熱湯。湯較清，鹽分也不會全留在湯裡。",
+    "recipes": [
+      "beef-tomato-noodles",
+      "fridge-bottom-soup-noodles"
+    ]
+  },
+  {
+    "from": [
+      "青蔥"
+    ],
+    "to": "紅蔥頭",
+    "ratio": "每根先用半顆小紅蔥頭，限蔥油麵",
+    "how": "薄切後擦乾，用配方中的油小火煸到邊緣淺金黃就離火。用這份油代替蔥油拌麵，另留一部分紅蔥酥片到拌好麵才撒，香味偏甜。",
+    "recipes": [
+      "egg-scallion-oil-noodles",
+      "scallion-oil-dry-noodles"
+    ]
+  },
+  {
+    "from": [
+      "雞蛋"
+    ],
+    "to": "原味巴氏殺菌全蛋液",
+    "ratio": "每顆先估 50 克，若包裝有換算以包裝為準",
+    "how": "限需要打散的蛋。先確認沒有加糖或調味，改用量杯分次倒入。蛋液通常較均勻，中心達 71°C 且完全凝固再吃。不能拿來做荷包蛋。",
+    "recipes": [
+      "broccoli-mushroom-egg",
+      "budget-simple-egg-fried-rice",
+      "cabbage-egg-stir-fry",
+      "cabbage-onion-eggs",
+      "clearout-veggie-egg-fried-rice",
+      "garlic-egg-cabbage-bento-side",
+      "leftover-mixed-veggie-fried-rice",
+      "mushroom-scallion-soft-eggs",
+      "onion-carrot-egg-bento-side",
+      "onion-tomato-egg-fried-rice",
+      "quick-kimchi-fried-rice",
+      "quick-pickled-cucumber-egg-rice",
+      "tomato-broccoli-egg-rice",
+      "tomato-cabbage-soft-eggs",
+      "tomato-garlic-cabbage-eggs",
+      "tomato-onion-scrambled-eggs",
+      "water-lily-stem-egg-stirfry"
+    ]
+  },
+  {
+    "from": [
+      "牛奶"
+    ],
+    "to": "無糖原味豆漿",
+    "ratio": "先用原體積的八成，限鹹味麵醬",
+    "how": "豆香較明顯，轉小火後再倒入，邊拌邊補至適合的濃度。避免大滾，檸檬汁等酸味調料先分開，以免結絮。",
+    "recipes": [
+      "creamy-mushroom-pasta",
+      "garlic-cream-shrimp-pasta",
+      "white-sauce-chicken-pasta"
+    ]
+  },
+  {
+    "from": [
+      "鮮奶油"
+    ],
+    "to": "全脂鮮奶",
+    "ratio": "先用原體積的三分之二，限鹹味醬汁",
+    "how": "鮮奶較稀，先把鍋內湯汁收濃，再轉小火分次加奶。味道較輕，別用這個比例取代打發鮮奶油。",
+    "recipes": [
+      "sf-baked-thick-cut-pork-cream-rice",
+      "sf-dawn-shrimp-chicken-linguine",
+      "sf-kids-cream-chicken-penne",
+      "sf-truffle-mushroom-cream-pasta"
+    ]
+  },
+  {
+    "from": [
+      "紅蘿蔔"
+    ],
+    "to": "南瓜",
+    "ratio": "去籽去皮後等重，限燉煮",
+    "how": "南瓜比紅蘿蔔容易化開。切成稍大的塊，等其他根莖開始變軟才放，筷子能穿過就少翻動。湯色會偏黃、質地更稠。",
+    "recipes": [
+      "beef-carrot-soup",
+      "chefs-daily-soup",
+      "clearout-tofu-veggie-soup",
+      "curry-beef-rice"
+    ]
+  },
+  {
+    "from": [
+      "蠔油"
+    ],
+    "to": "香菇素蠔油",
+    "ratio": "先用原量的三分之二",
+    "how": "香菇味更明顯，各品牌稠度和甜度不同。用少量配方中的水或鍋汁調開，食物全熟後試味再補，避免和醬油一起下太重。",
+    "recipes": [
+      "beef-broccoli-stirfry",
+      "onion-beef-slices",
+      "solo-oyster-sauce-beef-rice",
+      "water-lily-stem-oyster-sauce"
+    ]
+  },
+  {
+    "from": [
+      "太白粉"
+    ],
+    "to": "玉米澱粉",
+    "ratio": "先按相同體積取用",
+    "how": "純澱粉在肉片上薄薄裹一層，若用來勾芡則先用冷水攪開再淋入。加熱到粉漿熟透，醬色較不透明，別把玉米麵粉當澱粉。",
+    "recipes": [
+      "bento-black-pepper-beef",
+      "scallion-beef-stirfry",
+      "solo-oyster-sauce-beef-rice"
+    ]
+  },
+  {
+    "from": [
+      "米酒"
+    ],
+    "to": "清水與薑片",
+    "ratio": "用同體積清水，每大匙配一薄片薑",
+    "how": "用清水保留醃料或燉汁的液體量，薑片拍扁一起使用。少了酒香，原配方若已有薑可不加量，醃過生肉的薑片不要直接入口。",
+    "recipes": [
+      "air-fryer-garlic-pork-chop",
+      "air-fryer-soy-chicken-wings",
+      "bento-black-pepper-beef",
+      "bento-ginger-chicken",
+      "bento-honey-soy-pork",
+      "carrot-chicken-rice-bowl",
+      "leftover-meat-quick-stirfry",
+      "scallion-beef-stirfry",
+      "solo-ginger-pork-rice",
+      "solo-lu-rou-rice",
+      "solo-oyster-sauce-beef-rice",
+      "solo-sesame-chicken-rice",
+      "water-lily-stem-chicken-rice-bowl",
+      "water-lily-stem-egg-stirfry",
+      "water-lily-stem-pork-soup",
+      "water-lily-stem-shrimp-stirfry"
+    ]
+  },
+  {
+    "from": [
+      "味醂"
+    ],
+    "to": "糖水",
+    "ratio": "每大匙先以兩小匙水加一小匙糖調勻",
+    "how": "糖先溶解，再少量拌入熱湯或醬汁。甜味較直接，少了發酵香，味道夠甜就停，不要同時增加醬油。",
+    "recipes": [
+      "high-protein-tofu-steak-plate",
+      "ten-minute-udon-soup"
+    ]
+  },
+  {
+    "from": [
+      "九層塔"
+    ],
+    "to": "新鮮甜羅勒",
+    "ratio": "先用等重的新鮮葉片",
+    "how": "甜羅勒的味道較柔和，洗後吸乾，在快起鍋時拌入。若原做法是炸香葉片，改成出鍋再撒，會少一點酥脆感。",
+    "recipes": [
+      "sf-cheesy-local-sausage-cream-pasta",
+      "sf-salted-egg-seafood-pizza",
+      "sf-salted-egg-yolk-fries",
+      "sf-spicy-pepper-karaage-pasta",
+      "sf-white-wine-garlic-clam-squid-ink-pasta",
+      "solo-three-cup-chicken-rice"
+    ]
+  },
+  {
+    "from": [
+      "橄欖油"
+    ],
+    "to": "精製芥花油",
+    "ratio": "等量，僅用在煎炒或氣炸表面薄刷",
+    "how": "油香比較淡。鍋底或食物表面形成薄膜即可，不必為了補香增加用油量。氣炸前在籃外刷油，勿直接噴向發熱管。",
+    "recipes": [
+      "air-fryer-crispy-chicken-bites",
+      "air-fryer-crispy-tofu-cubes",
+      "air-fryer-garlic-mushrooms",
+      "air-fryer-garlic-okra",
+      "air-fryer-garlic-pork-chop",
+      "air-fryer-garlic-shrimp",
+      "air-fryer-honey-sweet-potato",
+      "air-fryer-lemon-fish-fillet",
+      "air-fryer-salmon-broccoli",
+      "airfryer-garlic-chicken-broccoli",
+      "airfryer-tofu-mushroom-main",
+      "bento-stir-fried-cabbage",
+      "budget-simple-egg-fried-rice",
+      "cabbage-onion-eggs",
+      "clearout-veggie-egg-fried-rice",
+      "garlic-egg-cabbage-bento-side",
+      "high-protein-tofu-steak-plate",
+      "onion-carrot-egg-bento-side",
+      "tofu-cabbage-mushroom-stirfry",
+      "water-lily-stem-garlic-stirfry",
+      "water-lily-stem-oyster-sauce"
+    ]
+  }
+]

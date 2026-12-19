@@ -114,6 +114,7 @@ const hasQueryState = isFridgeToolQueryState(Astro.url);
             <p class="eyebrow">{t(locale, "fridge.noResultsEyebrow")}</p>
             <h2>{t(locale, "fridge.noResultsTitle")}</h2>
             <p data-no-result-copy>{t(locale, "fridge.noResultsHint")}</p>
+            {locale === "zh-TW" && <a href="/tools/substitutions/">試試替換食材，看看手邊的材料能用在哪裡</a>}
             <div class="chip-row" data-no-result-actions>
               <button type="button" class="button" data-fridge-reset hidden>{t(locale, "fridge.reset")}</button>
               {quickLinks.map((label) => (
