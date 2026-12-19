@@ -5,6 +5,7 @@ import guides from "../data/kitchen-guides.json";
 import RecipeCard from "./RecipeCard.astro";
 import DinnerPicker from "./DinnerPicker.astro";
 import SuggestedMeals from "./SuggestedMeals.astro";
+import { CORE_RECIPE_SLUGS } from "../lib/recipe-index-eligibility";
 import { t, localePath, type Locale } from "../lib/i18n";
 import { getHomePage } from "../i18n/home-page";
 import { listRecipesForLocale } from "../lib/recipe-locale";
@@ -27,6 +28,8 @@ interface Props {
 const { locale } = Astro.props;
 const content = getHomePage(locale);
 const allRecipes = await listRecipesForLocale(locale);
+const practice = locale === "zh-TW" ? CORE_RECIPE_SLUGS.map(slug =>
+  allRecipes.find(recipe => recipe.slug === slug)!) : [];
 const usedCovers = new Set<string>();
 const guideLinks = locale === "zh-TW" ? guides.map((guide) => {
   const covers = guide.recipes.map((slug) => allRecipes.find((recipe) => recipe.slug === slug)?.data.coverImage);
@@ -151,6 +154,12 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
           </li>
         ))}
       </ul>
+      <div class="section-links">
+        <strong>練習控制鍋底水分</strong>
+        {practice.map(recipe => (
+          <a class="chip" href={`/recipes/${recipe.slug}/`}>{recipe.data.title.split("｜")[0]}</a>
+        ))}
+      </div>
     </div>
   </section>
 )}

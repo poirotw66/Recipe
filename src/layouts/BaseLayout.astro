@@ -2,7 +2,7 @@
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import SeoHead from "../components/SeoHead.astro";
-import { adsenseClient, adsenseReady, gaMeasurementId, gaReady } from "../lib/site";
+import { adsenseClient, adsenseReady, gaMeasurementId, gaReady, recipeSiteUrl } from "../lib/site";
 import { detectLocaleFromPath, localeToHtmlLang, type Locale } from "../lib/i18n";
 import "../styles/global.css";
 import "../styles/kitchen-motion.css";
@@ -61,23 +61,28 @@ const htmlLang = localeToHtmlLang[locale];
     />
     {gaReady && (
       <>
-        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`} />
-        <script is:inline define:vars={{ gaMeasurementId }}>
+        <script is:inline define:vars={{ gaMeasurementId, productionOrigin: new URL(recipeSiteUrl).origin }}>
+          if (location.origin !== productionOrigin || window.__bloomGA) return;
+          window.__bloomGA = true;
           window.dataLayer = window.dataLayer || [];
-          function gtag() {
-            dataLayer.push(arguments);
-          }
-          gtag("js", new Date());
+          window.gtag = window.gtag || function () {
+            window.dataLayer.push(arguments);
+          };
+          window.gtag("js", new Date());
           const cleanPage = new URL(location.pathname, location.origin);
           const params = new URLSearchParams(location.search);
           for (const key of ["utm_source","utm_medium","utm_campaign"]) {
             const value = params.get(key);
             if (value && /^[a-z0-9_-]{1,64}$/i.test(value)) cleanPage.searchParams.set(key,value);
           }
-          gtag("config", gaMeasurementId, {
+          window.gtag("config", gaMeasurementId, {
             page_location: cleanPage.href,
             page_referrer: document.referrer ? document.referrer.split(/[?#]/)[0] : ""
           });
+          const tag = document.createElement("script");
+          tag.async = true;
+          tag.src = "https://www.googletagmanager.com/gtag/js?id=" + gaMeasurementId;
+          document.head.appendChild(tag);
         </script>
       </>
     )}

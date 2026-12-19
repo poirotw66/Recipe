@@ -2,6 +2,14 @@
 
 正式站：`https://recipe.bloss0m.com`
 
+2026-12-19 起，只有上述 HTTPS origin 會建立 Google tag 與事件佇列。localhost、127.0.0.1、workers.dev 和其他預覽站皆不載入。本次修正沒有清除歷史資料，分析歷史流量時仍須限定主機名稱。執行 `node scripts/test-analytics-bootstrap.mjs --live` 比對正式 HTML 與當次建置，離線重播佇列，不送出測試事件。GA4 如未設定，建置可略過初始化，正式站驗證則要求每頁都有初始化。
+
+## Cloudflare 每週流量核對
+
+執行 `npm run traffic:quality -- 2026-12-18`，日期改為台北時間最後一個完整日。使用已登入的 Wrangler 或有對應網域讀取與分析權限的 CLOUDFLARE_API_TOKEN，僅向 Cloudflare API 查詢 recipe.bloss0m.com 的七天 HTML 請求。輸出只保留彙總，私人結果存於 .local-reports，不提交憑證或逐筆紀錄。
+
+每日先看 403、5xx 和 groupDifference。若 agentLimit 為真或分組與總量不一致，標示截斷或抽樣差異。分類依 User-Agent 自述，google 包含 Googlebot、InspectionTool 和 GoogleOther。unclassifiedPeaks 從前百個小時、地區、代理字串組合中顯示未分類的前三個高峰，時間為 UTC。單一時段高度集中時，回看 GA4 正式站互動、到達頁與來源。不得將請求數折算成使用者、假流量比例或據此封鎖訪客。
+
 ## GA4
 
 正式站透過 `PUBLIC_GA_MEASUREMENT_ID` 載入 Google tag。部署後：

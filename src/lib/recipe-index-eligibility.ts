@@ -50,7 +50,20 @@ export const RESTAURANT_AUDIT_REVIEWED_SLUGS = [
  * Explicit exceptions to default eligibility belong here. This cohort has no
  * noindex overrides after the owner's 2026-10-02 indexing decision.
  */
-export const RECIPE_INDEX_OVERRIDES: RecipeIndexOverrides = {};
+// GSC URL inspection cohort, tracked independently without changing robots rules.
+export const CORE_RECIPE_SLUGS = [
+  "garlic-tomato-tofu-eggs",
+  "bento-stir-fried-cabbage",
+  "high-protein-egg-white-stirfry"
+] as const;
+export const RECIPE_INDEX_OVERRIDES: RecipeIndexOverrides = Object.fromEntries(
+  CORE_RECIPE_SLUGS.map(slug => [slug, {
+    "zh-TW": {
+      indexable: true, tier: "core",
+      reason: "PRD-007 pilot, crawled but not indexed. See docs/specs/021-kitchen-guides/2026-12-19.md"
+    }
+  }])
+);
 
 const DEFAULT_ELIGIBILITY: Record<Locale, RecipeIndexEligibility> = {
   "zh-TW": {

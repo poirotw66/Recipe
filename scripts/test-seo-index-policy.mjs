@@ -75,7 +75,21 @@ assert.ok(scenarioLocations.some((url) => url.includes("/en/scenarios/")));
 
 const zhCount = readdirSync(join(root, "src/content/recipes")).filter((name) => name.endsWith(".md")).length;
 const enCount = readdirSync(join(root, "src/content/recipes-en")).filter((name) => name.endsWith(".md")).length;
-const zhLocations = primaryLocations(xml("sitemap-other-zh-recipes.xml"));
+const core = primaryLocations(xml("sitemap-core-recipes.xml"));
+const expectedCore = JSON.parse(read("src/data/kitchen-guides.json"))
+  .find(guide => guide.path === "/guides/stir-fry-moisture/").recipes;
+assert.deepEqual(core.map(url=>new URL(url).pathname).sort(),expectedCore.map(s=>"/recipes/"+s+"/").sort());
+const home = xml("index.html");
+for (const url of core) {
+  const path = new URL(url).pathname;
+  assert.ok(home.includes('href="'+path+'"'), "Missing homepage link " + path);
+  const page = xml(path.slice(1)+"index.html");
+  assert.ok(page.includes('rel="canonical" href="'+url+'"'));
+  assert.doesNotMatch(page, /<meta[^>]+name="robots"[^>]+noindex/i);
+  for (const lang of ["zh-TW","en","ja","ko"]) assert.ok(page.includes('hreflang="'+lang+'"'));
+}
+const zhLocations = [...core,...primaryLocations(xml("sitemap-other-zh-recipes.xml"))];
+assert.equal(new Set(zhLocations).size,zhLocations.length);
 const enLocations = primaryLocations(xml("sitemap-en-recipes.xml"));
 const pilotLocations = primaryLocations(xml("sitemap-ja-ko-pilot.xml"));
 assert.equal(zhLocations.length, zhCount);

@@ -25,6 +25,8 @@ async function locations(path) {
 }
 const maps = await locations("/sitemap-index.xml");
 const groups = await Promise.all(maps.map(locations));
+const core = groups[maps.indexOf("/sitemap-core-recipes.xml")];
+assert.deepEqual(core?.slice().sort(),pilot.recipes.map(s=>"/recipes/"+s+"/").sort());
 const urls = new Set(groups.flat());
 assert.equal(urls.size, groups.flat().length);
 const states = ["/tools/fridge-recipe/?ingredients=egg", "/weekly-menu/?recipe=" + pilot.recipes[0]];
@@ -32,6 +34,7 @@ const paths = [...priority, "/about/", "/editorial/", "/weekly-menu/", "/tools/f
 const checks = await Promise.all(paths.map(async path => {
   const { body, robots } = await get(path);
   const clean = path.split("?")[0];
+  if (path === "/") for (const target of core) assert.ok(body.includes('href="'+target+'"'), target);
   assert.ok(body.includes('rel="canonical" href="' + origin + clean + '"'), path);
   assert.ok(urls.has(clean), clean);
   const excluded = /noindex/i.test(robots) || /<meta[^>]+name="robots"[^>]+noindex/i.test(body);
