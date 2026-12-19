@@ -1,39 +1,23 @@
 {
   "slug": "dh-ginseng-chicken-clay-pot",
-  "reviewed_at": "2026-09-29",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 0.8,
-  "locales": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+  "confidence_score": 0.9,
+  "coverage": [
+    "zh-TW"
   ],
-  "repair_summary": "Specified small chicken weight, soaking/boiling/simmering budget and temperature checks for bird and stuffing; replaced incorrect frying and cooling advice.",
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "Recipe text has been corrected and cross-locale structure checked, but cooking time, yield, texture and retained cover-image consistency still need practical verification. No kitchen trial is claimed.",
-      "suggested_fix": "Run and record a kitchen trial with the listed ingredients and equipment, check the existing image against the resulting dish, and review all translations before changing index eligibility.",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。雞肉熟透時米心也軟了嗎？",
+      "suggested_fix": "秤糯米泡前、瀝乾後與實際填入重量，分別量雞胸、腿內側和米心溫度。全熟後拍剖開的米粒，記額外續煮時間。",
       "source": "agent"
     }
   ],
-  "mechanical_review": {
-    "issues": [
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"小全雞（去內臟，800～1,000 克）\" not found in steps text (heuristic)."
-      },
-      {
-        "type": "Ingredient_Mismatch",
-        "code": "unused_ingredient",
-        "severity": "Warning",
-        "description": "Listed item \"新鮮人蔘\" not found in steps text (heuristic)."
-      }
-    ],
-    "disposition": "Reviewed against the complete ingredient list and steps. Qualified names (small whole chicken, ready-to-eat products), shortened ingredient names, and black-pepper/salt aliases account for these string-matching warnings; no missing required ingredient was identified in this parent review."
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
   }
 }

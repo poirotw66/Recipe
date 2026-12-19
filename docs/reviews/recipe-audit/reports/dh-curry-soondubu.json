@@ -1,21 +1,23 @@
 {
   "slug": "dh-curry-soondubu",
-  "reviewed_at": "2026-09-29",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 0.88,
+  "confidence_score": 0.9,
   "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "The revised recipe has not been independently cooked. Timing and final texture remain editorial estimates, and the cross-locale wording has not been validated in a home kitchen. Scenario labels now match the canonical taxonomy in all four locales. Unsupported restaurant-style or venue-equivalence wording was removed; no restaurant recipe source is claimed.",
-      "suggested_fix": "Cook this exact four-locale recipe in a home kitchen and update time or texture guidance only when observed results support the change.",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。咖哩粉會在鍋底結團嗎？",
+      "suggested_fix": "拍加肉前洋蔥上的咖哩粉，記拌炒秒數。豬肉靜置完用湯匙刮過鍋底，記有無粉團或焦痕。",
       "source": "agent"
     }
-  ]
+  ],
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
+  }
 }

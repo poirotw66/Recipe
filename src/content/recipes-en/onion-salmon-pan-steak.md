@@ -55,7 +55,7 @@ steps:
 - Add a little more oil to the same pan; cook onion and garlic over medium 2 minutes until translucent and fragrant.
 - Add broccoli; stir-fry over high heat 2 minutes until bright green with stems slightly tender but still crisp.
 - Return salmon; drizzle 1 tsp soy sauce along the pan edge; reduce over medium 1 minute, spooning sauce over the fish.
-- Taste and serve—the center should be opaque and flake easily with a fork.
+- Insert a thermometer from the side into the thickest part of the salmon. If the center is below 63°C, keep cooking and check again before serving.
 tips:
 - Let the first side set before flipping to avoid torn skin.
 
@@ -74,7 +74,7 @@ relatedIngredients:
 - 青花菜
 featured: false
 publishedAt: '2026-06-18'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-19"
 customAdditions:
 - Scallions
 - Minced garlic

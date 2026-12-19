@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-19",
   "recipe_count": 289,
   "pass": 289,
   "warning": 0,
@@ -1702,7 +1702,7 @@
       "prepTime": 5,
       "cookTime": 6,
       "totalTime": 11,
-      "ingredient_count": 3,
+      "ingredient_count": 2,
       "seasoning_count": 3,
       "step_count": 5,
       "status": "Pass",

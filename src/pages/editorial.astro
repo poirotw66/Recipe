@@ -3,6 +3,12 @@ import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
 import { contactEmail } from "../lib/site";
 import { getCollection } from "astro:content";
 import trials from "../data/kitchen-trials.json";
+const groups = Object.groupBy(Object.entries(trials), ([slug]) => {
+  if (slug.startsWith("dh-")) return slug.includes("fried-chicken") ? "韓式炸雞" : "韓式豆腐煲與人蔘雞";
+  if (slug.startsWith("sf-")) return "早午餐";
+  if (slug.startsWith("pesto-") || slug.includes("salmon")) return "義大利麵與鮭魚";
+  return "家常菜與湯飯";
+});
 const titles = new Map((await getCollection("recipes")).map(r => [r.slug, r.data.title]));
 ---
 
@@ -34,11 +40,14 @@ const titles = new Map((await getCollection("recipes")).map(r => [r.slug, r.data
   </section>
   <section id="trials" style="scroll-margin-top: 7rem">
     <h2>小廚房試做計畫</h2>
-    <p>第一期從炒菜出水、豆腐翻面、蛋花形狀和炒飯結塊開始。以下料理都還在等實際試做。點菜名可查看觀察方法，邊煮邊記下結果並下載留存。</p>
-    <ol class="article-list">
-      {Object.entries(trials).map(([slug, [question]]) =>
+    <p>先選一道菜，備好秤、計時器和量匙。依題目拍一張過程照，再拍一張成品照。以下料理都還在等實際試做。點菜名可查看觀察方法，邊煮邊記下結果並下載留存。</p>
+    {Object.entries(groups).map(([title, rows]) => <details>
+      <summary>{title}（{rows!.length} 道）</summary>
+      <ol class="article-list">
+      {rows!.map(([slug, [question]]) =>
         <li><a href={`/recipes/${slug}/#trial`}>{titles.get(slug)}</a>　{question}</li>)}
-    </ol>
+      </ol>
+    </details>)}
     <p>想分享結果，可將紀錄與照片寄至 <a href={`mailto:${contactEmail}`}>{contactEmail}</a>。請先移除個人資訊。編輯核對內容並取得刊登同意後，才會以讀者試做的名義分享。</p>
   </section>
   <section id="corrections">

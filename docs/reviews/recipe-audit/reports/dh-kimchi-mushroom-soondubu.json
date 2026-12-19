@@ -1,21 +1,23 @@
 {
   "slug": "dh-kimchi-mushroom-soondubu",
-  "reviewed_at": "2026-09-29",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 0.88,
+  "confidence_score": 0.9,
   "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "The revised four-locale recipe has not been independently cooked. Timing and final texture remain estimates pending home-kitchen verification. Scenario labels now match the canonical taxonomy in all four locales. Unsupported protein, fat, and carbohydrate estimates were removed; nutrition is not presented as calculated.",
-      "suggested_fix": "Cook this exact recipe in a home kitchen and revise timing or texture guidance only when measured results support the change.",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。多厚的菇片能和泡菜梗一起煮軟？",
+      "suggested_fix": "量菇片厚度，記蓋鍋時間。拍夾彎菇片的一刻，記同時夾起的菜梗偏硬、脆或軟。",
       "source": "agent"
     }
-  ]
+  ],
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
+  }
 }

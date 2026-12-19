@@ -19,7 +19,8 @@ const read = path => readFileSync(path,"utf8");
 const trials = JSON.parse(read("src/data/kitchen-trials.json"));
 const catalog = JSON.parse(read("dist/recipe-library.json"));
 const editorial = read("dist/editorial/index.html");
-assert.ok(Object.keys(trials).length >= 10);
+assert.ok(Object.keys(trials).length >= 36);
+assert.equal(new Set(Object.values(trials).map(([q]) => q)).size, Object.keys(trials).length);
 assert.ok(read("dist/index.html").includes('id="suggested-meals"'));
 assert.ok(!read("dist/en/index.html").includes('id="suggested-meals"'));
 for (const [slug,[question,method]] of Object.entries(trials)) {
@@ -28,6 +29,7 @@ for (const [slug,[question,method]] of Object.entries(trials)) {
   assert.ok(page.includes(question) && page.includes(method) && page.includes('data-trial="'+slug+'"'));
   assert.ok(page.includes("待試做") && page.includes("尚無本站試做紀錄"));
   assert.ok(page.includes("原始照片檔名") && page.includes("步驟 1 耗時"));
+  assert.ok(page.includes("本次量測數據與單位") && page.includes("過程照拍攝步驟與畫面重點"));
 }
 let coverage = 0;
 for (const meal of catalog) {

@@ -1,21 +1,23 @@
 {
   "slug": "dh-fish-soondubu",
-  "reviewed_at": "2026-09-29",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 0.88,
+  "confidence_score": 0.9,
   "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "The revised recipe has not been independently cooked. Timing and final texture remain editorial estimates, and the cross-locale wording has not been validated in a home kitchen. Scenario labels now match the canonical taxonomy in all four locales. Unsupported restaurant-style or venue-equivalence wording was removed; no restaurant recipe source is claimed.",
-      "suggested_fix": "Cook this exact four-locale recipe in a home kitchen and update time or texture guidance only when observed results support the change.",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。鯛魚煎多久能完整翻面？",
+      "suggested_fix": "量最厚魚塊的厚度，記第一次翻面的秒數，拍魚塊邊緣和鍋底。再記中心達 63°C 的時間與破碎塊數。",
       "source": "agent"
     }
-  ]
+  ],
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
+  }
 }

@@ -1,3 +1,5 @@
+import yaml from "js-yaml";
+import { trialFields } from "../src/lib/trial-fields.js";
 import { readFileSync, statSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { unzipSync, strFromU8 } from "fflate";
@@ -14,7 +16,7 @@ export async function review(zip) {
     return true;
   }});
   assert.equal(Object.keys(files).length,4);
-  const {slug,date,version,hashes,review,publicationConsent}=JSON.parse(strFromU8(files["review.json"]));
+  const {format,entries,slug,date,version,hashes,review,publicationConsent}=JSON.parse(strFromU8(files["review.json"]));
   assert.equal(review,"pending");
   assert.equal(publicationConsent,false);
   assert(Object.hasOwn(trials,slug));
@@ -22,6 +24,20 @@ export async function review(zip) {
   for(const value of [date,version]) assert(/^\d{4}-\d\d-\d\d$/.test(value) && value<=today && new Date(value).toISOString().slice(0,10)===value);
   const notes=strFromU8(files["notes.txt"]);
   assert(notes.includes("/recipes/"+slug+"/") && notes.includes(trials[slug][0]) && notes.includes("試做日期　"+date) && notes.includes("食譜版本 "+version));
+  if (format !== undefined) {
+    assert.equal(format, 2);
+    const source = readFileSync(new URL("../src/content/recipes/" + slug + ".md", import.meta.url), "utf8");
+    const recipe = yaml.load(source.split("---")[1]);
+    assert.equal(new Date(recipe.updatedAt).toISOString().slice(0,10), version, "食譜已更新，請人工比對試做版本");
+    const fields = trialFields(recipe);
+    assert.deepEqual(entries.map(([name]) => name), fields, "欄位與目前食譜不符，請人工比對版本");
+    assert.equal(entries[0][1], date);
+    for (const [name, value] of entries) {
+      assert(typeof value === "string" && value.trim(), "缺少紀錄 " + name);
+    }
+    const normalize = text => text.replaceAll("\r\n", "\n");
+    assert(normalize(notes).endsWith(normalize(entries.map(row => row.join("　")).join("\n"))), "文字紀錄與量測欄位不符");
+  }
   for(const name of ["鍋具、內徑與火力","實際份數與成品重量","備料時間","步驟 1 耗時與變動","總耗時（含等待）","觀察結果、口感與遇到的問題","這次如何調整、下次想改什麼"]){
     assert(notes.split(/\r?\n/).some(line=>line.startsWith(name+"　") && line.slice(name.length).trim()),"缺少紀錄 "+name);
   }

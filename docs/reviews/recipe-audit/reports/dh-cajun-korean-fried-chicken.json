@@ -1,21 +1,23 @@
 {
   "slug": "dh-cajun-korean-fried-chicken",
-  "reviewed_at": "2026-09-29",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 0.88,
+  "confidence_score": 0.9,
   "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "The revised recipe text has not been independently cooked. The listed timing and final texture remain estimates pending home-kitchen verification.",
-      "suggested_fix": "Cook this exact four-locale version in a home kitchen and update time or texture guidance only when measured results support the change.",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。肯瓊醬裹好後能保持酥脆多久？",
+      "suggested_fix": "記錄複炸前油溫和起鍋秒數，拍剛裹醬的粉殼。分兩塊在裝盤時和 5 分鐘後試吃，比較底面脆度。",
       "source": "agent"
     }
-  ]
+  ],
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
+  }
 }

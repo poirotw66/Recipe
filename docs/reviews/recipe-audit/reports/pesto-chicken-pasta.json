@@ -1,17 +1,23 @@
 {
   "slug": "pesto-chicken-pasta",
-  "title": "青蔥蒜香雞胸義大利麵",
-  "reviewed_at": "2026-09-30",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 92,
+  "confidence_score": 0.9,
+  "coverage": [
+    "zh-TW"
+  ],
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "雞肉條煎熟後直接回鍋與青蔥蒜醬快拌，肉類靜置切片建議不適用；保留低火快拌提示和現成青醬替換問答。 四語共用的靜置提示及「避免主食材變乾」問答已刪除；其餘本菜專屬內容保留。未經廚房試作，試作雞肉條的煎製時間與青醬、煮麵水拌合後的濃度仍待確認。",
-      "suggested_fix": "試作雞肉條的煎製時間與青醬、煮麵水拌合後的濃度後再按實際結果調整時間與說明；試作完成前維持 Warning。",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。手切蔥醬能均勻附在麵上嗎？",
+      "suggested_fix": "拍蔥末切好時的粗細，記切碎時間與麵水匙數。捲起一束麵觀察蔥末分布，記碗底有沒有結團。",
       "source": "agent"
     }
   ],
-  "repair_summary": "雞肉條煎熟後直接回鍋與青蔥蒜醬快拌，肉類靜置切片建議不適用；保留低火快拌提示和現成青醬替換問答。 已在繁中、英文、日文與韓文同步移除不適用的共用提示及問答，保留本篇特有資訊。試作雞肉條的煎製時間與青醬、煮麵水拌合後的濃度仍待廚房試作確認，未宣稱已試作。"
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
+  }
 }

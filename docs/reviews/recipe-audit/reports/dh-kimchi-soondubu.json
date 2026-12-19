@@ -1,21 +1,23 @@
 {
   "slug": "dh-kimchi-soondubu",
-  "reviewed_at": "2026-09-29",
+  "reviewed_at": "2026-12-19",
   "status": "Warning",
-  "confidence_score": 0.88,
+  "confidence_score": 0.9,
   "coverage": [
-    "zh-TW",
-    "en",
-    "ja",
-    "ko"
+    "zh-TW"
   ],
   "issues": [
     {
       "type": "Logic_Error",
       "severity": "Warning",
-      "description": "This revised four-locale recipe has not been independently cooked. Its stated timing and final texture remain estimates pending home-kitchen verification.",
-      "suggested_fix": "Cook the exact recipe in a home kitchen and revise timing or texture guidance only when measured results support the change.",
+      "description": "步驟經文字審查，火候和時間仍待真人確認。泡菜入鍋後豬肉還能保持嫩度嗎？",
+      "suggested_fix": "拍加泡菜前攤開的肉片，記厚度、入湯到中心達 63°C 的分鐘數和靜置時間，分碗後記肉片口感。",
       "source": "agent"
     }
-  ]
+  ],
+  "previous_review": {
+    "date": "2026-12-19",
+    "status": "Warning",
+    "revision": "dff1f32d"
+  }
 }

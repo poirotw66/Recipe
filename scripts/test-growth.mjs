@@ -6,6 +6,8 @@ import {strToU8,zipSync} from "fflate";
 import {createHash} from "node:crypto";
 import {metrics,searchReport} from "./growth.mjs";
 import {review} from "./review-trial.mjs";
+import yaml from "js-yaml";
+import {trialFields} from "../src/lib/trial-fields.js";
 
 const dates={site:"https://recipe.bloss0m.com/",start:"2026-12-01",end:"2026-12-07"};
 assert.equal(metrics(dates).ads,null);
@@ -36,6 +38,17 @@ const notes=["/recipes/"+slug+"/","厚梗需要另外加水嗎？","試做日期
 const pack=(info,lines=notes)=>zipSync({"review.json":strToU8(JSON.stringify(info)),"notes.txt":strToU8(lines.join("\n")),
   "process.jpeg":new Uint8Array(images[0]),"finished.png":new Uint8Array(images[1])},{level:0});
 assert.equal((await review(pack(data))).publicationConsent,false);
+const recipe = yaml.load(readFileSync("src/content/recipes/" + slug + ".md","utf8").split("---")[1]);
+const entries = trialFields(recipe).map((name,i) => [name, i ? "test" : data.date]);
+const structured = {...data,format:2,entries,version:new Date(recipe.updatedAt).toISOString().slice(0,10)};
+const record = [...notes.slice(0,2),"食譜版本 "+structured.version,...entries.map(row => row.join("　"))];
+await assert.rejects(review(pack({...structured,version:"2020-01-01"},record.map(line =>
+  line.startsWith("食譜版本 ") ? "食譜版本 2020-01-01" : line))),/試做版本/);
+assert.equal((await review(pack(structured,record))).publicationConsent,false);
+await assert.rejects(review(pack(structured,record.slice(0,-1))),/文字紀錄/);
+await assert.rejects(review(pack({...structured,entries:entries.slice(1)},record)),/欄位/);
+await assert.rejects(review(pack({...structured,entries:entries.map(([key,v]) =>
+  [key,key==="本次量測數據與單位" ? "" : v])},record)),/缺少紀錄/);
 await assert.rejects(review(pack({...data,hashes:[hashes[0],hashes[0]]})));
 await assert.rejects(review(pack({...data,hashes:hashes.slice().reverse()})));
 await assert.rejects(review(pack(data,notes.slice(0,-1))));

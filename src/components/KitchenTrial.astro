@@ -4,7 +4,13 @@ import type { CollectionEntry } from "astro:content";
 interface Props { recipe: CollectionEntry<"recipes"> }
 const {recipe: {slug, data}} = Astro.props;
 const [question, observation] = trials[slug as keyof typeof trials];
-const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成品重量", ...[...data.ingredients,...data.seasonings].map(i => i.name + "實際用量"), "備料時間", ...data.steps.map((_,i) => "步驟 " + (i+1) + " 耗時與變動"), "總耗時（含等待）", "觀察結果、口感與遇到的問題", "這次如何調整、下次想改什麼", "過程與成品原始照片檔名"];
+import { trialFields } from "../lib/trial-fields.js";
+const fields = trialFields(data);
+const hints = [
+  "", "例如鍋底直徑、瓦斯爐火力", "記下份數和扣掉容器的淨重",
+  ...[...data.ingredients,...data.seasonings].map(item => "原配方 " + item.amount + (item.unit || "")),
+  "", ...data.steps, "", observation, "寫下步驟編號，說明照片中要觀察的地方"
+];
 ---
 <section class="article trial" id="trial">
   <p class="eyebrow">小廚房試做計畫 · 待試做</p>
@@ -12,10 +18,11 @@ const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成�
   <p>{observation}</p>
   <details>
     <summary>填寫我的試做紀錄</summary>
-    <p>離開前請下載紀錄。本頁可將照片和紀錄一起存成 ZIP，不會自動上傳。原照可能包含位置資訊，請勿直接公開。</p>
+    <p>請填實際數值和單位，未量測的項目註明原因。離開前請下載紀錄。本頁可將照片和紀錄一起存成 ZIP，不會自動上傳。原照可能包含位置資訊，請勿直接公開。</p>
     <div data-trial={slug} data-title={data.title} data-version={data.updatedAt.toISOString().slice(0,10)}>
-      {fields.map((field,i) => <label>{field}
-        {i >= fields.length-3 ? <textarea rows="3" autocomplete="off"></textarea> :
+      {fields.map((field,i) => <label data-label={field}>{field}
+        {hints[i] && <small>{hints[i]}</small>}
+        {i >= fields.length-5 ? <textarea rows="3" autocomplete="off"></textarea> :
         <input type={i===0?"date":"text"} autocomplete="off" />}
       </label>)}
       <button class="button note" type="button">下載紀錄（文字檔）</button>
@@ -40,9 +47,10 @@ const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成�
     const [text,pack] = sheet.querySelectorAll("button");
     const status = sheet.querySelector<HTMLElement>("[role=status]")!;
     const trial = sheet.closest("section")!;
+    const entries = () => fields.map(field => [field.closest("label")!.dataset.label!, field.value.trim()]);
     const notes = () => [sheet.dataset.title, location.pathname, "食譜版本 " + sheet.dataset.version,
       trial.querySelector("h2")!.textContent, trial.querySelector("h2 + p")!.textContent,
-      ...fields.map(field => field.closest("label")!.textContent!.trim()+"　"+field.value.trim())].join("\r\n");
+      ...entries().map(([name, value]) => name+"　"+value)].join("\r\n");
     const save = (file:Blob, ext:string) => {
       const a = document.createElement("a");
       a.href = URL.createObjectURL(file);
@@ -63,7 +71,7 @@ const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成�
     pack.onclick = async () => {
       const photos = files.map(f=>f.files?.[0]);
       const missing = fields.slice(0,-1).find(f=>!f.value.trim() || !f.validity.valid);
-      if (missing) { status.textContent="請先填妥「"+missing.closest("label")!.textContent!.trim()+"」。"; missing.focus(); return; }
+      if (missing) { status.textContent="請先填妥「"+missing.closest("label")!.dataset.label+"」。"; missing.focus(); return; }
       if (photos.some(f=>!f || !/^image\/(jpeg|webp|png)$/.test(f.type) || !f.size || f.size>12*1024*1024)) {
         status.textContent="請確認兩張原照的格式和大小。"; return;
       }
@@ -84,7 +92,7 @@ const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成�
         if (hashes[0]===hashes[1]) { status.textContent="兩張照片完全相同，請分別選擇過程與成品。"; return; }
         contents["notes.txt"]=strToU8("\uFEFF"+notes());
         contents["review.json"]=strToU8(JSON.stringify({slug:sheet.dataset.trial,date:fields[0].value,version:sheet.dataset.version,
-          hashes,review:"pending",publicationConsent:false},null,2));
+          format:2, entries:entries(), hashes,review:"pending",publicationConsent:false},null,2));
         save(new Blob([new Uint8Array(zipSync(contents,{level:0}))],{type:"application/zip"}),".zip");
         status.textContent="已建立待核對檔案，請保留原檔。";
         trackRecipe("trial_pack");
@@ -98,6 +106,7 @@ const fields = ["試做日期", "鍋具、內徑與火力", "實際份數與成�
   .trial h2 { font-size: 1.35rem; margin: .4rem 0; }
   .trial summary, .trial a { color: var(--scallion-deep); font-weight: 600; cursor: pointer; display: block; padding-block: .7rem; }
   .trial summary { display: list-item; }
+  .trial small { display:block; line-height:1.6; margin-bottom:.35rem; color:var(--scallion-deep); }
   .trial label { display: block; margin: .8rem 0; }
   .trial input, .trial textarea { display:block; width:100%; min-height:44px; padding:.5rem; font:inherit; font-size:1rem; border-radius:8px; border:1px solid #b89d7c; background:white; }
 </style>
