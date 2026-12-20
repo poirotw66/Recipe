@@ -4,6 +4,7 @@ import { absolutePageUrl, absoluteUrl } from "./seo";
 export type SitemapEntry = {
   path: string;
   lastmod?: string;
+  image?: string;
   alternates?: Array<{ locale: Locale; path: string }>;
 };
 
@@ -26,14 +27,18 @@ const renderAlternateLinks = (entry: SitemapEntry): string => {
 };
 
 export const renderUrlSet = (entries: SitemapEntry[]): string => {
+  const imageNs = entries.some(entry => entry.image) ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : "";
+  const imageTag = (entry: SitemapEntry) => entry.image
+    ? `<image:image><image:loc>${absoluteUrl(entry.image).replaceAll("&", "&amp;")}</image:loc></image:image>`
+    : "";
   const hasAlternates = entries.some((entry) => (entry.alternates?.length ?? 0) > 0);
   const xhtmlNs = hasAlternates ? ` xmlns:xhtml="http://www.w3.org/1999/xhtml"` : "";
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${xhtmlNs}>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${xhtmlNs}${imageNs}>
 ${entries
   .map(
     (entry) =>
-      `  <url><loc>${absolutePageUrl(entry.path)}</loc>${entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ""}${renderAlternateLinks(entry)}</url>`
+      `  <url><loc>${absolutePageUrl(entry.path)}</loc>${entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ""}${renderAlternateLinks(entry)}${imageTag(entry)}</url>`
   )
   .join("\n")}
 </urlset>`;

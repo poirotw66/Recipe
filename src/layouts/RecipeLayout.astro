@@ -28,12 +28,12 @@ const eligibleAlternateLocales = indexableRecipeLocales(
   title={recipe.data.searchTitle ?? recipe.data.title}
   description={description}
   canonicalPath={canonicalPath}
-  ogImage={recipe.data.coverImage}
+  ogImage={`/recipe-images/${recipe.slug}-wide.jpg`}
   type="article"
   locale={locale}
   alternatePath={`/recipes/${recipe.slug}`}
   alternateLocales={eligibleAlternateLocales}
-  robots={eligibility.indexable ? undefined : "noindex, follow"}
+  robots={eligibility.indexable ? "max-image-preview:large" : "noindex, follow"}
 >
   <slot name="structured-data" />
   <slot />

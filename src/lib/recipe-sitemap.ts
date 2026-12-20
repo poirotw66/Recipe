@@ -67,6 +67,7 @@ export async function buildRecipeSitemapEntries(
 
     return [{
       path: localePath(locale, `/recipes/${recipe.slug}`),
+      image: recipe.data.coverImage,
       lastmod: recipe.data.updatedAt.toISOString().slice(0, 10),
       alternates
     }];

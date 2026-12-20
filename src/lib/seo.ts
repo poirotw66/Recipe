@@ -79,7 +79,9 @@ export const buildRecipeJsonLd = (recipe: LocalizedRecipeEntry, locale: Locale =
   name: recipe.data.title,
   description: recipe.data.description,
   url: recipePageUrl,
-  image: [coverImageUrl],
+  image: [coverImageUrl, ...["square.webp", "classic.webp", "wide.jpg"].map(suffix =>
+    absoluteUrl(`/recipe-images/${recipe.slug}-${suffix}`)
+  )],
   mainEntityOfPage: recipePageUrl,
   author: {
     "@type": "Organization",

@@ -1,9 +1,9 @@
 type Action = "recipe_save" | "recipe_unsave" | "library_open" | "suggestions_view" |
   "suggestion_click" | "suggestions_more" | "suggestions_filter" | "cook_open" | "cook_complete" |
   "timer_start" | "menu_generate" | "shopping_copy" | "trial_open" | "trial_download" |
-  "trial_pack" | "social_card_download" | "social_caption_copy";
+  "trial_pack" | "social_card_download" | "social_caption_copy" | "social_share_open";
 
-type Fields = { recipe_slug?: string; placement?: string; card_format?: string; quick_only?: number };
+type Fields = { recipe_slug?: string; placement?: string; card_format?: string; share_platform?: string; quick_only?: number };
 
 export function track(action: Action, fields: Fields = {}) {
   const win = window as Window & { bloomTrack?: (action: Action, fields: Fields) => void };

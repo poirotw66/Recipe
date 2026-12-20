@@ -5,12 +5,21 @@ const {recipe:{slug,data}} = Astro.props;
 const ingredients = data.ingredients.slice(0,3).map(i=>i.name).join("、");
 const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
 ---
-<details class="social-sheet" data-slug={slug} data-title={data.title} data-photo={data.coverImage}
+<details class="social-sheet" data-description={data.description} data-url={url} data-slug={slug} data-title={data.title} data-photo={data.coverImage}
   data-meta={data.totalTime+" 分鐘　／　"+ data.servings+" 人份　／　"+data.equipment[0]} data-food={ingredients}>
   <summary>製作食譜分享圖卡</summary>
   <div>
     <canvas aria-label={data.title+"分享圖卡預覽"} width="1080" height="1350"></canvas>
     <section>
+      <label>分享到
+        <select data-platform>
+          <option value="social">通用連結</option>
+          <option value="pinterest">Pinterest</option>
+          <option value="instagram">Instagram</option>
+          <option value="threads">Threads</option>
+          <option value="line">LINE</option>
+        </select>
+      </label>
       <label>圖卡尺寸
         <select>
           <option value="1350">直式 4:5 · 1080 × 1350</option>
@@ -23,6 +32,8 @@ const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
         <textarea rows="6" readonly>{data.title+"\n"+data.description+"\n完整做法 "+url+"?utm_source=social&utm_medium=organic_social&utm_campaign=recipe_card"}</textarea>
       </label>
       <button class="button note" type="button">複製分享文字</button>
+      <p data-hint></p>
+      <a class="button" hidden target="_blank" rel="noopener noreferrer nofollow"></a>
       <p role="status"></p>
     </section>
   </div>
@@ -33,9 +44,12 @@ const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
   if (sheet) {
     const root = sheet;
     const canvas = root.querySelector("canvas")!;
-    const size = root.querySelector("select")!;
+    const [platform,size] = root.querySelectorAll("select");
+    const caption = root.querySelector("textarea")!;
+    const hint = root.querySelector("[data-hint]")!;
+    const open = root.querySelector("a")!;
     const [save,copy] = root.querySelectorAll("button");
-    const status = root.querySelector("p")!;
+    const status = root.querySelector('[role="status"]')!;
     const image = new Image();
     const {title,slug,photo,meta,food} = root.dataset;
     async function draw() {
@@ -69,9 +83,47 @@ const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
         status.textContent = "";
       } catch { status.textContent = "圖片暫時無法製作，仍可複製文字。"; }
     }
+    function choosePlatform() {
+      const source = platform.value;
+      const link = new URL(root.dataset.url!);
+      link.search = new URLSearchParams({
+        utm_source: source, utm_medium: "organic_social", utm_campaign: "recipe_card"
+      }).toString();
+      size.value = source === "pinterest" ? "1620" : source === "threads" || source === "line" ? "1080" : "1350";
+      const intro = source === "threads" ? "今天想用" + food + "煮什麼？" : "";
+      const tags = source === "instagram" ? "#今天煮什麼 #家常料理 #台灣食譜" : "";
+      caption.value = [intro, title, meta, root.dataset.description, "完整做法 " + link.href, tags].filter(Boolean).join("\n");
+      let target: URL | undefined;
+      hint.textContent = "";
+      if (source === "pinterest") {
+        target = new URL("https://www.pinterest.com/pin/create/button/");
+        target.searchParams.set("url", link.href);
+        target.searchParams.set("media", new URL(photo!, link).href);
+        target.searchParams.set("description", title + "｜" + meta + " · " + root.dataset.description);
+        hint.textContent = "直接收藏會使用食譜封面。想用直式圖卡，請先下載再上傳。";
+        open.textContent = "在 Pinterest 收藏";
+      } else if (source === "threads") {
+        target = new URL("https://www.threads.com/intent/post");
+        target.searchParams.set("text", caption.value);
+        open.textContent = "在 Threads 編輯貼文";
+      } else if (source === "line") {
+        target = new URL("https://social-plugins.line.me/lineit/share");
+        target.searchParams.set("url", link.href);
+        open.textContent = "用 LINE 分享連結";
+      } else if (source === "instagram") {
+        hint.textContent = "下載圖卡並複製文字，到 Instagram 發文。可將食譜網址放在限時動態的連結貼紙。";
+      }
+      open.hidden = !target;
+      if (target) open.href = target.href;
+      else open.removeAttribute("href");
+    }
+    choosePlatform();
+    platform.onchange = () => { choosePlatform(); draw(); };
+    open.onclick = () => trackRecipe("social_share_open", { share_platform: platform.value });
     root.ontoggle = draw;
     size.onchange = draw;
     save.onclick = () => {
+      const source = platform.value;
       const format = "1080x" + canvas.height;
       canvas.toBlob(blob => {
         if (!blob) { status.textContent = "下載失敗，請重試。"; return; }
@@ -80,7 +132,7 @@ const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
         a.href = URL.createObjectURL(blob);
         a.click();
         setTimeout(()=>URL.revokeObjectURL(a.href),30000);
-        trackRecipe("social_card_download", { card_format: format });
+        trackRecipe("social_card_download", { card_format: format, share_platform: source });
       });
     };
     copy.onclick = async () => {
@@ -88,7 +140,7 @@ const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
       try {
         await navigator.clipboard.writeText(text.value);
         status.textContent = "已複製分享文字和食譜連結。";
-        trackRecipe("social_caption_copy");
+        trackRecipe("social_caption_copy", { share_platform: platform.value });
       } catch { text.select(); status.textContent = "請手動複製選取的文字。"; }
     };
   }
@@ -98,6 +150,9 @@ const url = "https://recipe.bloss0m.com/recipes/" + slug + "/";
   summary { color: var(--scallion-deep); font-weight: 600; padding-block:.8rem; cursor:pointer; }
   .social-sheet>div { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; }
   canvas { width:100%; height:auto; align-self:start; border:1px solid var(--caramel-line); }
+  a[hidden], p:empty { display:none; }
+  label + label { margin-top:.65rem; }
+  [data-hint] { font-size:.92rem; margin:.5rem 0; }
   label,select,textarea { display:block; width:100%; }
   select,textarea { font:inherit; font-size:1rem; padding:.5rem; border-radius:.6rem; background:white; border:1px solid #b89d7c; }
   button { margin:.5rem 0; }

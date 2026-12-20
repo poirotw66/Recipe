@@ -19,7 +19,7 @@ const { recipes, locale } = Astro.props;
 const copy = dinnerPickerCopy[locale];
 const [chickenPlate, atlas] = await Promise.all([
   getImage({src:chicken, width:900, format:"webp", quality:88}),
-  getImage({src:ingredients, width:1000, format:"webp", quality:88})
+  getImage({src:ingredients, width:640, format:"webp", quality:74})
 ]);
 const dinnerSlugs = new Set(Object.keys(plates));
 // The weekly planner estimates per-person allowances from Chinese ingredient names.
@@ -46,7 +46,7 @@ const choices = [[10, 20], [0, 10], [20, 30]].flatMap(([min, max]) =>
   bySimplicity.filter((recipe) => recipe.data.totalTime > min && recipe.data.totalTime <= max)
 ).map((recipe) => ({
   ...plates[recipe.slug as keyof typeof plates],
-  plateImage: recipe.slug === "garlic-mushroom-chicken" ? chickenPlate.src : recipe.data.coverImage,
+  plateImage: recipe.slug === "garlic-mushroom-chicken" ? chickenPlate.src : `/recipe-images/${recipe.slug}-square.webp`,
   slug: recipe.slug,
   title: recipe.data.title,
   lines: headline(recipe.data.title),

@@ -147,13 +147,13 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
           <span><strong>少一樣食材，可以用什麼換？</strong><small>查替換比例、口感與火候</small></span>
         </a></li>
         <li><a href="/troubleshooting/">
-          <img src="/images/recipes/bento-stir-fried-cabbage.webp" alt="" width="72" height="64" loading="lazy" />
+          <img src="/thumbs/bento-stir-fried-cabbage.webp" alt="" width="72" height="64" loading="lazy" />
           <span><strong>料理失敗救援中心</strong><small>炒菜出水、魚皮黏鍋，現在怎麼救？</small></span>
         </a></li>
         {guideLinks.map(guide => (
           <li>
             <a href={guide.path}>
-              {guide.cover && <img src={guide.cover} alt="" width="72" height="64" loading="lazy" decoding="async" />}
+              {guide.cover && <img src={guide.cover.replace("/images/recipes/", "/thumbs/")} alt="" width="72" height="64" loading="lazy" decoding="async" />}
               <span>
                 <strong>{guide.title}</strong>
                 <small>搭配 {guide.recipes.length} 道食譜</small>
