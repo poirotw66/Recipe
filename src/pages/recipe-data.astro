@@ -1,0 +1,132 @@
+---
+import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
+import JsonLd from "../components/JsonLd.astro";
+import { absoluteUrl, buildBreadcrumbJsonLd } from "../lib/seo";
+import { median, recipeData } from "../lib/recipe-data";
+
+const rows = await recipeData();
+const count = (limit:number) => rows.filter(r=>r.minutes<=limit).length;
+const typical = median(rows.map(r=>r.minutes));
+const updated = rows.map(r=>r.updated).sort().at(-1)!;
+const title = "晚餐多留 5 分鐘，能多煮幾道菜？";
+const description = `從 ${rows.length} 道食譜看備料與烹調時間。15 分鐘內有 ${count(15)} 道，延長到 20 分鐘，多出 ${count(20)-count(15)} 道可選。按人份和鍋具找出今晚來得及煮的菜。`;
+const bands = [10,15,20,30];
+const categories = [...new Set(rows.map(r=>r.category))].map(name=>{
+  const group = rows.filter(r=>r.category===name);
+  return {name, n:group.length, minutes:median(group.map(r=>r.minutes)), quick:group.filter(r=>r.minutes<=20).length};
+}).filter(c=>c.n>=10).sort((a,b)=>a.minutes-b.minutes || b.n-a.n);
+const tools = ["平底鍋","小湯鍋","氣炸鍋","烤箱"];
+const amounts = [...new Set(rows.map(r=>r.servings))].sort((a,b)=>a-b);
+const path = "/recipe-data/";
+const names = new Map<string,number>();
+for (const r of rows) for(const item of r.ingredients) names.set(item,(names.get(item)??0)+1);
+const frequent = [...names].sort((a,b)=>b[1]-a[1] || a[0].localeCompare(b[0],"zh-TW")).slice(0,5);
+const dataset = {
+  "@context":"https://schema.org","@type":"Dataset", name:"Bloom Kitchen 繁中食譜時間、人份與用料",
+  description, url:absoluteUrl(path),dateModified:updated,inLanguage:"zh-TW",
+  creator:{"@type":"Organization",name:"Bloom Kitchen",url:absoluteUrl("/")},
+  distribution:{"@type":"DataDownload",contentUrl:absoluteUrl("/recipe-data.json"),encodingFormat:"application/json"}
+};
+---
+<StaticArticleLayout title={title} description={description} eyebrow="小廚房數據筆記 · 時間篇" canonicalPath={path} alternateLocales={["zh-TW"]}>
+  <JsonLd data={dataset}/>
+  <JsonLd data={buildBreadcrumbJsonLd([{name:"首頁",path:"/"},{name:title,path}])}/>
+  <section class="chart" aria-labelledby="budget">
+    <h2 id="budget">今天有多少時間？</h2>
+    <p>全站總時間中位數為 <strong>{typical} 分鐘</strong>。下圖累計各時限內能完成的食譜，包含備料。</p>
+    {bands.map(n=><div class="bar"><span>{n} 分鐘內</span><div><i style={{width:count(n)/rows.length*100+"%"}}></i></div><b>{count(n)} 道</b></div>)}
+    <p>只煮一人份時，多留這 5 分鐘，就能從 {rows.filter(r=>r.servings===1&&r.minutes<=15).length} 道增加到 {rows.filter(r=>r.servings===1&&r.minutes<=20).length} 道。下方選「只看多出的 5 分鐘」，可以直接看新增選擇。</p>
+  </section>
+  <section id="pick">
+    <h2>照今晚的條件選菜</h2>
+    <form hidden id="time-pick">
+      <label>總時間<select name="minutes">
+        {bands.map(n=><option selected={n===20} value={n}>{n} 分鐘內</option>)}
+        <option value="extra">只看多出的 5 分鐘</option><option value="all">不限時間</option>
+      </select></label>
+      <label>原配方<select name="people"><option value="">不限人份</option>{amounts.map(n=><option value={n}>{n} 人份</option>)}</select></label>
+      <label>用到的器具<select name="tool"><option value="">不限器具</option>{tools.map(t=><option>{t}</option>)}</select></label>
+    </form>
+    <p role="status" id="matches"></p>
+    <div id="choices">
+      {rows.filter(r=>r.minutes>15 && r.minutes<=20).slice(0,4).map(r=>
+        <a href={"/recipes/"+r.slug+"/"}><strong>{r.title}</strong> · {r.minutes} 分鐘</a>)}
+    </div>
+    <button hidden id="more" type="button">再看 6 道</button>
+    <p class="caption">每道食譜可能用到多種器具，選到平底鍋的料理也可能需要其他器具。</p>
+  </section>
+  <section>
+    <h2>哪一類菜最適合趕時間？</h2>
+    <p>在收錄至少 10 道的分類中，{categories[0].name}的中位數為 {categories[0].minutes} 分鐘。若要在 20 分鐘內上桌，最後一欄能幫你比較各類有幾道符合。</p>
+    <table><thead><tr><th>分類</th><th>道數</th><th>中位數</th><th>20 分內</th></tr></thead>
+      <tbody>{categories.map(c=><tr><th scope="row">{c.name}</th><td>{c.n}</td><td>{c.minutes} 分</td><td>{c.quick}</td></tr>)}</tbody>
+    </table>
+  </section>
+  <section>
+    <h2>冰箱常備什麼比較好搭？</h2>
+    <p>食材表裡最常出現的是{frequent.map(([name,n])=>name+"（"+n+" 道）").join("、")}。先從手邊已有的材料出發，看看能湊出哪些菜。</p>
+    <nav class="chip-row"><a href="/tools/fridge-recipe/">用冰箱食材找菜</a><a href="/tools/compare/">比較兩道菜</a><a href="/tools/cost/">按買價算成本</a></nav>
+  </section>
+  <section>
+    <h2>資料怎麼算？</h2>
+    <p>取本站 {rows.length} 篇繁中食譜，每道只計一次，最近一筆配方更新於 {updated}。時間來自配方估計，沒有真人計時。使用原配方的總分鐘數，不按人份倍增，也不把備料和加熱時間直接相加。{rows.filter(r=>r.minutes!==r.prep+r.cook).length} 道的總時間與兩者合計不同，例如冰淇淋還要等冷凍。</p>
+    <p>中位數取排序後居中的值，偶數筆取中間兩筆平均。食材按原名逐道去重，排除調味料欄，不合併同義詞。結果只反映本站選菜，不能推估全台飲食習慣。</p>
+    <a href="/recipe-data.json" download>下載 {rows.length} 道食譜的統計資料（JSON）</a>
+  </section>
+</StaticArticleLayout>
+<script>
+  import type { recipeData } from "../lib/recipe-data";
+  const form = document.querySelector<HTMLFormElement>("#time-pick")!;
+  const list = document.getElementById("choices")!;
+  const status = document.getElementById("matches")!;
+  const more = document.getElementById("more")!;
+  async function init(){
+    const response = await fetch("/recipe-data.json");
+    if(!response.ok) throw Error();
+    const rows: Awaited<ReturnType<typeof recipeData>> = await response.json();
+    let limit = 6;
+    function render(){
+      const data = new FormData(form);
+      const minutes = data.get("minutes"), people = data.get("people"), tool = String(data.get("tool"));
+      const matches = rows.filter(r=>(minutes==="all" || (minutes==="extra" ? r.minutes>15 && r.minutes<=20 : r.minutes<=Number(minutes))) &&
+        (!people || r.servings===Number(people)) && (!tool || r.equipment.includes(tool)));
+      list.replaceChildren(...matches.slice(0,limit).map(r=>{
+        const link = document.createElement("a");
+        link.href="/recipes/"+r.slug+"/";
+        const strong = document.createElement("strong");
+        strong.textContent=r.title;
+        const info = document.createElement("span");
+        info.textContent=r.servings+" 人份 · "+r.minutes+" 分鐘（備料 "+r.prep+" 分）";
+        link.append(strong,info);
+        return link;
+      }));
+      status.textContent=matches.length ? "符合 "+matches.length+" 道，顯示前 "+Math.min(limit,matches.length)+" 道，依總時間排序。" : "沒有符合的食譜，試試不限人份或器具。";
+      more.hidden=limit>=matches.length;
+    }
+    form.onchange=()=>{limit=6;render()};
+    more.onclick=()=>{limit+=6;render()};
+    form.hidden=false;
+    render();
+  }
+  init().catch(()=>{form.hidden=true;status.textContent="暫時無法篩選，先看看這幾道 16 到 20 分鐘的菜。"});
+</script>
+<style>
+  section {margin-block:2rem;line-height:1.8}
+  .chart,#pick{background:#fffaf0;border:1px solid var(--caramel-line);border-radius:1rem;padding:clamp(.85rem,3vw,1.6rem)}
+  .bar{display:grid;grid-template-columns:auto 1fr 4em;align-items:center;gap:.7rem;margin:.8rem 0;font-variant-numeric:tabular-nums}
+  .bar div{background:#ede4d4;border-radius:1em}
+  i{display:block;background:var(--scallion);height:.85rem;border-radius:1em}
+  .bar:nth-of-type(3) i{background:#b45231}
+  b,td{text-align:right}
+  form:not([hidden]){display:flex;flex-wrap:wrap;gap:.65rem}
+  label{flex:1 1 10rem;min-width:0}
+  select,button{display:block;width:100%;font:inherit;border:1px solid var(--caramel-line);border-radius:.6rem;padding:.55rem;background:white;color:var(--scallion-deep)}
+  button{cursor:pointer;margin-top:.8rem}
+  [hidden]{display:none}
+  #choices :global(a){display:flex;justify-content:space-between;gap:.3rem;flex-wrap:wrap;border-top:1px dashed var(--caramel-line);padding:.65rem 0;text-decoration:none;color:var(--scallion-deep)}
+  #choices :global(span){font-size:.92rem}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+  th,td{padding:.45rem .15rem;border-bottom:1px solid var(--caramel-line);text-align:right}
+  th:first-child{text-align:left}
+  @media(max-width:440px){table{font-size:.86rem}}
+</style>

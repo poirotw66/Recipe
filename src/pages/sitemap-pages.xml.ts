@@ -7,6 +7,7 @@ import topics from "../data/troubleshooting.json";
 import topicHubs from "../data/topic-hubs.json";
 
 const defaultPages = [
+  "/recipe-data/",
   "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path),
   "/",
   "/recipes/",

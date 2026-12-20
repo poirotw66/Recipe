@@ -24,7 +24,7 @@ const catalog=(await getCollection("recipes")).map(({slug,data:{title,totalTime,
    </label>
    <div id="meal-result"></div>
  </div>
- <nav class="chip-row"><a href="/guides/">料理知識庫</a><a href="/tools/substitutions/">查食材替換</a><a href="/recipes/">所有食譜</a></nav>
+ <nav class="chip-row"><a href="/guides/">料理知識庫</a><a href="/tools/substitutions/">查食材替換</a><a href="/recipes/">所有食譜</a><a href="/recipe-data/">按時間選菜</a></nav>
  <script type="application/json" id="kitchen-catalog" is:inline set:html={JSON.stringify(catalog).replaceAll("<","\\u003c")}></script>
 </StaticArticleLayout>
 <script>import "../scripts/kitchen-planner.js";</script>

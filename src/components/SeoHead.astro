@@ -52,6 +52,8 @@ const normalizedCanonicalPath = pageUrlPath(canonicalPath);
 const canonical = new URL(normalizedCanonicalPath, siteUrl).toString();
 const includesBrand = title.includes(brandName) || title.includes(brandTagline) || title.includes(brandDisplayName);
 const fullTitle = includesBrand ? title : `${title}｜${siteTitleSuffix}`;
+const bingCode = import.meta.env.PUBLIC_BING_VERIFICATION?.trim();
+const bingVerifiedFormat = bingCode && /^[a-f0-9]{32}$/i.test(bingCode);
 const ogImageUrl = new URL(ogImage, siteUrl).toString();
 const ogImageIsDefault = ogImage === defaultOgImagePath;
 const recipePreview = ogImage.startsWith("/recipe-images/") && ogImage.endsWith("-wide.jpg");
@@ -62,6 +64,7 @@ const hreflangBase = alternatePath ?? stripLocalePrefix(normalizedCanonicalPath)
 const alternates = alternateUrlsForPath(siteUrl, hreflangBase, alternateLocales);
 ---
 
+{normalizedCanonicalPath === "/" && bingVerifiedFormat && <meta name="msvalidate.01" content={bingCode} />}
 {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
 <title>{fullTitle}</title>
 <meta name="description" content={description} />

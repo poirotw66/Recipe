@@ -7,7 +7,7 @@ const root = process.cwd();
 const distDir = join(root, "dist");
 const lessons = JSON.parse(readFileSync(join(root, "src/data/cooking-lessons.json"), "utf8"));
 const zhOnlyPaths = new Set([
-  "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path),
+  "/recipe-data/", "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path),
   "/editorial/", "/tools/substitutions/", "/troubleshooting/",
   ...JSON.parse(readFileSync(join(root, "src/data/kitchen-guides.json"), "utf8")).map(guide => guide.path),
   ...JSON.parse(readFileSync(join(root, "src/data/troubleshooting.json"), "utf8")).map(topic => "/troubleshooting/"+topic.slug+"/")

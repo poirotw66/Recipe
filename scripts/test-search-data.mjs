@@ -1,0 +1,64 @@
+import assert from "node:assert/strict";
+import { readFileSync,readdirSync } from "node:fs";
+import { load } from "js-yaml";
+import { changes,digest,key,notify,pagePath,snapshot } from "./indexnow.mjs";
+
+const read = file => readFileSync(file,"utf8");
+const origin = "https://recipe.bloss0m.com";
+const url = origin+"/recipe-data/";
+const html = read("dist/recipe-data/index.html");
+assert.doesNotMatch(html,/\/(?:en|ja|ko)\/recipe-data\//);
+const rows = JSON.parse(read("dist/recipe-data.json"));
+const originals = readdirSync("src/content/recipes").filter(f=>f.endsWith(".md"));
+assert.equal(rows.length,originals.length);
+assert.equal(new Set(rows.map(r=>r.slug)).size,rows.length);
+for(const row of rows){
+  const source=load(read("src/content/recipes/"+row.slug+".md").split("---")[1]);
+  assert.deepEqual([row.title,row.minutes,row.prep,row.cook,row.servings,row.category],
+    [source.title,source.totalTime,source.prepTime,source.cookTime,source.servings,source.category]);
+  assert.deepEqual(row.equipment,[...new Set(source.equipment)]);
+  assert.deepEqual(row.ingredients,[...new Set(source.ingredients.map(i=>i.name.trim()))]);
+}
+const times=rows.map(r=>r.minutes).sort((a,b)=>a-b);
+const half=Math.floor(times.length/2);
+const median=times.length%2?times[half]:(times[half-1]+times[half])/2;
+assert(html.includes(">"+median+" 分鐘</strong>"));
+const n=t=>times.filter(v=>v<=t).length;
+assert(html.includes("多出 "+(n(20)-n(15))+" 道"));
+for(const minutes of [10,15,20,30]) assert(html.includes(">"+n(minutes)+" 道</b>"));
+const schema=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1]));
+assert.equal(schema.find(d=>d["@type"]==="Dataset").distribution.contentUrl,origin+"/recipe-data.json");
+for(const path of ["","guides/","tools/cost/","tools/compare/"]) assert(read("dist/"+path+"index.html").includes('href="/recipe-data/"'));
+assert(read("dist/robots.txt").includes("Sitemap: "+origin+"/sitemap-index.xml"));
+const bingProof = read("dist/BingSiteAuth.xml");
+assert.equal(bingProof,read("public/BingSiteAuth.xml"));
+assert.match(bingProof,/<users>\s*<user>[a-f0-9]{32}<\/user>\s*<\/users>/i);
+assert.equal(read("dist/"+key+".txt").trim(),key);
+const all=snapshot();
+assert(all[url]);
+assert.deepEqual(changes(all,all),[]);
+const removed=origin+"/removed/";
+const kept=origin+"/retired-pilot/";
+assert.deepEqual(changes({[url]:"old",[removed]:"a"},{[url]:"new"}),[url,removed]);
+for(const bad of ["https://example.com/","http://recipe.bloss0m.com/",url+"?query=1",url+"#private",url+"../",url+"%20/"]) assert.throws(()=>pagePath(bad));
+assert.throws(()=>digest(html.replace("<title>",'<meta name="robots" content="noindex"><title>'),url));
+let posted;
+const mock = async (path,opts) => {
+  if(path===origin+"/"+key+".txt") return new Response(key);
+  if(path===url) return new Response(html);
+  if(path===removed) return new Response(null,{status:410});
+  if(path===kept) return new Response("not deleted");
+  assert.equal(path,"https://www.bing.com/indexnow");
+  assert.equal(opts.method,"POST");
+  posted=JSON.parse(opts.body);
+  return new Response(null,{status:202});
+};
+assert.deepEqual(await notify([],{},mock),{sent:0});
+assert.deepEqual(await notify([url,removed,kept],all,mock),{sent:2,status:202});
+assert.deepEqual(posted.urlList,[url,removed]);
+assert.equal(posted.host,"recipe.bloss0m.com");
+assert.equal(posted.keyLocation,origin+"/"+key+".txt");
+await assert.rejects(notify([url],all,async()=>new Response("wrong key")),/key not live/);
+await assert.rejects(notify([url],{[url]:"old"},mock),/content mismatch/);
+await assert.rejects(notify([url],all,(p,o)=>o.method==="POST"?new Response(null,{status:429}):mock(p,o)),/429/);
+console.log("Verified recipe data and IndexNow", {pages:Object.keys(all).length,recipes:rows.length,median});
