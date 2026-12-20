@@ -4,9 +4,9 @@ title: 참깨 닭 덮밥
 description: 닭가슴을 간장과 참깨로 빠르게 볶아 밥 위에 올린 향긋하고 고단백 1인분.
 coverImage: /images/recipes/solo-sesame-chicken-rice.webp
 servings: 1
-prepTime: 10
+prepTime: 15
 cookTime: 12
-totalTime: 22
+totalTime: 27
 difficulty: 쉬움
 calories: 480
 protein: 42
@@ -73,11 +73,11 @@ storage: 냉장 1일. 재가열은 전자레인지에 젖은 키친타월을 덮
 faqs:
 - question: 닭다리살로 해도 되나요?
   answer: 가능합니다. 더 촉촉하지만 칼로리는 조금 높습니다.
-- question: "참깨가 타서 쓴맛이 나지 않게 언제 넣나요?"
-  answer: "소스를 졸인 뒤 불을 끄고 참깨를 섞으세요. 뜨거운 팬에서 계속 볶지 않습니다. "
+- question: 참깨가 타지 않게 하려면요?
+  answer: 익힌 닭고기에 소스가 묻으면 불을 끄세요. 밥에 올리기 직전에 참깨를 버무리세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ---
 
 참깨 닭 덮밥은 운동하는 사람도 부담 없이 즐기는 덮밥입니다.

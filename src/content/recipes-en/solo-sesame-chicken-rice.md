@@ -4,9 +4,9 @@ recipeId: solo-sesame-chicken-rice
 description: Chicken breast in soy and sesame over rice—fragrant, high-protein, one serving.
 coverImage: /images/recipes/solo-sesame-chicken-rice.webp
 servings: 1
-prepTime: 10
+prepTime: 15
 cookTime: 12
-totalTime: 22
+totalTime: 27
 difficulty: Easy
 calories: 480
 protein: 42
@@ -73,11 +73,11 @@ storage: Refrigerate 1 day; microwave covered with a damp paper towel about 1 mi
 faqs:
 - question: Can I use chicken thigh?
   answer: Yes—juicier, slightly higher calories.
-- question: "When should I add the sesame seeds so they do not turn bitter?"
-  answer: "Turn off the heat after reducing the sauce, then stir in the sesame seeds; do not keep frying them in the hot pan."
+- question: How do I keep the sesame seeds from burning?
+  answer: Turn off the heat after coating the cooked chicken with sauce. Toss with sesame seeds just before spooning over rice.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ---
 
 A gym-friendly rice bowl that still tastes like home cooking.

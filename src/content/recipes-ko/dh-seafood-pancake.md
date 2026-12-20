@@ -1,12 +1,12 @@
 ---
 title: 해물파전
 recipeId: dh-seafood-pancake
-description: 재료 분량과 불 조절 기준을 정리한 가정식 해물파전 레시피입니다. 재료 목록과 조리 순서가 맞도록 구성했습니다.
+description: "지름 26cm 팬에 오징어와 새우, 대파를 넣은 해물전을 얇게 두 장 부쳐요."
 coverImage: /images/recipes/dh-seafood-pancake.webp
 servings: 2
-prepTime: 15
-cookTime: 15
-totalTime: 30
+prepTime: 20
+cookTime: 20
+totalTime: 40
 difficulty: 어려움
 calories: 450
 protein: 21
@@ -20,7 +20,7 @@ equipment:
 - 믹싱 볼
 tags:
 - 전
-intro: 구하기 쉬운 재료와 가정용 조리도구로 만드는 2인분 해물파전 레시피입니다. 간은 입맛에 맞게 조절하세요.
+intro: "반죽을 10분간 쉬게 하는 동안 해물의 물기를 닦아 두면 가장자리가 바삭해져요."
 steps:
 - "파 1대를 썹니다. 별도 도마에서 오징어 150g을 손질해 깍둑썰기합니다. 새우 6마리는 껍질과 꼬리, 내장을 빼고 작게 썰어 물기를 닦고 냉장합니다."
 - "중력분 150g, 달걀 1개, 소금 1/4작은술, 찬물 120ml를 날가루 없이 섞고 10분 둡니다."
@@ -42,11 +42,13 @@ customAdditions:
 - 다진 파
 - 참깨
 faqs:
-- question: 재료를 미리 준비해도 되나요?
-  answer: 양념을 계량하고 재료를 썰어 둘 수 있습니다. 상하기 쉬운 재료는 바로 냉장하고 식감을 위해 먹기 직전에 조리하세요.
+- question: 가장자리만 먼저 익으면요?
+  answer: 불을 줄이고 중심이 71°C에 도달하고 새우가 불투명해지며 오징어도 완전히 익을 때까지 부치세요.
+- question: 왜 두 장으로 나누나요?
+  answer: 얇게 펴야 가장자리가 타기 전에 가운데까지 익어요. 해물도 골고루 나눠 주세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 오징어
   amount: '150'

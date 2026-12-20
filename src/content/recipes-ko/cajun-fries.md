@@ -4,9 +4,9 @@ title: 케이준 매콤 감자튀김
 description: 감자를 채 썰어 튀긴 뒤 케이준 향신료를 버무려 겉은 바삭하고 속은 부드러운 반찬·안주.
 coverImage: /images/recipes/cajun-fries.webp
 servings: 1
-prepTime: 12
+prepTime: 22
 cookTime: 18
-totalTime: 30
+totalTime: 40
 difficulty: 보통
 calories: 380
 protein: 5
@@ -27,8 +27,10 @@ tips:
 substitutions:
 - 고구마 채
 faqs:
-- question: "채소에서 물이 많이 나오면 어떻게 하나요?"
-  answer: "물기를 빼고 나누어 볶아 팬의 온도를 유지하면 물이 생기고 흐물해지는 것을 줄일 수 있습니다."
+- question: 감자튀김을 쌓으면 왜 눅눅해지나요?
+  answer: 갇힌 김 때문에 표면이 젖어요. 한 겹으로 펼쳐 기름을 뺀 뒤 양념하세요.
+- question: 향신료는 언제 묻히나요?
+  answer: 감자를 물에 담가 둔 동안 마른 볼에 향신료를 섞고 두 번째로 튀겨 기름을 뺀 직후 버무리세요.
 relatedIngredients: []
 customAdditions: []
 ingredients:
@@ -67,7 +69,7 @@ steps:
 storage: 바로 드세요. 다음 날은 눅눅해집니다.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 케이준 매콤 감자튀김은 안주 메뉴에서 술안주로 인기 있는 선택입니다.

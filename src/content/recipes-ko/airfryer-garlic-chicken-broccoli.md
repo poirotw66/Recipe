@@ -4,9 +4,9 @@ title: 에어프라이어 마늘 닭가슴살과 브로콜리
 description: 닭가슴살을 마늘로 간단히 재워 에어프라이어에 구워 브로콜리와 함께 내면 깔끔한 메인 한 접시가 됩니다.
 coverImage: /images/recipes/airfryer-garlic-chicken-broccoli.webp
 servings: 2
-prepTime: 10
-cookTime: 15
-totalTime: 25
+prepTime: 15
+cookTime: 17
+totalTime: 32
 difficulty: 보통
 calories: 340
 protein: 35
@@ -60,19 +60,19 @@ storage: 냉장 1일 가능. 다시 3분 정도 데우면 식감을 살리기 �
 substitutions:
 - 닭 안심으로 바꿀 수 있으며 시간을 약 2분 줄일 수 있습니다.
 faqs:
-- question: 에어프라이어가 없으면?
-  answer: 프라이팬에 구운 뒤 뚜껑을 덮고 1분 정도 뜸 들이면 됩니다.
+- question: 바스켓이 작으면 무엇부터 굽나요?
+  answer: 브로콜리를 먼저 익혀 깨끗한 접시에 담고 닭고기는 따로 중심이 74°C가 될 때까지 익히세요. 두 번 굽는 시간을 더 잡으세요.
 - question: 브로콜리가 너무 마르나요?
   answer: 기름을 조금 넣고 굽는 시간을 줄이면 식감을 유지하기 쉽습니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 브로콜리를 먼저 꺼내도 되나요?
+  answer: 생닭과 따로 놓으세요. 생닭의 육즙이 묻은 채소도 중심이 74°C가 될 때까지 익혀야 합니다.
 relatedIngredients:
 - 닭가슴살
 - 브로콜리
 - 마늘
 featured: false
 publishedAt: '2026-06-10'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - 새송이버섯
 - 옥수수

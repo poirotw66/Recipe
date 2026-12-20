@@ -1,13 +1,12 @@
 ---
 title: Spicy Seafood Tteokbokki
 recipeId: dh-spicy-pan-fried-seafood-rice-cake
-description: A practical home recipe for Spicy Seafood Tteokbokki, with measured portions, clear heat cues, and
-  an order that matches the ingredients listed.
+description: "Spicy rice cakes with shrimp, squid and clams for two. Check the rice cakes before adding the seafood."
 coverImage: /images/recipes/dh-spicy-pan-fried-seafood-rice-cake.webp
 servings: 2
 prepTime: 20
-cookTime: 20
-totalTime: 40
+cookTime: 28
+totalTime: 48
 difficulty: Medium
 calories: 470
 protein: 22
@@ -21,19 +20,15 @@ equipment:
 - Small bowl
 tags:
 - rice cake
-intro: This two-serving home recipe for Spicy Seafood Tteokbokki uses common ingredients, clear steps, and standard
-  cookware. Adjust the seasoning to taste.
+intro: "Use purged clams. Soak firm rice cakes while preparing the sauce and steam the clams separately so the shellfish can come out before the rice cakes soften."
 steps:
-- 'Prep: If Korean rice cake sticks 150 g are firm from the fridge, soak in warm water 10 minutes until slightly
-  soft, then drain. Clean squid 150 g, remove innards, and cut into rings; peel shrimp 6, leave tails on; purge
-  and rinse clams 200 g; shred onion ½.'
-- In a small bowl, mix gochujang 1.5 Tbsp, gochugaru 1 Tbsp, sugar 1 tsp, and minced garlic 1 Tbsp into a spicy
-  stir-fry sauce; set aside.
-- "Boil water below a steaming rack in a pot. Steam the clams on a heatproof plate, covered, for 4–9 minutes in full steam. Remove cooked, open clams and discard closed ones."
-- "Heat 1 tbsp neutral oil over medium in a skillet. Cook onion until translucent, then stir in rice cakes and the prepared sauce."
-- "Add 100 ml water, cover and simmer 5 minutes, turning rice cakes occasionally. Press one to check. If firm inside, add a little water and simmer longer."
-- "Once the rice cakes soften, add shrimp and squid. Stir until the shrimp turn pearly white and squid is cooked through."
-- "Return clams and heat through. When the sauce coats the rice cakes, turn off the heat and sprinkle with 1 tsp sesame seeds."
+- "Prep: If Korean rice cake sticks 150 g are firm from the fridge, soak in warm water 10 minutes until slightly soft, then drain. Clean squid 150 g, remove innards, and cut into rings; peel shrimp 6, leave tails on; rinse 200 g pre-purged clams; shred onion ½."
+- In a small bowl, mix gochujang 1.5 Tbsp, gochugaru 1 Tbsp, sugar 1 tsp, and minced garlic 1 Tbsp into a spicy stir-fry sauce; set aside.
+- Boil water below a steaming rack in a pot. Steam the clams on a heatproof plate, covered, for 4–9 minutes in full steam. Remove cooked, open clams and discard closed ones.
+- Heat 1 tbsp neutral oil over medium in a skillet. Cook onion until translucent, then stir in rice cakes and the prepared sauce.
+- Add 100 ml water, cover and simmer 5 minutes, turning rice cakes occasionally. Press one to check. If firm inside, add a little water and simmer longer.
+- Once the rice cakes soften, add shrimp and squid. Stir until the shrimp turn pearly white and squid is cooked through.
+- Return clams and heat through. When the sauce coats the rice cakes, turn off the heat and sprinkle with 1 tsp sesame seeds.
 tips:
 - Soak firm refrigerated rice cakes until pliable and drain well; stir occasionally while covered to prevent sticking.
   Follow the package for frozen rice cakes.
@@ -51,14 +46,12 @@ customAdditions:
 - sesame seeds
 faqs:
 - question: Can I prep the ingredients ahead?
-  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and
-    cook shortly before serving for the best texture.
-- question: "How do I coordinate cooking seafood and rice cakes so seafood stays tender?"
-  answer: "Boil rice cakes until soft and simmer in spicy gochujang broth to absorb flavor and thicken. Add shrimp and squid during the final minute so seafood cooks through quickly."
-
+  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and cook shortly before serving for the best texture.
+- question: What if the rice cakes are still hard?
+  answer: Keep the seafood aside. Soften the rice cakes in the sauce before adding shrimp and squid.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: Korean rice cakes
   amount: '150'

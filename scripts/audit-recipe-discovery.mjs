@@ -52,7 +52,7 @@ for (const slug of slugs) {
       if (base.totalTime!==translation.totalTime) stats.times++;
       const changes = ["servings","prepTime","cookTime","totalTime"].filter(k=>base[k]!==translation[k]);
       if (changes.length) differences.push({slug,locale,changes,zh:base.totalTime,translated:translation.totalTime});
-      if (base.kitchenNote) assert.deepEqual(changes,[],url);
+
       continue;
     }
     for (const [,href] of html.matchAll(/<a\s[^>]*?href="([^"]+)"/g)) {
@@ -80,3 +80,4 @@ if (process.argv.includes("--details")) {
   console.table(translationStats);
   console.table(differences);
 }
+assert.equal(differences.length,0,"Check translation timing and servings with --details");

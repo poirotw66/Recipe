@@ -5,8 +5,8 @@ description: Diced breast coated and air-fried—fried-chicken vibe with less oi
 coverImage: /images/recipes/air-fryer-crispy-chicken-bites.webp
 servings: 1
 prepTime: 12
-cookTime: 14
-totalTime: 26
+cookTime: 15
+totalTime: 27
 difficulty: Easy
 calories: 360
 protein: 42
@@ -71,11 +71,11 @@ storage: Best fresh; refrigerated bites soften—re-crisp in the air fryer.
 faqs:
 - question: Can I skip the egg?
   answer: Use a thin slurry of water or milk instead—coating sticks a bit less.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: Why do some bites stay pale?
+  answer: Separate any touching pieces at the flip. Check several thick pieces for 74°C before serving.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 When you want a treat without deep-frying in a big pot of oil.

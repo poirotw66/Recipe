@@ -1,12 +1,12 @@
 ---
 title: 海鮮チヂミ
 recipeId: dh-seafood-pancake
-description: 分量と火加減の目安を示した、家庭で作る海鮮チヂミのレシピです。材料表に沿って順に調理できます。
+description: "直径26cmのフライパンで、いかとえび、ねぎの海鮮チヂミを薄く2枚焼きます。"
 coverImage: /images/recipes/dh-seafood-pancake.webp
 servings: 2
-prepTime: 15
-cookTime: 15
-totalTime: 30
+prepTime: 20
+cookTime: 20
+totalTime: 40
 difficulty: むずかしい
 calories: 450
 protein: 21
@@ -20,7 +20,7 @@ equipment:
 - ボウル
 tags:
 - チヂミ
-intro: 手に入りやすい食材と家庭用の調理器具を使う、2人分の海鮮チヂミレシピです。味付けは好みに合わせて調整してください。
+intro: "生地を10分休ませる間に魚介の水気を拭いておくと、縁がカリッと焼けます。"
 steps:
 - "ねぎ1本を刻む。別のまな板でいか150gを下処理して角切りにする。えび6尾の殻、尾と背わたを取り、角切りにして水気を拭き冷蔵する。"
 - "中力粉150g、卵1個、塩小さじ1/4、冷水120mlを粉気がなくなるまで混ぜ、10分置く。"
@@ -42,11 +42,13 @@ customAdditions:
 - 刻みネギ
 - ごま
 faqs:
-- question: 材料を先に準備できますか？
-  answer: 調味料を量り、食材を切っておくことはできます。傷みやすい食材は早めに冷蔵し、食感を保つため食べる直前に調理してください。
+- question: 縁だけ焼けるときは？
+  answer: 火を弱め、中心が71°Cになり、えびが不透明になっていかにも十分火が通るまで焼きます。
+- question: なぜ2枚に分けますか？
+  answer: 薄く広げると縁が焦げる前に中心まで火が通ります。魚介も2枚に均等に分けます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: イカ
   amount: '150'

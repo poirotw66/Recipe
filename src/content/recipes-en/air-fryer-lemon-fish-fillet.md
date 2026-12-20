@@ -4,9 +4,9 @@ recipeId: air-fryer-lemon-fish-fillet
 description: White fish with lemon and garlic, air-fried until tender and bright—an easy one-serving dinner.
 coverImage: /images/recipes/air-fryer-lemon-fish-fillet.webp
 servings: 1
-prepTime: 8
-cookTime: 12
-totalTime: 20
+prepTime: 10
+cookTime: 18
+totalTime: 28
 difficulty: Easy
 calories: 280
 protein: 36
@@ -70,11 +70,11 @@ storage: For leftovers, refrigerate in a covered container within 2 hours, use w
 faqs:
 - question: Will fish stick to the basket?
   answer: Parchment or a light oil coat helps; flip gently.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: Which oil goes on the broccoli?
+  answer: Set aside some lemon oil before touching the raw fish. Coat the florets with that clean portion.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-20"
 references:
   - label: "Food safety"
     name: "Safe Minimum Internal Temperature Chart — FoodSafety.gov"

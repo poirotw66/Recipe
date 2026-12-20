@@ -5,8 +5,8 @@ description: 감자튀김, 대구 튀김, 치즈 스틱을 한 번에 만들어 
 coverImage: /images/recipes/fried-trio-platter.webp
 servings: 2
 prepTime: 15
-cookTime: 22
-totalTime: 37
+cookTime: 30
+totalTime: 45
 difficulty: 보통
 calories: 720
 protein: 32
@@ -22,13 +22,15 @@ tags:
 - 안주
 - 튀김
 tips:
-- 치즈 스틱은 너무 오래 튀리면 터져 속이 새므로 1분 안에 건지세요.
-- 채소의 물기를 충분히 빼고 볶아야 수분이 많이 생기지 않고 식감이 살아납니다.
+- 치즈스틱은 포장지의 온도와 시간을 따르고 생선 반죽은 익힌 감자튀김과 따로 두세요.
+- 대구의 물기를 닦고 밀가루를 얇게 묻히세요. 여분의 반죽을 흘려보낸 뒤 튀기세요.
 substitutions:
 - 치킨 너겟
 faqs:
-- question: "채소에서 물이 많이 나오면 어떻게 하나요?"
-  answer: "물기를 빼고 나누어 볶아 팬의 온도를 유지하면 물이 생기고 흐물해지는 것을 줄일 수 있습니다."
+- question: 어떤 재료를 마지막에 튀기나요?
+  answer: 감자와 치즈스틱 순서로 튀긴 뒤 기름을 170°C로 맞춰 반죽을 입힌 대구를 튀기세요.
+- question: 튀김 부스러기는 왜 건지나요?
+  answer: 다음 재료보다 먼저 타요. 마른 거름망으로 건지고 기름 온도를 다시 확인하세요.
 relatedIngredients:
 - 달걀
 customAdditions: []
@@ -72,7 +74,7 @@ steps:
 storage: 바로 드세요. 식으면 치즈 스틱이 딱딱해집니다.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 튀김 트리오 플래터는 모임이나 여러 식감을 한 번에 즐기고 싶을 때 잘 맞습니다.

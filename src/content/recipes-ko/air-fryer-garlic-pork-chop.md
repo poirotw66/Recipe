@@ -4,9 +4,9 @@ title: 에어프라이어 마늘 돼지등심구이
 description: 돼지 등심 한 장을 마늘 간장 양념에 재워 에어프라이어로 굽는 1인분 메인 요리입니다. 양배추를 곁들여 밥과 함께 내세요.
 coverImage: /images/recipes/air-fryer-garlic-pork-chop.webp
 servings: 1
-prepTime: 10
-cookTime: 17
-totalTime: 27
+prepTime: 15
+cookTime: 20
+totalTime: 35
 difficulty: 쉬움
 calories: 480
 protein: 38
@@ -73,11 +73,11 @@ storage: 바로 드시는 것이 가장 좋습니다. 냉장 1일, 160°C에서 
 faqs:
 - question: 에어프라이어가 없으면?
   answer: 프라이팬에 기름을 조금 두르고 양면 각 3~4분은 시작 기준으로 굽습니다. 가장 두꺼운 부분의 중심이 63°C(145°F)에 도달했는지 온도계로 확인한 뒤 최소 3분간 둡니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시 시간은 참고용입니다. 가장 두꺼운 부분의 중심 온도를 확인하고 63°C에 이르지 않으면 2~3분씩 더 구운 뒤, 목표 온도에 도달하면 최소 3분간 둡니다."
+- question: 언제부터 고기를 쉬게 하나요?
+  answer: 가장 두꺼운 곳의 중심이 63°C가 되면 꺼내서 최소 3분간 그대로 두세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 references:
   - label: 식품 안전 기준
     name: Safe Minimum Internal Temperature Chart — FoodSafety.gov

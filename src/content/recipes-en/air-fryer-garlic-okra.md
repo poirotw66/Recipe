@@ -5,8 +5,8 @@ description: Okra brushed with garlic oil and air-fried—lightly charred outsid
 coverImage: /images/recipes/air-fryer-garlic-okra.webp
 servings: 1
 prepTime: 8
-cookTime: 10
-totalTime: 18
+cookTime: 12
+totalTime: 20
 difficulty: Easy
 calories: 120
 protein: 4
@@ -61,11 +61,11 @@ storage: Best fresh; reheated okra softens.
 faqs:
 - question: I dislike slimy okra?
   answer: Air-fry 2 minutes longer for crisper edges—mucilage feels less pronounced.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: Where should I test the okra?
+  answer: Pierce just below the cap. The tip softens first, so it can be misleading.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 A quick summer vegetable side for one.

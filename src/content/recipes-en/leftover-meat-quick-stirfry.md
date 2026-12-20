@@ -4,9 +4,9 @@ recipeId: leftover-meat-quick-stirfry
 description: Thin pork and green pepper over high heat with garlic— a 15-minute rental-kitchen dinner.
 coverImage: /images/recipes/leftover-meat-quick-stirfry.webp
 servings: 1
-prepTime: 6
-cookTime: 8
-totalTime: 14
+prepTime: 10
+cookTime: 10
+totalTime: 20
 difficulty: Easy
 calories: 380
 protein: 28
@@ -23,8 +23,8 @@ tags:
 - Stir-fry
 - Pork dishes
 tips:
-- Beef slices work too—cook just until color changes, slightly shorter time.
 - Drain vegetables well before cooking; excess water steams them and softens the texture.
+- Divide the soy sauce and rice wine before you start. Keep half a tablespoon of each in a clean bowl for finishing.
 substitutions: []
 relatedIngredients:
 - 豬肉
@@ -71,11 +71,11 @@ storage: Best fresh; refrigerate 1 day; reheat over high heat 1 minute.
 faqs:
 - question: No green pepper?
   answer: Bell pepper, celery, or cabbage strips work.
-- question: "What should I do if the vegetables release water?"
-  answer: "Drain them well and cook in batches so the pan stays hot instead of turning the vegetables soft and watery."
+- question: Can I use the marinade to finish the dish?
+  answer: Reserve clean soy sauce and rice wine separately before marinating. Discard the liquid that touched raw pork.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 Handy when you want a fresh-tasting main dish in a small kitchen, fast.

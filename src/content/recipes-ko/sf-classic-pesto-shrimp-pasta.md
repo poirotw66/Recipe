@@ -5,8 +5,8 @@ description: "새우를 익혀 페스토와 면수에 버무린 뒤 치즈와 �
 coverImage: /images/recipes/sf-classic-pesto-shrimp-pasta.webp
 servings: 2
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 22
+totalTime: 40
 difficulty: 보통
 calories: 620
 protein: 32
@@ -42,7 +42,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 새우
     amount: "180"
@@ -77,6 +77,8 @@ seasonings:
     amount: 1/2
     unit: 작은술
 faqs:
-  - question: "치즈는 어떻게 나누어 넣나요?"
-    answer: "불을 끈 뒤 절반을 파스타에 섞고, 나머지 절반은 그릇에 담은 뒤 뿌립니다."
+- question: 치즈는 어떻게 나누어 넣나요?
+  answer: 불을 끈 뒤 절반을 파스타에 섞고, 나머지 절반은 그릇에 담은 뒤 뿌립니다.
+- question: 새우는 언제 다시 넣나요?
+  answer: 면수로 페스토를 풀어 면에 고루 묻힌 뒤 익힌 새우와 치즈 절반을 넣으세요.
 ---

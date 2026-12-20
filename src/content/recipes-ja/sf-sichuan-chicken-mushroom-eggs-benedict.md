@@ -5,8 +5,8 @@ description: "焼いたロールパンに炒めたきのこ、四川風チキン
 coverImage: /images/recipes/sf-sichuan-chicken-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 30
+totalTime: 50
 difficulty: 普通
 calories: 590
 protein: 36
@@ -47,7 +47,7 @@ customAdditions:
   - 自家製辛味ソース
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: ハード系パン
     amount: '2'
@@ -94,6 +94,8 @@ seasonings:
     amount: "1"
     unit: 大さじ
 faqs:
-  - question: "四川風チキンはいつフライパンに戻しますか？"
-    answer: "きのこの水分を煮詰めて保温してから、加熱済みのチキンを同じフライパンに戻し、分量の唐辛子フレーク小さじ1/2と和えて温めます。ポーチドエッグは別に最後に作り、水気を切って盛り付けます。冷蔵した残り物を温め直す場合は、USDA FSISの指針に従い中心を74°C（165°F）まで加熱します。"
+- question: 四川風チキンはいつフライパンに戻しますか？
+  answer: きのこの水分を煮詰めて保温してから、加熱済みのチキンを同じフライパンに戻し、分量の唐辛子フレーク小さじ1/2と和えて温めます。ポーチドエッグは別に最後に作り、水気を切って盛り付けます。冷蔵した残り物を温め直す場合は、USDA FSISの指針に従い中心を74°C（165°F）まで加熱します。
+- question: 鶏肉の汁でパンが湿るときは？
+  answer: 温めた鶏肉の汁を切り、炒めたきのこの上に重ねます。卵をのせてからオランデーズソースをかけます。
 ---

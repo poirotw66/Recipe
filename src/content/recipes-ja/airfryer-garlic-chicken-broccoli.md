@@ -4,9 +4,9 @@ title: エアフライヤーでガーリック鶏むねとブロッコリー
 description: にんにくで味をつけた鶏むねをエアフライヤーで焼き、ブロッコリーと一緒にさっぱりした主菜に。
 coverImage: /images/recipes/airfryer-garlic-chicken-broccoli.webp
 servings: 2
-prepTime: 10
-cookTime: 15
-totalTime: 25
+prepTime: 15
+cookTime: 17
+totalTime: 32
 difficulty: 普通
 calories: 340
 protein: 35
@@ -60,19 +60,19 @@ storage: 冷蔵1日可。再度3分ほど加熱すると食感が戻りやすい
 substitutions:
 - 鶏もも肉に代えると、約2分短くてもよい。
 faqs:
-- question: エアフライヤーがない場合は？
-  answer: フライパンで焼き、最後に蓋をして1分蒸らす方法でも可。
+- question: かごが小さければどちらが先？
+  answer: ブロッコリーを先に焼き清潔な皿に移します。鶏肉は別に中心が74°Cになるまで焼きます。2回に分ける時間も見込みます。
 - question: ブロッコリーは乾きすぎませんか？
   answer: 先に少量の油を混ぜ、加熱時間を短めにすると食感を保てます。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: 野菜を先に取り出せますか？
+  answer: 生の鶏肉とは分けます。肉汁が付いた野菜も中心が74°Cになるまで加熱してください。
 relatedIngredients:
 - 鶏むね肉
 - ブロッコリー
 - にんにく
 featured: false
 publishedAt: '2026-06-10'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - エリンギ
 - ベビーコーン

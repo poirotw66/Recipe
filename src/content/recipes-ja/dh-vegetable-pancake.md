@@ -1,12 +1,12 @@
 ---
 title: へちま野菜チヂミ
 recipeId: dh-vegetable-pancake
-description: 分量と火加減の目安を示した、家庭で作るへちま野菜チヂミのレシピです。材料表に沿って順に調理できます。
+description: "細切りのへちま、にんじん、玉ねぎで作る薄焼きの野菜チヂミ2枚分です。"
 coverImage: /images/recipes/dh-vegetable-pancake.webp
 servings: 2
 prepTime: 20
-cookTime: 15
-totalTime: 35
+cookTime: 20
+totalTime: 40
 difficulty: 普通
 calories: 340
 protein: 9
@@ -20,7 +20,7 @@ equipment:
 - ボウル
 tags:
 - チヂミ
-intro: 手に入りやすい食材と家庭用の調理器具を使う、2人分のへちま野菜チヂミレシピです。味付けは好みに合わせて調整してください。
+intro: "へちまに塩を振って5分おき、水気を切ります。2枚の焼き時間がそろうよう、生地を等分します。"
 steps:
 - "へちま150gの皮をむき千切りにする。塩小さじ1/8をもみ込み5分置いて絞る。にんじん30gを千切り、玉ねぎ1/2個を薄切りにする。"
 - "中力粉150g、卵1個、塩小さじ1/8、冷水100mlを粉気がなくなるまで混ぜて10分置く。冷水20mlは取っておく。"
@@ -42,11 +42,13 @@ customAdditions:
 - 刻みネギ
 - ごま
 faqs:
-- question: 材料を先に準備できますか？
-  answer: 調味料を量り、食材を切っておくことはできます。傷みやすい食材は早めに冷蔵し、食感を保つため食べる直前に調理してください。
+- question: 中央だけ厚くなるのは？
+  answer: 生地が固まる前に野菜のかたまりをほぐして縁まで広げます。
+- question: へちまを先に水切りするのはなぜ？
+  answer: 塩を振ると水が出ます。生地に混ぜる前に水を切ると、2枚目も同じ濃さで焼けます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: ヘチマ
   amount: '150'

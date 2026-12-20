@@ -5,8 +5,8 @@ description: Toasted bread, avocado, crisp bacon, and fully cooked poached eggs 
 coverImage: /images/recipes/sf-avocado-bacon-open-toast.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 20
+totalTime: 38
 difficulty: Medium
 calories: 520
 protein: 18
@@ -43,13 +43,13 @@ relatedIngredients:
 - 水波蛋
 customAdditions: []
 faqs:
-  - question: "How do I tell if an avocado is perfectly ripe for toast?"
-    answer: "Look for dark purplish-black skin that yields gently to thumb pressure without feeling hollow or mushy."
-  - question: "How do I keep open toast from getting soggy under toppings?"
-    answer: "Toast the bread well and spread a thin barrier of butter or mayonnaise before adding sliced avocado and drained greens."
+- question: Does green skin mean the avocado is unripe?
+  answer: Some varieties stay green. Press gently near the stem and look for slight give without a sunken spot.
+- question: How do I keep the egg from sliding?
+  answer: Make a shallow hollow in the avocado and drain the poached egg before setting it there. Scatter bacon along the sides.
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
 - name: Baguette
   amount: '2'

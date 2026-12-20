@@ -4,9 +4,9 @@ recipeId: airfryer-tofu-mushroom-main
 description: Tofu and mushrooms tossed with garlic, then air-fried until crisp outside and tender inside for an easy meatless main.
 coverImage: /images/recipes/airfryer-tofu-mushroom-main.webp
 servings: 2
-prepTime: 9
-cookTime: 14
-totalTime: 23
+prepTime: 18
+cookTime: 17
+totalTime: 35
 difficulty: Easy
 calories: 270
 protein: 16
@@ -46,7 +46,7 @@ tags:
 - Tofu main
 intro: Press tofu dry before seasoning and air-frying so the surface can turn crisp and golden.
 steps:
-- Cut firm tofu (1 block) into about 2 cm cubes; stack with paper towels underneath and a weight on top for 5–10 minutes to press out water, then pat dry. Wipe mushrooms (160 g) clean and tear into bite-size pieces; mince garlic (2 cloves).
+- Press a block of firm tofu on paper towels under a flat plate for 10 minutes, then cut into 2 cm cubes. Meanwhile wipe and separate 160 g mushrooms and mince 2 garlic cloves.
 - In a large bowl, toss tofu, mushrooms, garlic, soy sauce (1.5 tsp), olive oil (1 tbsp), and a pinch of salt; rest 5 minutes so seasoning soaks in.
 - Preheat air fryer to 190°C for 3 minutes.
 - Spread ingredients in the basket in one layer as much as possible so tofu and mushrooms both contact hot air.
@@ -64,15 +64,15 @@ faqs:
   answer: Bake at 200°C (400°F) about 15 minutes.
 - question: Will it be too dry?
   answer: Shake midway and leave a little sauce on the mix.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: The mushrooms are done but the tofu is pale. What next?
+  answer: Transfer cooked mushrooms to a plate and spread out the tofu to brown its exposed edges.
 relatedIngredients:
 - 豆腐
 - 菇類
 - 蒜頭
 featured: false
 publishedAt: '2026-06-19'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - Shredded pork
 - Shrimp

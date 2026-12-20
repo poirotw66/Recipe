@@ -1,4 +1,6 @@
 ---
+import clusters from "../../data/ingredient-clusters.json";
+import IngredientCluster from "../../components/IngredientCluster.astro";
 import IngredientPoster from "../../components/IngredientPoster.astro";
 import { getCollection } from "astro:content";
 import lessons from "../../data/cooking-lessons.json";
@@ -57,8 +59,9 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
   { name: "食材", path: "/ingredients/" },
   { name: ingredient.name, path: `/ingredients/${ingredient.slug}/` }
 ]);
+const cluster = clusters.find(item => item.slug === slug);
 const ingredientFaqs = getIngredientFaqs(ingredient, "zh-TW");
-const faqJsonLd = buildFaqJsonLd(ingredientFaqs);
+const faqJsonLd = buildFaqJsonLd(cluster ? [{question:cluster.question,answer:cluster.answer+" "+cluster.tip},...ingredientFaqs] : ingredientFaqs);
 const ingredientJsonLd = buildDefinedTermJsonLd(ingredient, ingredientIntro);
 const relatedRecipeListJsonLd =
   relatedRecipes.length > 0
@@ -74,8 +77,8 @@ const relatedRecipeListJsonLd =
 ---
 
 <BaseLayout
-  title={`${ingredient.name} 食材料理`}
-  description={truncateMetaDescription(ingredientIntro)}
+  title={cluster?.title ?? `${ingredient.name} 食材料理`}
+  description={cluster?.description ?? truncateMetaDescription(ingredientIntro)}
   canonicalPath={`/ingredients/${ingredient.slug}/`}
   alternatePath={`/ingredients/${ingredient.slug}`}
   alternateLocales={alternateLocales}
@@ -95,6 +98,7 @@ const relatedRecipeListJsonLd =
       </nav>
 
       <IngredientPoster item={ingredient} locale="zh-TW" />
+      {cluster && <IngredientCluster cluster={cluster} recipes={recipes} />}
       <section class="recipe-hero">
         <div>
           <p class="page-copy">{ingredientIntro}</p>

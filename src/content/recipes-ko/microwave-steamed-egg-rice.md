@@ -1,12 +1,12 @@
 ---
 recipeId: microwave-steamed-egg-rice
 title: 전기밥솥 계란찜 덮밥
-description: 밥과 계란찜을 한 번에 익혀 부드러운 찜에 간장을 뿌려 밥과 함께 1인분으로 먹습니다.
+description: "얕은 그릇에 달걀 2개와 물 180ml를 섞어 찐 뒤 따뜻한 밥에 올리는 1인분 덮밥이에요."
 coverImage: /images/recipes/microwave-steamed-egg-rice.webp
 servings: 1
 prepTime: 5
-cookTime: 12
-totalTime: 17
+cookTime: 22
+totalTime: 27
 difficulty: 쉬움
 calories: 400
 protein: 18
@@ -22,8 +22,8 @@ tags:
 - 빠른 요리
 - 계란찜
 tips:
-- 찜 그릇에 랩을 씌우고 구멍을 내면 표면이 더 매끈합니다.
-- 찬밥이나 삶은 면은 조리 전에 펼쳐 두면 뭉치지 않고 양념이 고르게 배어듭니다.
+- 거품을 걷고 작은 내열 접시를 살짝 덮어 물방울이 떨어지지 않게 하세요.
+- 얕은 그릇에 담으면 달걀물 깊이가 고르게 돼요. 증기 배출구를 막지 마세요.
 substitutions: []
 relatedIngredients:
 - 밥
@@ -48,7 +48,7 @@ seasonings:
 - name: 소금
   amount: 약간
   unit: ''
-intro: 계란찜 물 비율은 약 1:1.5이며 체에 거르면 더 고르고, 밥과 함께 찌면 시간이 절약됩니다.
+intro: 달걀 2개에 물 180ml를 섞어 체에 거르고 얕은 그릇에 쪄서 따뜻한 밥 한 공기에 얹으세요.
 steps:
 - "따뜻한 밥 한 공기를 보온합니다. 밥솥 설명서에 따라 내솥이나 외솥에 찜용 물을 붓고 찜기를 놓습니다."
 - "달걀 2개를 풀고 물 180ml와 소금 약간을 살살 섞습니다."
@@ -59,13 +59,13 @@ steps:
 - "따뜻한 밥 위에 얹고 간장을 최대 1큰술까지 입맛에 맞게 조금씩 넣습니다."
 storage: 바로 드시고, 계란찜은 하루 지나면 물이 생겨 냉장 비추천.
 faqs:
-- question: 전기밥솥이 없으면?
-  answer: 냄비에 찜기를 올려 끓인 뒤 중불로 12분 찌고 불을 끄고 3분 더 둡니다.
-- question: "미리 만들어 둘 수 있나요?"
-  answer: "가능합니다. 밥이나 면과 속재료를 따로 냉장한 뒤 먹기 직전에 데워 섞으면 식감이 좋습니다."
+- question: 언제부터 시간을 재나요?
+  answer: 김이 오른 뒤 12~15분부터 확인하고 가운데가 굳고 중심이 71°C가 될 때까지 찌세요.
+- question: 물 180ml는 어디에 쓰나요?
+  answer: 달걀에 섞는 물이에요. 찌는 물은 밥솥 설명서에 따라 따로 준비하세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 자취방에서 가장 게으르지만 안정적인 한 끼 중 하나입니다.

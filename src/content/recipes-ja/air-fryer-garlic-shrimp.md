@@ -4,9 +4,9 @@ title: エアフライヤーでガーリックエビ
 description: 大きめのエビをにんにくで味付けしてエアフライヤー調理。プリプリで甘みがあり、ご飯やサラダに合います。
 coverImage: /images/recipes/air-fryer-garlic-shrimp.webp
 servings: 1
-prepTime: 10
-cookTime: 8
-totalTime: 18
+prepTime: 15
+cookTime: 10
+totalTime: 25
 difficulty: かんたん
 calories: 240
 protein: 32
@@ -67,11 +67,11 @@ storage: できたてがおすすめ。エビは翌日再加熱すると硬く�
 faqs:
 - question: 冷凍エビでも使えますか？
   answer: はい。完全に解凍し、水分をしっかり拭かないと出水して食感が落ちます。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: えびの大きさが違うときは？
+  answer: 大きさ別に並べ、厚い部分まで白く不透明になった小えびから清潔なトングで取り出します。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 下ごしらえから20分以内で仕上がる、平日の夕食向きメニューです。

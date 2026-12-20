@@ -5,8 +5,8 @@ description: オクラににんにくオイルを塗ってエアフライヤー�
 coverImage: /images/recipes/air-fryer-garlic-okra.webp
 servings: 1
 prepTime: 8
-cookTime: 10
-totalTime: 18
+cookTime: 12
+totalTime: 20
 difficulty: かんたん
 calories: 120
 protein: 4
@@ -61,11 +61,11 @@ storage: できたてがおすすめ。翌日再加熱すると柔らかくな�
 faqs:
 - question: ねばりが苦手な場合は？
   answer: 加熱時間を約2分延ばすと表面がよりカリッとし、ねばりは控えめになります。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: どこで火の通りを見ますか？
+  answer: 先端は先に軟らかくなります。へたのすぐ下に竹串を刺して確かめます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 夏によく出回るオクラを、一人分の副菜として手早く作れるレシピです。

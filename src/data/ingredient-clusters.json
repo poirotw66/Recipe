@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "chicken-breast",
+    "name": "雞胸肉",
+    "title": "雞胸肉便當怎麼做？電鍋、氣炸鍋與平底鍋做法",
+    "description": "想做兩份雞胸便當，先看手上的雞肉切多厚，再選鍋具。比較電鍋蒸青花菜、菇菇雞胸、氣炸與蒜煎四種做法。",
+    "question": "電鍋蒸雞胸肉，外鍋放多少水？",
+    "answer": "下方兩道電鍋便當都用 260 克雞胸，外鍋以 1 杯水起蒸。把肉片攤開，別疊成一團。若機型的量杯或蒸煮設定不同，先依說明書操作。",
+    "tip": "開關跳起後，燜 5 分鐘再量最厚那片的中心溫度，達 74°C 再分裝。若還沒達標就續蒸再測。下次想讓薄片不乾，先把厚薄修一致，別靠提早起鍋。",
+    "guide": "chicken-grain",
+    "problem": "dry-chicken",
+    "choices": [
+      {
+        "recipe": "electricpot-broccoli-chicken-bento",
+        "label": "想把菜和肉一起蒸",
+        "reason": "雞胸逆紋切約一公分，搭青花菜和紅蘿蔔。"
+      },
+      {
+        "recipe": "electricpot-mushroom-chicken-bento",
+        "label": "便當想多留一點汁",
+        "reason": "把洋蔥鋪底、菇放中間，蒸出的汁另外拌飯。"
+      },
+      {
+        "recipe": "soy-garlic-chicken-breast-pan",
+        "label": "喜歡蒜香和焦邊",
+        "reason": "切成兩公分丁，留出鍋底空間再煎。"
+      },
+      {
+        "recipe": "airfryer-garlic-chicken-broccoli",
+        "label": "想用氣炸鍋少洗一個鍋",
+        "reason": "雞肉和青花菜分區排放，翻面時分開夾。"
+      }
+    ]
+  },
+  {
+    "slug": "cabbage",
+    "name": "高麗菜",
+    "title": "高麗菜吃不完怎麼煮？便當快炒、炒蛋、炊飯與湯",
+    "description": "高麗菜剩四分之一顆，可以配兩顆蛋快炒，也能和菇類一起炊飯。按手上的份量和想吃的口感選菜，學會分開處理厚梗和葉片。",
+    "question": "一顆高麗菜吃不完，怎麼分配？",
+    "answer": "想帶便當，先取葉片和厚梗各一些，秤出 250 公克做蒜炒。若手上只剩四分之一顆，就挑炒蛋或炊飯其中一道。每顆大小不同，切完先看鍋子能不能讓菜攤開。",
+    "tip": "快炒要瀝掉洗菜水，梗和葉分開下。做炊飯時反而要把菜和菇會出的汁算進去，先讓米浸到水，再把配料鋪在上層。",
+    "guide": "cabbage-five-meals",
+    "problem": "watery-cabbage",
+    "choices": [
+      {
+        "recipe": "bento-stir-fried-cabbage",
+        "label": "帶便當想保留脆度",
+        "reason": "先炒厚梗，夾起瀝汁再裝盒。"
+      },
+      {
+        "recipe": "cabbage-egg-stir-fry",
+        "label": "剩四分之一顆和兩顆蛋",
+        "reason": "菜絲推到兩側，留出中央讓蛋液凝固。"
+      },
+      {
+        "recipe": "cabbage-mushroom-rice",
+        "label": "想直接煮成一鍋飯",
+        "reason": "內鍋水位要為菇和菜釋出的水留空間。"
+      },
+      {
+        "recipe": "cabbage-mushroom-clear-soup",
+        "label": "還有零碎葉片",
+        "reason": "搭菇類煮清湯，留下蔬菜的甜味。"
+      }
+    ]
+  },
+  {
+    "slug": "tofu",
+    "name": "豆腐",
+    "title": "板豆腐怎麼煎不破？豆腐排、炒蛋、氣炸與煮湯",
+    "description": "一盒豆腐能做什麼？依半盒或整盒、想保留的外皮和鍋具選做法。比較厚片豆腐排、豆腐炒蛋、氣炸豆腐丁和番茄豆腐湯。",
+    "question": "板豆腐要壓多久，翻面才不破？",
+    "answer": "想煎厚片豆腐排，先切約 1.5 公分厚，墊紙巾用平盤輕壓約 15 分鐘。做氣炸豆腐丁則先壓約 10 分鐘再切，切完把新露出的水珠按乾，才好裹薄粉。",
+    "tip": "煎的時候用鍋鏟輕推一角。若只有上半部在晃，底面還貼著鍋，先停手。等整片能滑動，讓鏟面托住大半塊再翻。若拿到嫩豆腐，改煮湯更容易留住形狀。",
+    "guide": "pan-fried-tofu",
+    "problem": "broken-tofu",
+    "choices": [
+      {
+        "recipe": "high-protein-tofu-steak-plate",
+        "label": "整盒板豆腐當主菜",
+        "reason": "切厚片煎好兩面，醬汁最後才下。"
+      },
+      {
+        "recipe": "tofu-scrambled-eggs",
+        "label": "只剩半盒板豆腐",
+        "reason": "先把豆腐煎香盛出，等蛋成塊再合鍋。"
+      },
+      {
+        "recipe": "air-fryer-crispy-tofu-cubes",
+        "label": "氣炸鍋做酥皮小菜",
+        "reason": "玉米粉薄薄裹一層，留空隙給熱風穿過。"
+      },
+      {
+        "recipe": "tomato-tofu-soup",
+        "label": "想煮兩人份湯",
+        "reason": "先煮出番茄味，再下豆腐，用湯勺背面輕推。"
+      }
+    ]
+  },
+  {
+    "slug": "egg",
+    "name": "雞蛋",
+    "title": "兩顆蛋可以做什麼？電鍋蒸蛋比例、蛋花湯與雞蛋飯",
+    "description": "兩顆蛋加多少水才好蒸？比較蒸蛋蓋飯、電鍋豆腐蛋、味噌蛋花湯和番茄雞蛋飯，依蛋液深度、鍋具和想吃的口感選擇。",
+    "question": "兩顆蛋蒸蛋，要加多少水？",
+    "answer": "做蒸蛋蓋飯，兩顆蛋先配 180 毫升水。這是拌進蛋液的水，鍋裡產生蒸氣的水另外加。過篩後倒進淺碗，鬆蓋耐熱小盤擋水滴。",
+    "tip": "從冒蒸氣開始算，約 12～15 分鐘查看中央。深碗可能還需要續蒸，確認蛋液凝固且中心達 71°C。若要做切得起來的豆腐蛋便當菜，改用下方的少水配方。",
+    "guide": "steamed-egg-depth",
+    "problem": "pitted-custard",
+    "choices": [
+      {
+        "recipe": "microwave-steamed-egg-rice",
+        "label": "想吃滑嫩蒸蛋配飯",
+        "reason": "用淺碗單獨蒸，熟了再舀到熱飯上。"
+      },
+      {
+        "recipe": "electricpot-tofu-egg-bento-side",
+        "label": "要裝進便當盒",
+        "reason": "豆腐先瀝水，兩顆蛋只拌兩大匙水。"
+      },
+      {
+        "recipe": "instant-miso-egg-soup",
+        "label": "想喝清楚分明的蛋花湯",
+        "reason": "看湯面再下蛋，先讓蛋液成形再攪。"
+      },
+      {
+        "recipe": "tomato-egg-rice",
+        "label": "有一碗白飯和一顆番茄",
+        "reason": "先炒出茄汁，再讓飯粒吸進酸甜味。"
+      }
+    ]
+  }
+]

@@ -5,8 +5,8 @@ description: "焼いたデニッシュにスモークビーフとポーチドエ
 coverImage: /images/recipes/sf-poached-egg-smoked-beef-danish-open.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 20
+totalTime: 38
 difficulty: 普通
 calories: 570
 protein: 32
@@ -43,7 +43,7 @@ customAdditions:
   - バルサミコ別添え
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: デニッシュペストリー
     amount: "2"
@@ -74,6 +74,8 @@ seasonings:
     amount: '1'
     unit: 大さじ
 faqs:
-  - question: "ポーチドエッグでデニッシュが水っぽくならないようにするには？"
-    answer: "デニッシュの切り口を焼いてオリーブオイルを塗り、スモークビーフを先にのせます。卵は最後にポーチします。約3分は目安なので、湯を弱火の静かな状態に保ち、白身が固まって黄身が好みの固さになったら取り出して水気を切ります。通常の卵は黄身が固まるまで加熱し、半熟には殺菌済み卵を使います。"
+- question: ポーチドエッグでデニッシュが水っぽくならないようにするには？
+  answer: デニッシュの切り口を焼いてオリーブオイルを塗り、スモークビーフを先にのせます。卵は最後にポーチします。約3分は目安なので、湯を弱火の静かな状態に保ち、白身が固まって黄身が好みの固さになったら取り出して水気を切ります。通常の卵は黄身が固まるまで加熱し、半熟には殺菌済み卵を使います。
+- question: 卵を崩さず水切りするには？
+  answer: 穴じゃくしですくい、底を清潔なペーパーに軽く当ててから燻製牛肉にのせます。
 ---

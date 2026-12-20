@@ -1,12 +1,12 @@
 ---
 title: 수세미오이 채소전
 recipeId: dh-vegetable-pancake
-description: 재료 분량과 불 조절 기준을 정리한 가정식 수세미오이 채소전 레시피입니다. 재료 목록과 조리 순서가 맞도록 구성했습니다.
+description: "수세미오이와 당근, 양파를 채 썰어 얇게 두 장 부치는 채소전이에요."
 coverImage: /images/recipes/dh-vegetable-pancake.webp
 servings: 2
 prepTime: 20
-cookTime: 15
-totalTime: 35
+cookTime: 20
+totalTime: 40
 difficulty: 보통
 calories: 340
 protein: 9
@@ -20,7 +20,7 @@ equipment:
 - 믹싱 볼
 tags:
 - 전
-intro: 구하기 쉬운 재료와 가정용 조리도구로 만드는 2인분 수세미오이 채소전 레시피입니다. 간은 입맛에 맞게 조절하세요.
+intro: "수세미오이에 소금을 뿌려 5분 뒤 물기를 빼세요. 두 장의 익는 속도가 비슷하도록 반죽을 반씩 나누세요."
 steps:
 - "수세미오이 150g을 껍질 벗겨 채 썰고 소금 1/8작은술로 버무려 5분 뒤 짭니다. 당근 30g을 채 썰고 양파 반 개를 얇게 썹니다."
 - "중력분 150g, 달걀 1개, 소금 1/8작은술, 찬물 100ml를 섞어 10분 둡니다. 찬물 20ml는 남깁니다."
@@ -42,11 +42,13 @@ customAdditions:
 - 다진 파
 - 참깨
 faqs:
-- question: 재료를 미리 준비해도 되나요?
-  answer: 양념을 계량하고 재료를 썰어 둘 수 있습니다. 상하기 쉬운 재료는 바로 냉장하고 식감을 위해 먹기 직전에 조리하세요.
+- question: 가운데만 두꺼우면요?
+  answer: 반죽이 굳기 전에 뭉친 채소를 풀어 가장자리로 펼치세요.
+- question: 수세미 채의 물기를 미리 빼는 이유는요?
+  answer: 소금을 뿌리면 물이 나와요. 반죽에 넣기 전 물기를 빼야 두 번째 장도 묽어지지 않아요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 수세미오이
   amount: '150'

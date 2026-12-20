@@ -5,8 +5,8 @@ description: "加熱済みの低温調理チキン、オレンジデニッシュ
 coverImage: /images/recipes/sf-orange-danish-sunny-sous-vide-chicken.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: 普通
 calories: 620
 protein: 43
@@ -43,7 +43,7 @@ customAdditions:
   - バルサミコ別添え
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: デニッシュペストリー
     amount: "2"
@@ -75,8 +75,8 @@ seasonings:
     amount: "2"
     unit: 大さじ
 faqs:
-  - question: 生の鶏肉を使えますか？
-    answer: このレシピは加熱済みの低温調理チキンを使います。生の鶏肉を低温調理する温度と時間は記載していないため、この手順を生鶏肉の調理に使わないでください。
-  - question: 卵黄を半熟にできますか？
-    answer: 半熟にする場合は殺菌済み卵を使ってください。通常の卵は白身と黄身が固まるまで加熱します。
+- question: 生の鶏肉を使えますか？
+  answer: このレシピは加熱済みの低温調理チキンを使います。生の鶏肉を低温調理する温度と時間は記載していないため、この手順を生鶏肉の調理に使わないでください。
+- question: 厚みの違う鶏むね肉を均等に分けるには？
+  answer: 温めた肉を厚い側からそぎ切りにし、両端の肉をそれぞれの皿に振り分けます。
 ---

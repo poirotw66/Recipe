@@ -5,8 +5,8 @@ description: "A two-serving plate of Orange Danish, ready-to-eat sous-vide chick
 coverImage: /images/recipes/sf-orange-danish-sunny-sous-vide-chicken.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: Medium
 calories: 620
 protein: 43
@@ -43,7 +43,7 @@ customAdditions:
   - Balsamic on the side
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Danish pastry
     amount: "2"
@@ -75,8 +75,8 @@ seasonings:
     amount: "2"
     unit: tbsp
 faqs:
-  - question: Can I use raw chicken for this recipe?
-    answer: This recipe uses fully cooked, ready-to-eat sous-vide chicken and does not give a time and temperature for sous-vide cooking raw chicken. Do not use these steps as a raw-chicken cooking method.
-  - question: Can I leave the egg yolks runny?
-    answer: Use pasteurized eggs for runny yolks. Cook ordinary eggs until both the white and yolk are firm.
+- question: Can I use raw chicken for this recipe?
+  answer: This recipe uses fully cooked, ready-to-eat sous-vide chicken and does not give a time and temperature for sous-vide cooking raw chicken. Do not use these steps as a raw-chicken cooking method.
+- question: How do I divide a tapered chicken breast evenly?
+  answer: Slice the reheated chicken diagonally from the thick end. Give each plate slices from both ends.
 ---

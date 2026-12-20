@@ -5,8 +5,8 @@ description: "구운 롤빵에 볶은 버섯, 쓰촨식 닭고기, 수란을 올
 coverImage: /images/recipes/sf-sichuan-chicken-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 30
+totalTime: 50
 difficulty: 보통
 calories: 590
 protein: 36
@@ -48,7 +48,7 @@ customAdditions:
   - 수제 칠리소스
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 식사용 빵
     amount: '2'
@@ -95,6 +95,8 @@ seasonings:
     amount: "1"
     unit: 큰술
 faqs:
-  - question: "쓰촨식 닭고기는 언제 팬에 다시 넣나요?"
-    answer: "버섯의 수분을 졸여 따뜻하게 둔 다음, 익힌 닭고기를 같은 팬에 되돌려 정량의 고춧가루 1/2작은술과 함께 데워 둡니다. 수란은 따로 마지막에 익히고 물기를 뺀 뒤 조립하세요. 냉장 보관한 남은 음식을 재가열한다면 USDA FSIS 지침에 따라 중심 온도를 74°C(165°F)까지 올리세요."
+- question: 쓰촨식 닭고기는 언제 팬에 다시 넣나요?
+  answer: 버섯의 수분을 졸여 따뜻하게 둔 다음, 익힌 닭고기를 같은 팬에 되돌려 정량의 고춧가루 1/2작은술과 함께 데워 둡니다. 수란은 따로 마지막에 익히고 물기를 뺀 뒤 조립하세요. 냉장 보관한 남은 음식을 재가열한다면 USDA FSIS 지침에 따라 중심 온도를 74°C(165°F)까지 올리세요.
+- question: 닭고기 양념이 빵에 스며들면요?
+  answer: 데운 닭고기의 국물을 빼고 볶은 버섯 위에 얹으세요. 달걀을 올린 다음 홀랜다이즈 소스를 끼얹으세요.
 ---

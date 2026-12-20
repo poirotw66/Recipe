@@ -5,8 +5,8 @@ description: 구운 빵에 아보카도, 바삭한 베이컨, 완전히 익힌 �
 coverImage: /images/recipes/sf-avocado-bacon-open-toast.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 20
+totalTime: 38
 difficulty: 보통
 calories: 520
 protein: 18
@@ -42,10 +42,14 @@ relatedIngredients:
 - 培根
 - 水波蛋
 customAdditions: []
-faqs: []
+faqs:
+- question: 껍질이 초록색이면 덜 익은 건가요?
+  answer: 익어도 초록색인 품종이 있어요. 꼭지 근처를 살짝 눌러 움푹 패이지 않고 약간 탄력이 있는 것을 고르세요.
+- question: 수란이 흘러내리면요?
+  answer: 아보카도 가운데를 살짝 눌러 물기를 뺀 수란을 놓고 베이컨은 양쪽에 올리세요.
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
 - name: 바게트
   amount: '2'

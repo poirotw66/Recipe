@@ -5,8 +5,8 @@ description: 닭가슴살을 한입 크기로 잘라 가루를 입혀 에어프�
 coverImage: /images/recipes/air-fryer-crispy-chicken-bites.webp
 servings: 1
 prepTime: 12
-cookTime: 14
-totalTime: 26
+cookTime: 15
+totalTime: 27
 difficulty: 쉬움
 calories: 360
 protein: 42
@@ -71,11 +71,11 @@ storage: 바로 드시는 것이 좋습니다. 냉장 후 재가열하면 눅눅
 faqs:
 - question: 달걀 없이도 되나요?
   answer: 물이나 우유로 얇은 반죽을 만들어 입혀도 되지만, 잘 붙지는 않습니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 일부만 색이 옅은 이유는 뭔가요?
+  answer: 뒤집을 때 붙은 조각을 떼어 주세요. 두꺼운 조각 여러 개의 중심이 74°C에 도달했는지 확인하세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 튀김 기름을 크게 쓰지 않고 치킨이 땡길 때 잘 맞는 메뉴입니다.

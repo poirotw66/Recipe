@@ -5,8 +5,8 @@ description: 데니시, 아보카도, 돼지고기 소시지, 완전히 익힌 �
 coverImage: /images/recipes/sf-avocado-local-sausage-danish-open.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 25
+totalTime: 43
 difficulty: 보통
 calories: 580
 protein: 21
@@ -43,10 +43,14 @@ relatedIngredients:
 - 香腸
 - 水波蛋
 customAdditions: []
-faqs: []
+faqs:
+- question: 페이스트리 가장자리부터 색이 나면요?
+  answer: 얇은 조각은 일찍 확인하고 가장자리가 바삭하면 꺼내세요. 가운데까지 같은 색이 될 필요는 없어요.
+- question: 소시지는 미리 썰어 두나요?
+  answer: 생돼지고기 소시지는 통째로 중심이 71°C가 되도록 익힌 뒤 깨끗한 도마에서 썰어 달걀 양쪽에 놓으세요.
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
 - name: 데니시 페이스트리
   amount: '2'

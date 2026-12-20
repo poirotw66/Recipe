@@ -4,9 +4,9 @@ title: ごま鶏丼
 description: 鶏むねを醤油とごまで味付けして炒め、白ご飯にのせた一人分。香ばしく高タンパク。
 coverImage: /images/recipes/solo-sesame-chicken-rice.webp
 servings: 1
-prepTime: 10
+prepTime: 15
 cookTime: 12
-totalTime: 22
+totalTime: 27
 difficulty: かんたん
 calories: 480
 protein: 42
@@ -73,11 +73,11 @@ storage: 冷蔵1日。再加熱は濡れたキッチンペーパーをかけて�
 faqs:
 - question: 鶏ももで作れますか？
   answer: できます。よりジューシーですが、カロリーはやや高めです。
-- question: "白ごまを焦がさず加えるタイミングは？"
-  answer: "たれを煮詰めたら火を止めてから白ごまを混ぜます。熱いフライパンで炒め続けないようにします。"
+- question: ごまを焦がさないコツは？
+  answer: 火を通した鶏肉にたれが絡んだら火を止めます。ご飯にのせる直前に白ごまを和えます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ---
 
 ごま鶏丼は、筋トレ中の方にも向いた一人分丼です。

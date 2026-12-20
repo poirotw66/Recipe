@@ -4,9 +4,9 @@ title: エアフライヤーでレモン魚のフィレ
 description: 白身魚の切り身をレモンとハーブ風味でエアフライヤー調理。身はしっとり、酸味でさっぱり。一人分にぴったり。
 coverImage: /images/recipes/air-fryer-lemon-fish-fillet.webp
 servings: 1
-prepTime: 8
-cookTime: 12
-totalTime: 20
+prepTime: 10
+cookTime: 18
+totalTime: 28
 difficulty: かんたん
 calories: 280
 protein: 36
@@ -70,11 +70,11 @@ storage: 残った場合は、ふた付き容器に入れて2時間以内に冷�
 faqs:
 - question: バスケットにくっつきますか？
   answer: クッキングシートを敷くか油を刷ればくっつきにくくなります。ひっくり返すときは優しく。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: ブロッコリーに使う油は？
+  answer: 生魚に触れる前にレモンオイルを取り分け、そちらを小房に絡めます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-20"
 references:
   - label: "食品安全の参考"
     name: "Safe Minimum Internal Temperature Chart — FoodSafety.gov"

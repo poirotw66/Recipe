@@ -5,8 +5,8 @@ description: "卵3個のオムレツにハム、コーン、ミックスチー�
 coverImage: /images/recipes/sf-supreme-cheese-omelette.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: 普通
 calories: 510
 protein: 28
@@ -46,7 +46,7 @@ customAdditions:
   - バルサミコ別添え
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 卵
     amount: "3"
@@ -83,6 +83,8 @@ seasonings:
     amount: 1/4
     unit: 小さじ
 faqs:
-  - question: "ハム、コーン、チーズはいつ入れると折りたたみやすいですか？"
-    answer: "ハムとコーンを先に炒めます。卵が半熟になったら具材とチーズを中央に置いて折りたたみ、弱火でふたをして30秒加熱し、折り目に火が通ったことを確認します。通常の卵は白身と黄身が固まるまで加熱し、やわらかい仕上がりには殺菌済み卵を使います。"
+- question: ハム、コーン、チーズはいつ入れると折りたたみやすいですか？
+  answer: ハムとコーンを先に炒めます。卵が半熟になったら具材とチーズを中央に置いて折りたたみ、弱火でふたをして30秒加熱し、折り目に火が通ったことを確認します。通常の卵は白身と黄身が固まるまで加熱し、やわらかい仕上がりには殺菌済み卵を使います。
+- question: 折り目の火の通りは？
+  answer: 端を少し持ち上げて卵液が残っていないか見ます。弱火でふたをし、中心が固まって71°Cになるまで加熱します。
 ---

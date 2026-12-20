@@ -1,0 +1,7 @@
+---
+import clusters from "../data/ingredient-clusters.json";
+---
+<nav class="chip-row" aria-label="按食材挑做法">
+  {clusters.map(topic=><a class="chip note" href={"/ingredients/"+topic.slug+"/#choose"}>{topic.name}料理</a>)}
+</nav>
+<style>nav {margin-block:1rem}</style>

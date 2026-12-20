@@ -1,6 +1,7 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import lessons from "../../data/cooking-lessons.json";
+import clusters from "../../data/ingredient-clusters.json";
 import pairings from "../../data/recipe-pairings.json";
 import guides from "../../data/kitchen-guides.json";
 import topics from "../../data/troubleshooting.json";
@@ -61,6 +62,7 @@ const nextRecipe = pairing && allRecipes.find(item => item.slug === pairing.slug
 const relatedRecipes = getRelatedRecipes(allRecipes, recipe.slug, 4)
   .filter(item => item.slug !== nextRecipe?.slug).slice(0, 3);
 const note = recipe.data.kitchenNote;
+const cookingTopics = clusters.filter(group => group.choices.some(choice => choice.recipe === recipe.slug));
 const primaryIngredients = recipe.data.ingredients.slice(0, 4);
 const ingredientQuery = primaryIngredients.map((item) => item.name).join(",");
 const scenarioLinks = recipe.data.scenarios
@@ -167,6 +169,7 @@ const introTailLink = getRecipeIntroTailLink(
             <p>{note[1]}</p>
             <p>{note[2]}</p>
           </aside>}
+          {cookingTopics.map(group => <p><a href={"/ingredients/"+group.slug+"/#choose"}>{group.name}料理怎麼選？比較四種做法</a></p>)}
           {relatedGuides.map(guide => <p><a href={guide.path}>{guide.title}</a></p>)}
           <RecipeCredit locale="zh-TW" slug={recipe.slug} updated={recipe.data.updatedAt} />
           {Object.hasOwn(trials, recipe.slug) && <a href="#trial">參與本期試做，查看觀察重點 ↓</a>}

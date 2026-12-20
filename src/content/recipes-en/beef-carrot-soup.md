@@ -5,8 +5,8 @@ description: Beef and carrots simmered gently for a lightly sweet, warming soup�
 coverImage: /images/recipes/beef-carrot-soup.webp
 servings: 1
 prepTime: 12
-cookTime: 38
-totalTime: 50
+cookTime: 70
+totalTime: 82
 difficulty: Easy
 calories: 320
 protein: 28
@@ -46,29 +46,28 @@ tags:
 - Soup
 intro: Use chuck or small cubes of lean beef; blanch first, then simmer on low for a clearer broth.
 steps:
-- Cut 120 g beef into even 2–3 cm cubes; peel and chunk 1 carrot; peel 1/4 onion into bite-size pieces; keep 3 ginger slices ready.
-- Put beef in cold water; blanch on low until lots of foam rises; lift out, rinse in warm water, and drain (for a clearer broth).
-- "Pour 600 ml water into the pot; add beef and ginger. Bring to a boil over high heat, skim foam, cover, and simmer on low about 20 minutes."
-- Add carrot and onion; cover and simmer 15–18 minutes more until carrot is tender and beef pierces easily with a chopstick.
+- Cut a peeled carrot into 2 cm chunks and slice ¼ onion. On a separate board, cube 120 g beef. Wash hands and clean the board.
+- Cover the beef with cold water and bring to a boil. Lift out the beef, discard the water and clean the pot.
+- Return the beef with 600 ml fresh water and 3 slices of ginger. Bring to a boil, cover and simmer gently for about 40 minutes.
+- Once a chopstick enters the beef with slight resistance, add the carrot and onion. Cover and simmer for 15–20 minutes more until the beef is cooked through and both beef and carrot are tender.
 - Season with a pinch of salt to taste; finish with cracked black pepper or cilantro if you like, then serve.
 tips:
-  - "Cut the carrot smaller to finish in about 20 minutes total simmer after adding."
-  - "Made the night before and reheated, flavors meld—refrigerate until then."
-  - "Simmer the beef and ginger first, then add the carrot and onion; stop once the beef is easy to pierce and the carrot is tender so the vegetables do not fall apart."
+- The 70 minutes include blanching and bringing fresh water to a boil. Tougher cuts may take longer.
+- Keep the lid on and watch for small bubbles. A rolling boil can break the carrot apart.
 storage: Refrigerate and finish within 1–2 days; reheat to a full boil before serving.
 substitutions:
 - Daikon radish
 faqs:
-  - question: "Will the beef turn tough?"
-    answer: "Chuck or small cubes with a gentle simmer usually stay tender."
-  - question: "Can I skip the onion?"
-    answer: "Yes, but the broth will be less sweet—you can add 1 tsp sugar to balance."
+- question: What if the beef is still firm after 40 minutes?
+  answer: Keep simmering gently before adding the vegetables. Top up with hot water if the meat becomes exposed.
+- question: Carrot tender before the beef?
+  answer: Lift the carrot out, keep simmering the beef, then return the carrot to heat through before serving.
 relatedIngredients:
 - 牛肉
 - 紅蘿蔔
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - Scallions
 - Chili

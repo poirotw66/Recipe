@@ -5,8 +5,8 @@ description: Danish pastry, avocado, pork sausage, and fully cooked poached eggs
 coverImage: /images/recipes/sf-avocado-local-sausage-danish-open.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 25
+totalTime: 43
 difficulty: Medium
 calories: 580
 protein: 21
@@ -44,13 +44,13 @@ relatedIngredients:
 - 水波蛋
 customAdditions: []
 faqs:
-  - question: "Why do Taiwanese sausage and avocado pair well together?"
-    answer: "The savory-sweet, slightly garlicky sausage balances against the creamy, neutral richness of fresh avocado."
-  - question: "How should Danish bread be toasted to preserve buttery layers?"
-    answer: "Toast gently at 180°C (350°F) for 2-3 minutes to crisp the flaky exterior without burning the rich butter dough."
+- question: The Danish edges are browning early. Should I wait?
+  answer: Check thin slices early and remove them once the edges are crisp. The middle does not need to brown as much.
+- question: Can I slice the sausage before browning?
+  answer: Cook the pork sausages whole to 71°C in the center. Slice on a clean board and arrange beside the egg.
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
 - name: Danish pastries
   amount: '2'

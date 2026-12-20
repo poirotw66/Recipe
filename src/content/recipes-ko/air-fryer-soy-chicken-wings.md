@@ -4,9 +4,9 @@ title: 에어프라이어 간장 닭날개
 description: 닭날개를 간장과 맛술에 재워 에어프라이어로 구워 껍질은 바삭하고 속은 촉촉하게, 1인분 4개가 적당합니다.
 coverImage: /images/recipes/air-fryer-soy-chicken-wings.webp
 servings: 1
-prepTime: 12
-cookTime: 20
-totalTime: 32
+prepTime: 20
+cookTime: 21
+totalTime: 41
 difficulty: 보통
 calories: 420
 protein: 34
@@ -65,13 +65,13 @@ steps:
 - "날개마다 뼈를 피해 가장 두꺼운 살에 옆으로 온도계를 꽂습니다. 중심이 74°C가 될 때까지 익히며 확인하고 깨끗한 집게로 꺼냅니다."
 storage: 냉장 2일; 170°C에서 5분 재가열하세요.
 faqs:
-- question: 닭다리로 바꿔도 되나요?
-  answer: 가능합니다. 큐브로 자르고 굽는 시간을 3~5분 늘려 속까지 익히세요.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 큰 닭다리도 시간이 같나요?
+  answer: 닭날개 기준이에요. 큰 조각은 따로 익히고 뼈를 피해 각각 중심이 74°C에 도달했는지 확인하세요.
+- question: 온도계는 어디에 꽂나요?
+  answer: 뼈를 피해 두꺼운 살 옆으로 찔러 날개마다 중심이 74°C인지 확인하세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 에어프라이어 간장 닭날개는 주말에 혼자 술 한잔이나 드라마 보며 먹기 좋은 요리입니다.

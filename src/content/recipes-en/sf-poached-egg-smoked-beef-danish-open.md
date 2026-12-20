@@ -5,8 +5,8 @@ description: "Toasted Danish pastry is topped with smoked beef and poached eggs,
 coverImage: /images/recipes/sf-poached-egg-smoked-beef-danish-open.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 20
+totalTime: 38
 difficulty: Medium
 calories: 570
 protein: 32
@@ -45,7 +45,7 @@ customAdditions:
   - Balsamic on the side
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Danish pastry
     amount: "2"
@@ -76,9 +76,8 @@ seasonings:
     amount: '1'
     unit: tbsp
 faqs:
-  - question: "How can I keep the poached egg from wetting the Danish pastry?"
-    answer: "Toast and oil the cut side first, layer the smoked beef, and poach the egg last. About 3 minutes is a guide: keep the water at a gentle simmer, then lift and drain the egg when the white is set and the yolk reaches the desired doneness. Cook ordinary eggs until the yolk is firm, or use pasteurized eggs for a runny yolk."
-  - question: "How do I poach an egg into a neat oval shape without trailing whites?"
-    answer: "Add a splash of vinegar to barely simmering water and swirl into a whirlpool. Slide the cracked egg into the vortex center and poach gently for 3 minutes."
-
+- question: How can I keep the poached egg from wetting the Danish pastry?
+  answer: "Toast and oil the cut side first, layer the smoked beef, and poach the egg last. About 3 minutes is a guide: keep the water at a gentle simmer, then lift and drain the egg when the white is set and the yolk reaches the desired doneness. Cook ordinary eggs until the yolk is firm, or use pasteurized eggs for a runny yolk."
+- question: How can I drain the egg without tearing it?
+  answer: Lift it on a slotted spoon. Touch the underside of the spoon to a clean paper towel before moving the egg onto the beef.
 ---

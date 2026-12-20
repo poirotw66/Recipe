@@ -5,8 +5,8 @@ description: "달걀 3개로 만든 오믈렛에 햄, 옥수수, 모둠 치즈�
 coverImage: /images/recipes/sf-supreme-cheese-omelette.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: 보통
 calories: 510
 protein: 28
@@ -47,7 +47,7 @@ customAdditions:
   - 발사믹 별도 제공
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 달걀
     amount: "3"
@@ -84,6 +84,8 @@ seasonings:
     amount: 1/4
     unit: 작은술
 faqs:
-  - question: "햄, 옥수수, 치즈는 언제 넣어야 오믈렛을 접기 쉬운가요?"
-    answer: "햄과 옥수수를 먼저 볶으세요. 달걀이 반쯤 익으면 속재료와 치즈를 가운데 놓고 접은 뒤 약불에서 뚜껑을 덮고 30초 익히며 접힌 부분까지 익었는지 확인합니다. 일반 달걀은 흰자와 노른자가 모두 익을 때까지 조리하고, 더 부드러운 속을 원하면 살균란을 사용하세요."
+- question: 햄, 옥수수, 치즈는 언제 넣어야 오믈렛을 접기 쉬운가요?
+  answer: 햄과 옥수수를 먼저 볶으세요. 달걀이 반쯤 익으면 속재료와 치즈를 가운데 놓고 접은 뒤 약불에서 뚜껑을 덮고 30초 익히며 접힌 부분까지 익었는지 확인합니다. 일반 달걀은 흰자와 노른자가 모두 익을 때까지 조리하고, 더 부드러운 속을 원하면 살균란을 사용하세요.
+- question: 접힌 부분이 익었는지 어떻게 보나요?
+  answer: 끝을 살짝 들어 달걀물이 남았는지 보세요. 약불에서 뚜껑을 덮고 속이 굳어 중심이 71°C가 될 때까지 익히세요.
 ---

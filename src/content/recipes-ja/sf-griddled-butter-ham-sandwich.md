@@ -5,8 +5,8 @@ description: "バターを塗って焼いたロールパンに、ハム100g、�
 coverImage: /images/recipes/sf-griddled-butter-ham-sandwich.webp
 servings: 2
 prepTime: 18
-cookTime: 15
-totalTime: 33
+cookTime: 32
+totalTime: 50
 difficulty: 普通
 calories: 540
 protein: 24
@@ -48,7 +48,7 @@ customAdditions:
   - ピクルス追加
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: ロールパン
     amount: "2"
@@ -92,8 +92,8 @@ references:
     url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
     note: "通常の卵は白身と黄身が固まるまで加熱し、半熟にする場合は殺菌済み卵を使います。"
 faqs:
-  - question: "メープルシロップはいつかけますか？"
-    answer: "ハム、チーズ、卵をパンに重ねてから、材料欄のメープルシロップ大さじ2をかけます。ポテトウェッジは添えてください。"
-  - question: "卵黄を半熟にできますか？"
-    answer: "半熟にする場合は殺菌済み卵を使います。通常の卵は白身と黄身が固まるまで加熱してください。"
+- question: メープルシロップはいつかけますか？
+  answer: ハム、チーズ、卵をパンに重ねてから、材料欄のメープルシロップ大さじ2をかけます。ポテトウェッジは添えてください。
+- question: なぜポテトを先に焼きますか？
+  answer: オーブンで25〜30分かかります。裏返してから具の準備を始め、最後に一番大きいくし形の芋を確認します。
 ---

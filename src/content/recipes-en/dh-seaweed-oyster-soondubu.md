@@ -1,13 +1,12 @@
 ---
 title: Seaweed and Oyster Soondubu
 recipeId: dh-seaweed-oyster-soondubu
-description: A practical home recipe for Seaweed and Oyster Soondubu, with measured portions, clear heat cues, and
-  an order that matches the ingredients listed.
+description: "Make a spicy wakame and soft tofu stew for two, adding the oysters at the end."
 coverImage: /images/recipes/dh-seaweed-oyster-soondubu.webp
 servings: 2
 prepTime: 15
-cookTime: 20
-totalTime: 35
+cookTime: 25
+totalTime: 40
 difficulty: Medium
 calories: 230
 protein: 18
@@ -21,8 +20,7 @@ equipment:
 - Cutting board and knife
 tags:
 - Korean stew
-intro: This two-serving home recipe for Seaweed and Oyster Soondubu uses common ingredients, clear steps, and standard
-  cookware. Adjust the seasoning to taste.
+intro: "Let the seaweed flavor the broth first. Leave the tofu in large pieces and finish cooking the egg before adding the oysters."
 steps:
 - "Slice ½ onion and chop 1 scallion. Soak wakame according to the package and weigh out 15 g drained. Check 150 g shucked oysters for shell fragments, drain and refrigerate separately."
 - Heat a Korean stew pot or heavy-bottomed saucepan over medium heat. Add 1 tbsp toasted sesame oil, then sauté
@@ -35,9 +33,8 @@ steps:
 - "Bring to a boil over high heat and scatter in the oysters. Once boiling resumes, boil for at least 3 minutes until every oyster is cooked through."
 - "Taste with a clean spoon and add reserved soy sauce as needed. Garnish with scallion and 1 tsp sesame seeds. Serve hot."
 tips:
-- Cook the oysters until opaque and firm at the center, then stop to avoid shrinking them. Keep raw seafood and
-  ready-to-eat foods separate.
-- Use a pasteurized egg if serving the yolk soft; otherwise cook until both white and yolk are set.
+- Keep utensils used for raw oysters separate. Bring the broth back to a full boil after adding the oysters.
+- Have the wakame ready before heating the pot. Drain it well so the soaking liquid does not dilute the stock.
 storage: Serve fresh when possible. Refrigerate leftovers within 2 hours, use within 3–4 days, and reheat until
   steaming hot throughout (74°C / 165°F).
 substitutions: []
@@ -50,15 +47,13 @@ customAdditions:
 - chopped scallions
 - sesame seeds
 faqs:
-- question: Can I prep the ingredients ahead?
-  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and
-    cook shortly before serving for the best texture.
-- question: "How do I cook fresh oysters in soondubu so they stay plump and juicy?"
-  answer: "Rinse and drain oysters thoroughly. Drop them into the boiling soondubu during the final 45 seconds of cooking; turn off heat so residual clay-pot heat cooks them tenderly."
-
+- question: When does the boiling time start?
+  answer: After adding the shucked oysters, wait for the broth to return to a boil. Boil for at least 3 minutes and cook through. Residual heat alone is insufficient.
+- question: When should I taste for salt?
+  answer: Wait until the oysters have finished cooking. The broth gets saltier as the seaweed and oysters release their juices.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: soft tofu
   amount: '1'

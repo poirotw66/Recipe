@@ -4,9 +4,9 @@ title: 에어프라이어 레몬 생선 필레
 description: 흰살 생선을 레몬과 허브 향으로 에어프라이어에 구워 살은 부드럽고 상큼하게, 1인분에 딱 맞습니다.
 coverImage: /images/recipes/air-fryer-lemon-fish-fillet.webp
 servings: 1
-prepTime: 8
-cookTime: 12
-totalTime: 20
+prepTime: 10
+cookTime: 18
+totalTime: 28
 difficulty: 쉬움
 calories: 280
 protein: 36
@@ -70,11 +70,11 @@ storage: 남은 음식은 뚜껑 있는 용기에 담아 2시간 이내에 냉�
 faqs:
 - question: 바스켓에 붙나요?
   answer: 유산지를 깔거나 기름을 바르면 덜 붙고, 뒤집을 때 부드럽게 하면 됩니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 브로콜리에는 어떤 오일을 쓰나요?
+  answer: 생선을 만지기 전에 레몬 오일을 덜어 두었다가 브로콜리에 버무리세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-20"
 references:
   - label: "식품 안전 참고"
     name: "Safe Minimum Internal Temperature Chart — FoodSafety.gov"

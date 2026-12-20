@@ -4,9 +4,9 @@ recipeId: high-protein-tofu-steak-plate
 description: Pressed firm tofu pan-seared like a steak—high protein, moderate fat, filling for vegetarians too.
 coverImage: /images/recipes/high-protein-tofu-steak-plate.webp
 servings: 1
-prepTime: 12
-cookTime: 10
-totalTime: 22
+prepTime: 18
+cookTime: 15
+totalTime: 33
 difficulty: Easy
 calories: 280
 protein: 22
@@ -24,7 +24,7 @@ tags:
 - Tofu dishes
 tips:
 - Air fryer 190°C, 10 minutes, for a lower-oil version.
-
+- Press the slices under a flat plate for 15 minutes. A heavy weight can split the corners.
 substitutions: []
 relatedIngredients:
 - 豆腐
@@ -66,14 +66,13 @@ steps:
 - Plate tofu steaks with blanched broccoli on the side, sprinkle 1 tsp white sesame seeds, drizzle remaining pan sauce over tofu, and serve hot.
 storage: Refrigerate up to 2 days; re-crisp in a skillet 1 minute.
 faqs:
-- question: Can I add eggs?
-  answer: Keep tofu as the star; a fried egg on the side adds protein.
-- question: "How do I make a crispy tofu steak that does not absorb excess oil?"
-  answer: "Press firm tofu with a heavy plate for 20 minutes to expel moisture. Dust with cornstarch and sear over medium heat until all sides are golden and crusty."
-
+- question: What if the tofu sticks?
+  answer: Wait until the whole slice slides when nudged. Support it with a wide spatula before flipping.
+- question: What can I do during the tofu press?
+  answer: Mix the sauce and prepare the vegetables. Dry the tofu faces again just before searing.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ---
 
 A satisfying main for lacto-ovo vegetarians who want to feel full.

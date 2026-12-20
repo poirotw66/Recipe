@@ -4,9 +4,9 @@ title: 豚肉とピーマンのガーリック炒め
 description: 豚肉とピーマンをにんにく香りで強火炒め。一人分15分以内の夕食向け。
 coverImage: /images/recipes/leftover-meat-quick-stirfry.webp
 servings: 1
-prepTime: 6
-cookTime: 8
-totalTime: 14
+prepTime: 10
+cookTime: 10
+totalTime: 20
 difficulty: かんたん
 calories: 380
 protein: 28
@@ -23,8 +23,8 @@ tags:
 - 炒め物
 - 豚肉
 tips:
-- 牛肉薄切りでも可。色が変わったらすぐ火を止めると柔らかい。
 - 野菜の水気をよく切ってから炒めると、蒸れにくく歯ごたえが残ります。
+- 醤油と酒は最初に分け、それぞれ大さじ1/2を仕上げ用に清潔な器に取り置きます。
 substitutions: []
 relatedIngredients:
 - 豚肉
@@ -71,11 +71,11 @@ storage: できたてがおすすめ。冷蔵1日、再加熱は強火で1分ほ
 faqs:
 - question: ピーマンがない場合は？
   answer: パプリカ、セロリ、キャベツなどでも代用できます。
-- question: "野菜から水が出るときは？"
-  answer: "水気を切って少量ずつ炒め、フライパンの温度を保つと水っぽくなりにくいです。"
+- question: 仕上げに漬け汁を使えますか？
+  answer: 肉を漬ける前に仕上げ用の醤油と酒を分けておき、生肉に触れた液は捨てます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 手早く温かい主菜が欲しい一人暮らしの夜に便利です。

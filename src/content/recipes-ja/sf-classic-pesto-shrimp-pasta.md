@@ -5,8 +5,8 @@ description: "えびを焼いてジェノベーゼソースとゆで汁でパス
 coverImage: /images/recipes/sf-classic-pesto-shrimp-pasta.webp
 servings: 2
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 22
+totalTime: 40
 difficulty: 普通
 calories: 620
 protein: 32
@@ -42,7 +42,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: えび
     amount: "180"
@@ -77,6 +77,8 @@ seasonings:
     amount: 1/2
     unit: 小さじ
 faqs:
-  - question: "チーズはどのように分けて使いますか？"
-    answer: "火を止めて半量をパスタに和え、残り半量は盛り付けた後に振りかけます。"
+- question: チーズはどのように分けて使いますか？
+  answer: 火を止めて半量をパスタに和え、残り半量は盛り付けた後に振りかけます。
+- question: えびを戻すのはいつ？
+  answer: 先にゆで汁でバジルソースをのばし、麺に絡んでから加熱済みのえびとチーズの半量を加えます。
 ---

@@ -6,8 +6,8 @@ description: "Sear chicken and shrimp separately, then toss them with red bell
 coverImage: /images/recipes/sf-dawn-shrimp-chicken-linguine.webp
 servings: 1
 prepTime: 15
-cookTime: 15
-totalTime: 30
+cookTime: 24
+totalTime: 39
 difficulty: Medium
 calories: 660
 protein: 41
@@ -26,14 +26,13 @@ intro: "Sear the chicken and shrimp separately and set them aside. In the same
   pan, cook the garlic and bell pepper, make the tomato cream sauce, then toss
   everything with the pasta."
 steps:
-  - Cut the chicken breast into 2 cm pieces and pat dry. Devein and pat dry the
-    shrimp; slice the bell pepper and mince the garlic.
-  - "Cook 100 g pasta in boiling water until al dente as directed. Reserve 120 ml water before draining."
-  - "Meanwhile pan-fry chicken over medium with ½ tbsp olive oil. Flip and check with a thermometer. At 74°C in the thickest part, transfer to a clean plate."
-  - "Add the remaining ½ tbsp olive oil and cook shrimp on both sides until pearly and opaque. Clean the probe and check for 63°C in the center before removing."
-  - "Cook red pepper for 2 minutes and add garlic until fragrant. Stir in 1 tbsp tomato paste, smoked paprika and 60 ml pasta water. On very low heat gradually stir in 60 ml cream until smooth."
-  - "Toss the pasta, chicken and shrimp until hot. Thin with the remaining pasta water a spoonful at a time as needed. Off heat stir in 20 g grated cheese."
-  - Plate and serve warm.
+- Cut the chicken breast into 2 cm pieces and pat dry. Devein and pat dry the shrimp; slice the bell pepper and mince the garlic.
+- Cook 100 g pasta in boiling water until al dente as directed. Reserve 120 ml water before draining.
+- Meanwhile pan-fry chicken over medium with ½ tbsp olive oil. Flip and check with a thermometer. At 74°C in the thickest part, transfer to a clean plate.
+- Add the remaining ½ tbsp olive oil and cook shrimp on both sides until pearly and opaque. Clean the probe and check for 63°C in the center before removing.
+- Cook red pepper for 2 minutes and add garlic until fragrant. Stir in 1 tbsp tomato paste, smoked paprika and 60 ml pasta water. On very low heat gradually stir in 60 ml cream until smooth.
+- Toss the pasta, chicken and shrimp until hot. Thin with the remaining pasta water a spoonful at a time as needed. Off heat stir in 20 g grated cheese.
+- Add ⅛ tsp pepper. Taste and add up to ¼ tsp salt as needed. Serve hot.
 tips:
   - Cook the chicken to 165°F (74°C) and the shrimp to 145°F (63°C). Keep cooked
     portions separate from the plate used for raw chicken.
@@ -49,7 +48,7 @@ relatedIngredients:
   - Shredded cheese
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Chicken breast
     amount: "100"
@@ -94,11 +93,8 @@ seasonings:
     amount: 1/8
     unit: tsp
 faqs:
-  - question: Can I prep this ahead?
-    answer: You can slice the pepper ahead and refrigerate it. Cook the pasta,
-      chicken, and shrimp close to serving so the pasta does not absorb the sauce
-      or the shrimp overcook.
-  - question: "How do I prevent pink sauce (tomato cream) from curdling?"
-    answer: "Reduce tomato sauce over low heat first. Bring heavy cream to room temperature and whisk it gradually into the tomato base in small additions until velvety."
-
+- question: Can I prep this ahead?
+  answer: You can slice the pepper ahead and refrigerate it. Cook the pasta, chicken, and shrimp close to serving so the pasta does not absorb the sauce or the shrimp overcook.
+- question: Which goes in first, cheese or pasta water?
+  answer: Adjust the sauce with pasta water while tossing the linguine. Turn off the heat before folding in the shredded cheese.
 ---

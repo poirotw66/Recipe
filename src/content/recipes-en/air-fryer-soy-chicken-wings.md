@@ -4,9 +4,9 @@ recipeId: air-fryer-soy-chicken-wings
 description: Wings marinated in soy sauce and rice wine, then air-fried until the skin is crisp and the meat stays juicy—four wings per serving.
 coverImage: /images/recipes/air-fryer-soy-chicken-wings.webp
 servings: 1
-prepTime: 12
-cookTime: 20
-totalTime: 32
+prepTime: 20
+cookTime: 21
+totalTime: 41
 difficulty: Medium
 calories: 420
 protein: 34
@@ -65,13 +65,13 @@ steps:
 - "Insert a thermometer sideways into the thickest meat of each wing, avoiding bone. Keep cooking and checking until the centers reach 74°C. Remove with clean tongs."
 storage: Refrigerate up to 2 days; reheat at 170°C for 5 minutes.
 faqs:
-- question: Can I use drumsticks instead?
-  answer: Yes. Cut boneless thigh meat into chunks and add 3–5 minutes, checking that the center is fully cooked.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: Does a bigger drumstick take the same time?
+  answer: The timing here is for wings. Cook larger pieces separately and check each one for 74°C away from the bone.
+- question: Where should the probe go?
+  answer: Slide it into the thickest meat from the side, clear of the bone. Check each wing for 74°C.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 These wings work well for a weekend snack or an easy solo dinner, with no pot of frying oil to clean afterward.

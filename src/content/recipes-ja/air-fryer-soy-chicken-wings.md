@@ -4,9 +4,9 @@ title: エアフライヤーで醤油チキンウィング
 description: 手羽先を醤油と米酒に漬け込んでエアフライヤーで。皮はパリッと、身はジューシー。一人分4本ちょうど。
 coverImage: /images/recipes/air-fryer-soy-chicken-wings.webp
 servings: 1
-prepTime: 12
-cookTime: 20
-totalTime: 32
+prepTime: 20
+cookTime: 21
+totalTime: 41
 difficulty: 普通
 calories: 420
 protein: 34
@@ -65,13 +65,13 @@ steps:
 - "各手羽先の厚いところに骨を避けて横から温度計を差す。中心が74°Cになるまで加熱して測り直し、清潔なトングで取り出す。"
 storage: 冷蔵2日。再加熱はエアフライヤー170°Cで約5分。
 faqs:
-- question: 手羽ももで代用できますか？
-  answer: できます。角切りにして、加熱時間を3〜5分延ばし、中心まで火が通ったか確認してください。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: 大きな骨付き肉も同じ時間ですか？
+  answer: ここでは手羽を使います。大きな肉は別に加熱し、骨を避けて中心が74°Cに達したか一つずつ確認します。
+- question: 手羽先のどこを測りますか？
+  answer: 骨を避けて横から肉の厚い部分に温度計を入れ、一本ずつ中心が74°Cになったか確認します。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 週末の一杯やドラマを見ながらの夜食にちょうどよい、一人分の手羽先レシピです。

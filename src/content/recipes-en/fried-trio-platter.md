@@ -5,8 +5,8 @@ description: Fries, fried cod, and mozzarella sticks on one plate—shareable sn
 coverImage: /images/recipes/fried-trio-platter.webp
 servings: 2
 prepTime: 15
-cookTime: 22
-totalTime: 37
+cookTime: 30
+totalTime: 45
 difficulty: Medium
 calories: 720
 protein: 32
@@ -22,16 +22,15 @@ tags:
 - Snack
 - Fried
 tips:
-- Cheese sticks need a quick fry—about 1 minute—or they burst.
-- Drain vegetables well before cooking; excess water steams them and softens the texture.
+- Follow the cheese stick package for time and temperature. Keep the fish batter away from the cooked fries.
+- Pat the cod dry before dusting with flour. Let excess batter drip off before frying.
 substitutions:
 - Chicken nuggets
 faqs:
-- question: "What should I do if the vegetables release water?"
-  answer: "Drain them well and cook in batches so the pan stays hot instead of turning the vegetables soft and watery."
-- question: "What is the best frying order when cooking a multi-item platter?"
-  answer: "Fry in order of cleanest flavor: vegetables first, followed by starch (fries), and finish with seasoned proteins to keep oil clean and flavors distinct."
-
+- question: Which item goes in last?
+  answer: Fry the potatoes first and the cheese sticks second. Return the oil to 170°C before frying the battered cod.
+- question: Why skim the oil between batches?
+  answer: Loose crumbs burn before the next batch is done. Remove them with a dry skimmer and check the temperature again.
 relatedIngredients:
 - 雞蛋
 customAdditions: []
@@ -75,7 +74,7 @@ steps:
 storage: Best eaten immediately; cheese sticks harden when cold.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 The fried trio platter is for gatherings when you want several textures at once.

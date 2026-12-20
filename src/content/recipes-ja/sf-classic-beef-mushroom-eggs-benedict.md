@@ -5,8 +5,8 @@ description: "焼いたロールパンに炒めたきのこ、牛肉、ポーチ
 coverImage: /images/recipes/sf-classic-beef-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 35
+totalTime: 55
 difficulty: 普通
 calories: 620
 protein: 34
@@ -46,7 +46,7 @@ customAdditions:
   - バルサミコ別添え
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: ハード系パン
     amount: '2'
@@ -93,6 +93,8 @@ seasonings:
     amount: "1"
     unit: 大さじ
 faqs:
-  - question: "卵はいつポーチし、ロールパンに余分な水分をつけないためには？"
-    answer: "約3分は目安です。湯温や同時にゆでる卵の数で時間が変わるため、白身が固まり黄身が流れる状態を見て取り出し、水気を切って温めた牛肉にのせます。きのこの水分は先に煮詰めます。通常の卵は黄身が固まるまで加熱し、半熟には殺菌済み卵を使います。"
+- question: 卵はいつポーチし、ロールパンに余分な水分をつけないためには？
+  answer: 約3分は目安です。湯温や同時にゆでる卵の数で時間が変わるため、白身が固まり黄身が流れる状態を見て取り出し、水気を切って温めた牛肉にのせます。きのこの水分は先に煮詰めます。通常の卵は黄身が固まるまで加熱し、半熟には殺菌済み卵を使います。
+- question: パンがきのこの汁を吸わないようにするには？
+  answer: フライパンできのこの水分を飛ばし、焼き色のついた具だけをパンにのせ、その上に牛肉を重ねます。
 ---

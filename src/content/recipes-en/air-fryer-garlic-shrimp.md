@@ -4,9 +4,9 @@ recipeId: air-fryer-garlic-shrimp
 description: Large shrimp marinated with garlic and air-fried until springy and sweet—great with rice or salad.
 coverImage: /images/recipes/air-fryer-garlic-shrimp.webp
 servings: 1
-prepTime: 10
-cookTime: 8
-totalTime: 18
+prepTime: 15
+cookTime: 10
+totalTime: 25
 difficulty: Easy
 calories: 240
 protein: 32
@@ -67,11 +67,11 @@ storage: Best fresh; reheated shrimp turn tough overnight.
 faqs:
 - question: Can I use frozen shrimp?
   answer: Yes—thaw completely and pat very dry or they’ll steam and weep.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: What if my shrimp vary in size?
+  answer: Group them by size. Lift out the smaller ones with clean tongs once the thickest part is pearly and opaque.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 From prep to plate in under 20 minutes—a solid weeknight option.

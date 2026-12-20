@@ -4,9 +4,9 @@ title: エアフライヤーで作るガーリック豚ロース
 description: 豚ロース1枚をにんにく醤油だれに漬け、エアフライヤーで焼く一人分のおかず。キャベツを添えてご飯と一緒に。
 coverImage: /images/recipes/air-fryer-garlic-pork-chop.webp
 servings: 1
-prepTime: 10
-cookTime: 17
-totalTime: 27
+prepTime: 15
+cookTime: 20
+totalTime: 35
 difficulty: かんたん
 calories: 480
 protein: 38
@@ -73,11 +73,11 @@ storage: できたてが一番おいしいです。冷蔵1日。再加熱はエ�
 faqs:
 - question: エアフライヤーがない場合は？
   answer: フライパンに少量の油をひき、両面3〜4分は目安として焼きます。最も厚い部分が63°C（145°F）に達したことを温度計で確認し、少なくとも3分休ませてください。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間は目安です。最も厚い部分の中心温度を確認し、63°C（145°F）に届かなければ2～3分ずつ追加して、達した後は少なくとも3分休ませます。"
+- question: いつから休ませますか？
+  answer: 最も厚い部分の中心が63°Cに達してから取り出し、少なくとも3分休ませます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 references:
   - label: 食品安全の参考
     name: Safe Minimum Internal Temperature Chart — FoodSafety.gov

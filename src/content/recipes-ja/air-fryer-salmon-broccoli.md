@@ -1,12 +1,12 @@
 ---
 recipeId: air-fryer-salmon-broccoli
 title: エアフライヤーでサーモンとブロッコリー
-description: エアフライヤーでサーモンとブロッコリーを一人分。20分・ほぼ手放しの高タンパク夕食。一人暮らしの減量メインにも。
+description: サーモンを皮側を下にして8分焼き、ブロッコリーを加えてさらに約6分。下準備と予熱を含めて約23分です。
 coverImage: /images/recipes/air-fryer-salmon-broccoli.webp
 servings: 1
 prepTime: 6
-cookTime: 14
-totalTime: 20
+cookTime: 17
+totalTime: 23
 difficulty: かんたん
 calories: 430
 protein: 34
@@ -59,17 +59,17 @@ substitutions:
 - サバ
 - アスパラガス
 faqs:
-- question: エアフライヤーがなくても作れますか？
-  answer: オーブン190°Cで約15分焼いても代用できます。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: 厚い切り身はどこを測りますか？
+  answer: 一番厚い部分に横から温度計を入れ、中心が63°Cになるまで必要なら1〜2分ずつ追加で焼きます。
+- question: ブロッコリーを後から入れる理由は？
+  answer: 小房は魚より早く焼き色がつきます。サーモンを先に8分焼いてから加えます。
 relatedIngredients:
 - サーモン
 - ブロッコリー
 - にんにく
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - 細切り肉
 - エビ

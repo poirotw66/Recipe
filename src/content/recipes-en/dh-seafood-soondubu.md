@@ -1,13 +1,12 @@
 ---
 title: Seafood Soondubu
 recipeId: dh-seafood-soondubu
-description: A practical home recipe for Seafood Soondubu, with measured portions, clear heat cues, and an order
-  that matches the ingredients listed.
+description: "A two-serving soft tofu stew with clam broth, shrimp, squid and egg."
 coverImage: /images/recipes/dh-seafood-soondubu.webp
 servings: 2
 prepTime: 15
-cookTime: 20
-totalTime: 35
+cookTime: 28
+totalTime: 43
 difficulty: Medium
 calories: 260
 protein: 22
@@ -21,20 +20,14 @@ equipment:
 - Cutting board and knife
 tags:
 - Korean stew
-intro: This two-serving home recipe for Seafood Soondubu uses common ingredients, clear steps, and standard cookware.
-  Adjust the seasoning to taste.
+intro: "Start with purged clams. Set the cooked clams aside while you poach the seafood and spoon the tofu into the broth. Return them at the end."
 steps:
-- 'Prep: purge clams 200 g and rinse; peel 6 shrimp leaving tails on; clean squid 150 g, remove innards, rinse,
-  and cut into rings; slice ½ onion into strips and cut 1 scallion into sections; portion 1 tbsp minced garlic,
-  1.5 tbsp Korean chili paste (gochujang), 1 tbsp soy sauce, and 1 tbsp Korean sesame oil separately.'
-- Preheat a Korean spicy stew pot or thick-bottomed small pot over medium heat for 1 minute. Add 1 tbsp Korean sesame
-  oil, sauté 1 tbsp minced garlic and onion strips until translucent, then add 1.5 tbsp gochujang and stir until
-  fragrant and the oil turns red (about 1 minute; do not scorch).
-- "Bring 400 ml broth to a boil and add the clams. Boil 3–5 minutes after they open. Remove cooked clams and discard any that remain closed."
-- "Taste with a clean spoon, adding up to 1 tbsp soy sauce gradually. Cook shrimp and squid in the broth until the shrimp turn pearly white and squid is fully cooked."
-- Lower the heat. Scoop 1 pack soft tofu in large chunks into the center of the pot. Gently push along the edge
-  so broth flows over the tofu without vigorous stirring (simmer 2 more minutes until piping hot).
-- "Add 1 egg, cover and cook on low until white and yolk set. Return cooked clams and heat through. Sprinkle with scallions and 1 tsp sesame seeds."
+- "Prep: rinse 200 g pre-purged clams; peel 6 shrimp leaving tails on; clean squid 150 g, remove innards, rinse, and cut into rings; slice ½ onion into strips and cut 1 scallion into sections; portion 1 tbsp minced garlic, 1.5 tbsp Korean chili paste (gochujang), 1 tbsp soy sauce, and 1 tbsp Korean sesame oil separately."
+- Preheat a Korean spicy stew pot or thick-bottomed small pot over medium heat for 1 minute. Add 1 tbsp Korean sesame oil, sauté 1 tbsp minced garlic and onion strips until translucent, then add 1.5 tbsp gochujang and stir until fragrant and the oil turns red (about 1 minute; do not scorch).
+- Bring 400 ml broth to a boil and add the clams. Boil 3–5 minutes after they open. Remove cooked clams and discard any that remain closed.
+- Taste with a clean spoon, adding up to 1 tbsp soy sauce gradually. Cook shrimp and squid in the broth until the shrimp turn pearly white and squid is fully cooked.
+- Lower the heat. Scoop 1 pack soft tofu in large chunks into the center of the pot. Gently push along the edge so broth flows over the tofu without vigorous stirring (simmer 2 more minutes until piping hot).
+- Add 1 egg, cover and cook on low until white and yolk set. Return cooked clams and heat through. Sprinkle with scallions and 1 tsp sesame seeds.
 tips:
 - Discard clams that remain closed after cooking. Add the tofu near the end and move it gently so it stays in large
   pieces.
@@ -52,14 +45,12 @@ customAdditions:
 - sesame seeds
 faqs:
 - question: Can I prep the ingredients ahead?
-  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and
-    cook shortly before serving for the best texture.
-- question: "How do I make aromatic red broth for seafood soondubu without fishiness?"
-  answer: "Bloom gochugaru in sesame oil with minced garlic until aromatic, then pour in anchovy-kelp stock. Simmer soft tofu for 3 minutes, adding clams and shrimp at the very end until just opened."
-
+  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and cook shortly before serving for the best texture.
+- question: How do I keep the tofu in large pieces?
+  answer: Lower the heat and spoon it into the center. Move broth around the edges instead of stirring through the tofu.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: soft tofu
   amount: '1'

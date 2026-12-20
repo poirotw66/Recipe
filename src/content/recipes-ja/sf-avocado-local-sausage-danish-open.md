@@ -5,8 +5,8 @@ description: デニッシュ、アボカド、豚肉ソーセージ、十分に�
 coverImage: /images/recipes/sf-avocado-local-sausage-danish-open.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 25
+totalTime: 43
 difficulty: 普通
 calories: 580
 protein: 21
@@ -43,10 +43,14 @@ relatedIngredients:
 - 香腸
 - 水波蛋
 customAdditions: []
-faqs: []
+faqs:
+- question: デニッシュの縁だけ先に色づいたら？
+  answer: 薄いものは早めに確認し、縁がカリッとしたら取り出します。中央まで同じ色にする必要はありません。
+- question: ソーセージは先に切りますか？
+  answer: 豚肉の生ソーセージは丸ごと中心が71°Cになるまで焼きます。清潔なまな板で切り、卵の両側に並べます。
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
 - name: デニッシュ
   amount: '2'
@@ -66,23 +70,23 @@ ingredients:
   isCore: true
 seasonings:
 - name: オリーブオイル
-  amount: 小さじ1
-  unit: ''
+  amount: "1"
+  unit: 小さじ
 - name: 無塩バター
-  amount: '5'
+  amount: "5"
   unit: g
 - name: 白ワインビネガー
-  amount: 小さじ1
-  unit: ''
+  amount: "1"
+  unit: 小さじ
 - name: 塩
-  amount: 小さじ1/8
-  unit: ''
+  amount: 1/8
+  unit: 小さじ
 - name: 黒こしょう
-  amount: 小さじ1/8
-  unit: ''
+  amount: 1/8
+  unit: 小さじ
 - name: チリパウダー
-  amount: 小さじ1/4
-  unit: ''
+  amount: 1/4
+  unit: 小さじ
 ---
 
 デニッシュ、アボカド、豚肉ソーセージ、十分に火を通したポーチドエッグを合わせる二人分です。ソーセージの中心温度を確認してから組み立てます。

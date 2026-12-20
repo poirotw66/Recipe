@@ -1,6 +1,7 @@
 ---
 import { weeklyLabel } from "../lib/navigation";
 import PantryGrid from "./PantryGrid.astro";
+import IngredientTopics from "./IngredientTopics.astro";
 import guides from "../data/kitchen-guides.json";
 import RecipeCard from "./RecipeCard.astro";
 import DinnerPicker from "./DinnerPicker.astro";
@@ -139,6 +140,7 @@ const topicHubsInlineLinks = content.topicHubsInlineLinkRefs
         <h2 id="kitchen-guides">備料與下鍋指南</h2>
       </div>
       <nav class="chip-row" aria-label="料理工具"><a class="chip note" href="/guides/">料理知識庫</a><a class="chip note" href="/tools/compare/">食譜比較</a><a class="chip note" href="/tools/cost/">料理成本計算機</a></nav>
+      <IngredientTopics />
       <ul class="guide-list">
         <li><a href="/tools/substitutions/">
           <img src="/pantry/tofu.webp" alt="" width="72" height="64" loading="lazy" />

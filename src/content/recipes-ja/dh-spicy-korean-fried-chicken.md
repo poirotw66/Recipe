@@ -1,12 +1,12 @@
 ---
 title: 韓国風旨辛チキン
 recipeId: dh-spicy-korean-fried-chicken
-description: 分量と火加減の目安を示した、家庭で作る韓国風旨辛チキンのレシピです。材料表に沿って順に調理できます。
+description: "鶏もも肉を二度揚げし、玉ねぎとねぎの入った甘辛いはちみつだれを絡めます。"
 coverImage: /images/recipes/dh-spicy-korean-fried-chicken.webp
 servings: 2
 prepTime: 40
-cookTime: 25
-totalTime: 65
+cookTime: 35
+totalTime: 75
 difficulty: むずかしい
 calories: 540
 protein: 31
@@ -21,7 +21,7 @@ equipment:
 - 網ラック
 tags:
 - フライドチキン
-intro: 手に入りやすい食材と家庭用の調理器具を使う、2人分の韓国風旨辛チキンレシピです。味付けは好みに合わせて調整してください。
+intro: "下味をつける間にたれを合わせます。次の分を揚げる間、最初の分を広げて油を切れるよう網を用意します。"
 steps:
 - 鶏もも肉 250gを一口大（約3～4cm）に切り、キッチンペーパーで表面の水分を十分に拭き取る。
 - 塩 少々、コショウ粉 少々、ごま油 大さじ1でもみ込み、冷蔵庫で30分漬け込む。
@@ -44,11 +44,13 @@ customAdditions:
 - 刻みネギ
 - ごま
 faqs:
-- question: 材料を先に準備できますか？
-  answer: 調味料を量り、食材を切っておくことはできます。傷みやすい食材は早めに冷蔵し、食感を保つため食べる直前に調理してください。
+- question: 辛くない分も作れますか？
+  answer: 二度揚げして中まで火が通った肉を清潔な網に取り分け、残りだけに辛いたれを絡めます。
+- question: 衣をカリッと保つには？
+  answer: 網に重ならないように並べて蒸気を逃がし、二度揚げを終えてからたれを絡めます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 鶏もも肉
   amount: '250'

@@ -5,8 +5,8 @@ description: "소고기 미트볼을 구워 선드라이 토마토, 미트소스
 coverImage: /images/recipes/sf-homestyle-meat-sauce-penne-with-meatballs.webp
 servings: 2
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 25
+totalTime: 43
 difficulty: 보통
 calories: 680
 protein: 36
@@ -44,7 +44,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 소고기 미트볼
     amount: "160"
@@ -83,5 +83,9 @@ seasonings:
   - name: 미트 소스
     amount: "180"
     unit: g
-faqs: []
+faqs:
+- question: 치즈가 뭉치면요?
+  answer: 불을 끄고 뜨거운 면수를 한 숟가락 넣어 소스를 푼 뒤 남은 치즈를 넣으세요.
+- question: 미트볼이 부서지지 않게 하려면요?
+  answer: 펜네에 소스를 먼저 버무리고 익힌 미트볼을 마지막에 넣어 숟가락으로 살살 굴리세요.
 ---

@@ -5,8 +5,8 @@ description: "Butter-griddled bread rolls layered with 100 g ham, cheese, and fr
 coverImage: /images/recipes/sf-griddled-butter-ham-sandwich.webp
 servings: 2
 prepTime: 18
-cookTime: 15
-totalTime: 33
+cookTime: 32
+totalTime: 50
 difficulty: Medium
 calories: 540
 protein: 24
@@ -48,7 +48,7 @@ customAdditions:
   - Pickle slices
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: bread roll
     amount: "2"
@@ -92,8 +92,8 @@ references:
     url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
     note: "The chart advises cooking eggs until the white and yolk are firm; use pasteurized eggs for runny or lightly cooked eggs."
 faqs:
-  - question: "When should I add the maple syrup?"
-    answer: "Assemble the ham, cheese, and egg sandwich first, then drizzle the listed 2 tbsp maple syrup over it. Serve the wedges alongside."
-  - question: "Can I leave the egg yolks runny?"
-    answer: "Use pasteurized eggs for runny yolks. Cook ordinary eggs until both the white and yolk are firm."
+- question: When should I add the maple syrup?
+  answer: Assemble the ham, cheese, and egg sandwich first, then drizzle the listed 2 tbsp maple syrup over it. Serve the wedges alongside.
+- question: Why start with the potato wedges?
+  answer: They need 25–30 minutes in the oven. Start the sandwich filling after turning them, then test the largest wedge before serving.
 ---

@@ -5,8 +5,8 @@ description: 오크라에 마늘 오일을 바른 뒤 에어프라이어로 구�
 coverImage: /images/recipes/air-fryer-garlic-okra.webp
 servings: 1
 prepTime: 8
-cookTime: 10
-totalTime: 18
+cookTime: 12
+totalTime: 20
 difficulty: 쉬움
 calories: 120
 protein: 4
@@ -61,11 +61,11 @@ storage: 바로 드세요. 다음 날 재가열하면 부드러워질 수 있습
 faqs:
 - question: 끈적한 식감이 싫다면?
   answer: 굽는 시간을 2분 정도 늘리면 표면이 더 바삭해져 점성이 덜 느껴집니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 어디를 찔러 익었는지 보나요?
+  answer: 끝은 먼저 부드러워져요. 꼭지 바로 아래 두꺼운 곳을 찔러 보세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 에어프라이어 마늘 오크라는 여름 채소를 빠르게 1인 반찬으로 만들기 좋습니다.

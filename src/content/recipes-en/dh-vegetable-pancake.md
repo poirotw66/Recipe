@@ -1,13 +1,12 @@
 ---
 title: Luffa Vegetable Pancake
 recipeId: dh-vegetable-pancake
-description: A practical home recipe for Luffa Vegetable Pancake, with measured portions, clear heat cues, and an
-  order that matches the ingredients listed.
+description: "Two thin vegetable pancakes with shredded luffa, carrot and onion."
 coverImage: /images/recipes/dh-vegetable-pancake.webp
 servings: 2
 prepTime: 20
-cookTime: 15
-totalTime: 35
+cookTime: 20
+totalTime: 40
 difficulty: Medium
 calories: 340
 protein: 9
@@ -21,8 +20,7 @@ equipment:
 - mixing bowl
 tags:
 - pancake
-intro: This two-serving home recipe for Luffa Vegetable Pancake uses common ingredients, clear steps, and standard
-  cookware. Adjust the seasoning to taste.
+intro: "Salt the luffa for five minutes, then drain it. Divide the batter evenly so both pancakes cook at the same rate."
 steps:
 - "Peel and shred 150 g loofah. Mix with ⅛ tsp salt, rest 5 minutes and squeeze dry. Shred 30 g carrot and thinly slice ½ onion."
 - "Combine 150 g flour, 1 egg, ⅛ tsp salt and 100 ml cold water until no dry flour remains. Rest for 10 minutes and reserve 20 ml cold water."
@@ -46,15 +44,13 @@ customAdditions:
 - chopped scallions
 - sesame seeds
 faqs:
-- question: Can I prep the ingredients ahead?
-  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and
-    cook shortly before serving for the best texture.
-- question: "How do I achieve an extra-crispy exterior on Korean vegetable pancakes?"
-  answer: "Mix pancake batter with ice-cold water or sparkling water and coat veggies lightly. Pour into sizzling oil, spread thinly, and press down with a spatula after flipping."
-
+- question: Why is the middle so thick?
+  answer: Untangle the vegetable strips and spread them toward the rim before the batter sets.
+- question: Why drain the luffa before mixing?
+  answer: The shreds release water after salting. Drain them separately so the second pancake stays as thick as the first.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: loofah
   amount: '150'

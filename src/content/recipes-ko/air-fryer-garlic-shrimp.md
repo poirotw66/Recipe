@@ -4,9 +4,9 @@ title: 에어프라이어 마늘 새우
 description: 마늘에 재운 큰 새우를 에어프라이어로 구워 탱탱하고 달큰하게. 밥이나 샐러드와 잘 어울립니다.
 coverImage: /images/recipes/air-fryer-garlic-shrimp.webp
 servings: 1
-prepTime: 10
-cookTime: 8
-totalTime: 18
+prepTime: 15
+cookTime: 10
+totalTime: 25
 difficulty: 쉬움
 calories: 240
 protein: 32
@@ -67,11 +67,11 @@ storage: 바로 드시는 것이 좋습니다. 새우는 하루 지나 재가열
 faqs:
 - question: 냉동 새우도 되나요?
   answer: 가능하지만 완전히 해동하고 물기를 충분히 제거해야 굽기가 좋습니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 새우 크기가 다르면요?
+  answer: 크기별로 나눠 놓고 가장 두꺼운 곳까지 진줏빛을 띠며 불투명해진 작은 새우부터 깨끗한 집게로 꺼내세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 준비부터 완성까지 20분 안쪽으로 끝나는 평일 저녁 메뉴입니다.

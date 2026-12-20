@@ -1,4 +1,5 @@
 ---
+import IngredientTopics from "../../components/IngredientTopics.astro";
 import StaticArticleLayout from "../../layouts/StaticArticleLayout.astro";
 import classics from "../../data/kitchen-guides.json";
 import lessons from "../../data/cooking-lessons.json";
@@ -11,6 +12,7 @@ const covers = new Map((await getCollection("recipes")).map(r=>[r.slug,r.data.co
   <nav class="chip-row" aria-label="按主題閱讀">
     {groups.map((group,i)=><a class="chip note" href={"#lesson-"+i}>{group}</a>)}
   </nav>
+  <IngredientTopics />
   {groups.map((group,i)=><section id={"lesson-"+i}>
     <h2>{group}</h2>
     {all.filter(g=>g.group===group).map(g=><a class="lesson" href={g.path}>

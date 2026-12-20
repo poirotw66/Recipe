@@ -5,8 +5,8 @@ description: "牛肉ミートボールを焼き、ドライトマト、ミート
 coverImage: /images/recipes/sf-homestyle-meat-sauce-penne-with-meatballs.webp
 servings: 2
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 25
+totalTime: 43
 difficulty: 普通
 calories: 680
 protein: 36
@@ -44,7 +44,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 牛肉ミートボール
     amount: "160"
@@ -83,5 +83,9 @@ seasonings:
   - name: ミートソース
     amount: "180"
     unit: g
-faqs: []
+faqs:
+- question: チーズが固まったら？
+  answer: 火を止め、熱いゆで汁をひとさじ加えてソースをのばしてから残りのチーズを混ぜます。
+- question: 肉団子を崩さないためには？
+  answer: 先にペンネをソースと和えます。火を通した肉団子を最後に戻し、スプーンでそっと転がします。
 ---

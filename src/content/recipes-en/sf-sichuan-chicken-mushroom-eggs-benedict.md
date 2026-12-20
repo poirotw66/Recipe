@@ -5,8 +5,8 @@ description: "Toasted rolls are layered with sautéed mushrooms, Sichuan chicken
 coverImage: /images/recipes/sf-sichuan-chicken-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 30
+totalTime: 50
 difficulty: Medium
 calories: 590
 protein: 36
@@ -49,7 +49,7 @@ customAdditions:
   - House chili sauce
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Crusty bread
     amount: '2'
@@ -96,9 +96,8 @@ seasonings:
     amount: "1"
     unit: tbsp
 faqs:
-  - question: "When should I return the Sichuan chicken to the pan?"
-    answer: "Reduce the mushrooms and keep them warm first. Reheat the cooked chicken in the same skillet with the listed 1/2 tsp chili flakes, then keep it warm; poach the eggs separately at the end and drain before assembly. If reheating refrigerated leftovers, bring the center to 165°F (74°C), per USDA FSIS."
-  - question: "How do I balance spicy Sichuan chicken sauce with rich hollandaise?"
-    answer: "Mix chili oil and Sichuan pepper oil with light soy sauce, black vinegar, and crushed peanuts. Drizzle sparingly over shredded chicken to contrast hollandaise."
-
+- question: When should I return the Sichuan chicken to the pan?
+  answer: Reduce the mushrooms and keep them warm first. Reheat the cooked chicken in the same skillet with the listed 1/2 tsp chili flakes, then keep it warm; poach the eggs separately at the end and drain before assembly. If reheating refrigerated leftovers, bring the center to 165°F (74°C), per USDA FSIS.
+- question: How can I keep the spicy chicken from soaking the bread?
+  answer: Lift the heated chicken out of its juices and layer it over the sautéed mushrooms. Spoon the hollandaise over the eggs last.
 ---

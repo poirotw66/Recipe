@@ -5,8 +5,8 @@ description: "A two-serving plate of Orange Danish, ready-to-eat sous-vide steak
 coverImage: /images/recipes/sf-orange-danish-sous-vide-steak.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: Medium
 calories: 680
 protein: 42
@@ -43,7 +43,7 @@ customAdditions:
   - Balsamic on the side
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Danish pastry
     amount: "2"
@@ -75,8 +75,8 @@ seasonings:
     amount: "2"
     unit: tbsp
 faqs:
-  - question: Can I use raw steak for this recipe?
-    answer: This recipe uses fully cooked, ready-to-eat sous-vide steak and does not give a time and temperature for sous-vide cooking raw steak. Do not use these steps as a raw-steak cooking method.
-  - question: Can I leave the egg yolks runny?
-    answer: Use pasteurized eggs for runny yolks. Cook ordinary eggs until both the white and yolk are firm.
+- question: Can I use raw steak for this recipe?
+  answer: This recipe uses fully cooked, ready-to-eat sous-vide steak and does not give a time and temperature for sous-vide cooking raw steak. Do not use these steps as a raw-steak cooking method.
+- question: How do I slice the reheated steak?
+  answer: Find the long fibers and cut across them. Rotate the steak where the grain changes direction.
 ---

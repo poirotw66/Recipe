@@ -1,12 +1,12 @@
 ---
 title: Rice Cooker Steamed Egg over Rice
 recipeId: microwave-steamed-egg-rice
-description: Cook rice and silky steamed egg together—drizzle soy over the egg and eat with rice in one bowl.
+description: "Steam two eggs with 180 ml water in a shallow bowl, then spoon the custard over hot cooked rice."
 coverImage: /images/recipes/microwave-steamed-egg-rice.webp
 servings: 1
 prepTime: 5
-cookTime: 12
-totalTime: 17
+cookTime: 22
+totalTime: 27
 difficulty: Easy
 calories: 400
 protein: 18
@@ -22,8 +22,8 @@ tags:
 - Quick
 - Steamed egg
 tips:
-- Cover the egg bowl with vented film for a smoother surface.
-- Spread chilled rice or cooked noodles before cooking so they separate instead of clumping and take on sauce evenly.
+- Skim surface bubbles. A small heatproof plate set loosely over the bowl catches drips from the lid.
+- A shallow bowl gives the custard a more even depth. Keep the steam vent clear.
 substitutions: []
 relatedIngredients:
 - 白飯
@@ -48,7 +48,7 @@ seasonings:
 - name: Salt
   amount: pinch
   unit: ''
-intro: Egg-to-water ratio about 1:1.5; strain for a finer custard; steaming with rice saves time.
+intro: Strain two eggs mixed with 180 ml water into a shallow bowl. Steam separately and spoon over one bowl of hot rice.
 steps:
 - "Keep 1 bowl of hot cooked rice warm. Follow your cooker instructions to add steaming water to the inner or outer pot as appropriate and fit a steaming rack."
 - "Beat 2 eggs and gently mix with 180 ml water and a pinch of salt."
@@ -59,13 +59,13 @@ steps:
 - "Spoon onto the hot rice. Add up to 1 tbsp soy sauce a little at a time to taste."
 storage: Best fresh; steamed egg weeps if refrigerated.
 faqs:
-- question: No rice cooker?
-  answer: Steam over boiling water, medium heat 12 minutes, off heat 3 minutes.
-- question: "Can I prepare this ahead of time?"
-  answer: "Yes. Refrigerate the cooked starch and toppings separately, then reheat and combine just before serving for better texture."
+- question: When do I start timing the eggs?
+  answer: Check 12–15 minutes after steam appears. If the center is liquid, keep steaming until set and 71°C in the middle.
+- question: What is the 180 ml for?
+  answer: Mix it into the eggs. Add separate steaming water according to your cooker instructions.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 One of the laziest reliable meals in a small rental kitchen.

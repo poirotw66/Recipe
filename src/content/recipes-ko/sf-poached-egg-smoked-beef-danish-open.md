@@ -5,8 +5,8 @@ description: "구운 데니시 페이스트리에 훈제 소고기와 수란을 
 coverImage: /images/recipes/sf-poached-egg-smoked-beef-danish-open.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 20
+totalTime: 38
 difficulty: 보통
 calories: 570
 protein: 32
@@ -44,7 +44,7 @@ customAdditions:
   - 발사믹 별도 제공
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 데니시 페이스트리
     amount: "2"
@@ -75,6 +75,8 @@ seasonings:
     amount: '1'
     unit: 큰술
 faqs:
-  - question: "수란 때문에 데니시 페이스트리가 눅눅해지지 않게 하려면 어떻게 하나요?"
-    answer: "데니시 페이스트리 단면을 먼저 굽고 올리브 오일을 바른 뒤 훈제 소고기를 올리세요. 수란은 마지막에 만듭니다. 약 3분은 참고 시간입니다. 물은 약하게 끓이고 흰자가 익고 노른자가 원하는 정도가 되면 건져 물기를 빼세요. 일반 달걀은 노른자까지 익히고, 반숙은 살균란을 사용하세요."
+- question: 수란 때문에 데니시 페이스트리가 눅눅해지지 않게 하려면 어떻게 하나요?
+  answer: 데니시 페이스트리 단면을 먼저 굽고 올리브 오일을 바른 뒤 훈제 소고기를 올리세요. 수란은 마지막에 만듭니다. 약 3분은 참고 시간입니다. 물은 약하게 끓이고 흰자가 익고 노른자가 원하는 정도가 되면 건져 물기를 빼세요. 일반 달걀은 노른자까지 익히고, 반숙은 살균란을 사용하세요.
+- question: 수란이 터지지 않게 물기를 빼려면요?
+  answer: 구멍 국자로 건져 국자 바닥만 깨끗한 키친타월에 살짝 댄 뒤 훈제 쇠고기에 얹으세요.
 ---

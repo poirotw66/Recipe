@@ -1,13 +1,12 @@
 ---
 title: Seafood Pancake
 recipeId: dh-seafood-pancake
-description: A practical home recipe for Seafood Pancake, with measured portions, clear heat cues, and an order
-  that matches the ingredients listed.
+description: "Two thin seafood pancakes in a 26 cm pan, with squid, shrimp and scallions."
 coverImage: /images/recipes/dh-seafood-pancake.webp
 servings: 2
-prepTime: 15
-cookTime: 15
-totalTime: 30
+prepTime: 20
+cookTime: 20
+totalTime: 40
 difficulty: Advanced
 calories: 450
 protein: 21
@@ -21,8 +20,7 @@ equipment:
 - mixing bowl
 tags:
 - pancake
-intro: This two-serving home recipe for Seafood Pancake uses common ingredients, clear steps, and standard cookware.
-  Adjust the seasoning to taste.
+intro: "Give the batter ten minutes to rest. Pat the seafood dry while you wait so the edges of the pancakes crisp up."
 steps:
 - "Chop 1 scallion. On a separate board clean and dice 150 g squid. Peel, tail and devein 6 shrimp, dice, pat dry and refrigerate."
 - "Mix 150 g all-purpose flour, 1 egg, ¼ tsp salt and 120 ml cold water until no dry flour remains. Rest 10 minutes."
@@ -48,15 +46,13 @@ customAdditions:
 - chopped scallions
 - sesame seeds
 faqs:
-- question: Can I prep the ingredients ahead?
-  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and
-    cook shortly before serving for the best texture.
-- question: "How do I get crisp edges on Korean seafood pancakes without overcooking seafood?"
-  answer: "Dry diced squid and shrimp thoroughly before mixing into cold batter. Use generous oil in a hot pan, spread thinly, and drizzle a spoon of oil along pan edges after flipping."
-
+- question: What if only the edges brown?
+  answer: Lower the heat. Cook until the center reaches 71°C, with opaque shrimp and fully cooked squid.
+- question: Why make two pancakes?
+  answer: A thin layer lets the center set before the edges scorch. Spread the seafood evenly across both portions.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: squid
   amount: '150'

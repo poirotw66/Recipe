@@ -4,9 +4,9 @@ recipeId: airfryer-garlic-chicken-broccoli
 description: Garlic-marinated chicken breast air-fried with broccoli for a clean, straightforward main.
 coverImage: /images/recipes/airfryer-garlic-chicken-broccoli.webp
 servings: 2
-prepTime: 10
-cookTime: 15
-totalTime: 25
+prepTime: 15
+cookTime: 17
+totalTime: 32
 difficulty: Medium
 calories: 340
 protein: 35
@@ -60,19 +60,19 @@ storage: Refrigerate up to 1 day; re-crisp about 3 minutes in the air fryer.
 substitutions:
 - Chicken tenderloin works; shorten time by about 2 minutes.
 faqs:
-- question: No air fryer?
-  answer: Pan-sear the chicken, then cover and steam 1 minute to finish.
+- question: The basket is too small. What should I cook first?
+  answer: Cook the broccoli first and move it to a clean plate. Cook the chicken separately to 74°C in the center. Allow extra time for two batches.
 - question: Will broccoli dry out?
   answer: A light oil toss and moderate time keeps it tender.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: Can I lift the florets out early?
+  answer: Keep them separate from raw chicken. Any floret exposed to raw juices must also reach 74°C.
 relatedIngredients:
 - 雞胸肉
 - 青花菜
 - 蒜頭
 featured: false
 publishedAt: '2026-06-10'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - King oyster mushrooms
 - Baby corn

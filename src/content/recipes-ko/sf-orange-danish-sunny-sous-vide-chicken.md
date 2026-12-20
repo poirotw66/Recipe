@@ -5,8 +5,8 @@ description: "완전히 익혀 바로 먹을 수 있는 수비드 닭고기와 �
 coverImage: /images/recipes/sf-orange-danish-sunny-sous-vide-chicken.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: 보통
 calories: 620
 protein: 43
@@ -43,7 +43,7 @@ customAdditions:
   - 발사믹 별도 제공
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 데니시 페이스트리
     amount: "2"
@@ -75,8 +75,8 @@ seasonings:
     amount: "2"
     unit: 큰술
 faqs:
-  - question: 생닭을 사용해도 되나요?
-    answer: 이 요리는 완전히 익혀 바로 먹을 수 있는 수비드 닭고기를 사용합니다. 생닭 수비드 조리 시간과 온도는 안내하지 않으므로 이 단계를 생닭 조리에 사용하지 마세요.
-  - question: 달걀 노른자를 흐르게 익혀도 되나요?
-    answer: 반숙으로 먹으려면 살균 달걀을 사용하세요. 일반 달걀은 흰자와 노른자가 굳을 때까지 익히세요.
+- question: 생닭을 사용해도 되나요?
+  answer: 이 요리는 완전히 익혀 바로 먹을 수 있는 수비드 닭고기를 사용합니다. 생닭 수비드 조리 시간과 온도는 안내하지 않으므로 이 단계를 생닭 조리에 사용하지 마세요.
+- question: 두께가 다른 닭가슴살을 어떻게 나누나요?
+  answer: 데운 닭가슴살의 두꺼운 쪽부터 비스듬히 썰고 두 접시에 양 끝 조각을 섞어 담으세요.
 ---

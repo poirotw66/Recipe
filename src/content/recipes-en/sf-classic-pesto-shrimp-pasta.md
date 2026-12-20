@@ -5,8 +5,8 @@ description: "Sear shrimp, toss with pesto and pasta water, then finish the past
 coverImage: /images/recipes/sf-classic-pesto-shrimp-pasta.webp
 servings: 2
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 22
+totalTime: 40
 difficulty: Medium
 calories: 620
 protein: 32
@@ -42,7 +42,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: shrimp
     amount: "180"
@@ -77,9 +77,8 @@ seasonings:
     amount: 1/2
     unit: tsp
 faqs:
-  - question: "How should I divide the cheese?"
-    answer: "Fold half into the pasta off the heat, then sprinkle the remaining half over the plated pasta."
-  - question: "How do I infuse seafood flavor into the pesto pasta glaze?"
-    answer: "Deglaze the pan drippings from seared shrimp with two tablespoons of pasta water. Turn off heat before stirring in pesto so seafood essence enriches the sauce."
-
+- question: How should I divide the cheese?
+  answer: Fold half into the pasta off the heat, then sprinkle the remaining half over the plated pasta.
+- question: When should the shrimp go back in?
+  answer: Loosen the pesto with pasta water first. Toss in the cooked shrimp and half the cheese once the sauce coats the pasta.
 ---

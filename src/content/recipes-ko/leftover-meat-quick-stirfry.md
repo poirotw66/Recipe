@@ -4,9 +4,9 @@ title: 돼지고기 피망 빠른 볶음
 description: 돼지고기와 피망을 마늘 향으로 센 불에 볶아 15분 안에 끝내는 1인 저녁.
 coverImage: /images/recipes/leftover-meat-quick-stirfry.webp
 servings: 1
-prepTime: 6
-cookTime: 8
-totalTime: 14
+prepTime: 10
+cookTime: 10
+totalTime: 20
 difficulty: 쉬움
 calories: 380
 protein: 28
@@ -23,8 +23,8 @@ tags:
 - 볶음
 - 돼지고기
 tips:
-- 소고기 채도 가능하며 색이 변하면 바로 건집니다.
 - 채소의 물기를 충분히 빼고 볶아야 수분이 많이 생기지 않고 식감이 살아납니다.
+- 간장과 맛술은 처음에 나누고 각각 반 큰술을 깨끗한 그릇에 덜어 마무리용으로 두세요.
 substitutions: []
 relatedIngredients:
 - 돼지고기
@@ -71,11 +71,11 @@ storage: 바로 드시고, 냉장 1일 후 센 불에 1분 재가열.
 faqs:
 - question: 피망이 없으면?
   answer: 파프리카·셀러리·양배추로 대체할 수 있습니다.
-- question: "채소에서 물이 많이 나오면 어떻게 하나요?"
-  answer: "물기를 빼고 나누어 볶아 팬의 온도를 유지하면 물이 생기고 흐물해지는 것을 줄일 수 있습니다."
+- question: 마무리에 재운 양념을 써도 되나요?
+  answer: 고기를 재우기 전에 간장과 맛술을 따로 덜어 두세요. 생고기가 닿은 양념은 버립니다.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ---
 
 혼자 사는 날 신선한 고기 반찬을 빨리 만들 때 유용합니다.

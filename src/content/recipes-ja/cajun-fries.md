@@ -4,9 +4,9 @@ title: ケイジャンスパイスポテトフライ
 description: じゃがいもを揚げてケイジャンスパイスをまとわせた、外はカリッと中はホクホクの副菜やおつまみ。
 coverImage: /images/recipes/cajun-fries.webp
 servings: 1
-prepTime: 12
+prepTime: 22
 cookTime: 18
-totalTime: 30
+totalTime: 40
 difficulty: 普通
 calories: 380
 protein: 5
@@ -61,12 +61,14 @@ storage: 揚げたてが最良。翌日は軟らかくなります。
 substitutions:
 - さつまいもの棒切り
 faqs:
-- question: "野菜から水が出るときは？"
-  answer: "水気を切って少量ずつ炒め、フライパンの温度を保つと水っぽくなりにくいです。"
+- question: 重ねるとしんなりするのはなぜ？
+  answer: 蒸気で表面が湿ります。重ねずに油を切ってから香辛料をまぶします。
+- question: 香辛料はいつまぶしますか？
+  answer: じゃがいもを水にさらす間に乾いたボウルで混ぜておき、二度揚げして油を切ったらすぐに和えます。
 relatedIngredients: []
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions: []
 ---
 

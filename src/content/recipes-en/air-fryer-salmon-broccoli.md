@@ -1,12 +1,12 @@
 ---
 title: Air-Fryer Salmon with Broccoli
 recipeId: air-fryer-salmon-broccoli
-description: One serving of air-fried salmon and broccoli—20 minutes, little stovetop time, high-protein dinner for renters watching fat intake.
+description: Air-fry salmon skin-side down for 8 minutes, then add broccoli for about 6 minutes. Allow 23 minutes including prep and preheating.
 coverImage: /images/recipes/air-fryer-salmon-broccoli.webp
 servings: 1
 prepTime: 6
-cookTime: 14
-totalTime: 20
+cookTime: 17
+totalTime: 23
 difficulty: Easy
 calories: 430
 protein: 34
@@ -59,17 +59,17 @@ substitutions:
 - Mackerel
 - Asparagus
 faqs:
-- question: Can I make this without an air fryer?
-  answer: Use a 190°C oven and roast about 15 minutes instead.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Start with the stated time and check the thickest piece. Add 2–3 minutes at a time rather than extending the cook in one large jump."
+- question: How do I check a thick fillet?
+  answer: Insert the probe from the side into the thickest part. Cook to 63°C, checking again every 1–2 minutes if needed.
+- question: Why add the broccoli later?
+  answer: Small florets brown faster than the fillet. Give the salmon an eight-minute head start.
 relatedIngredients:
 - 鮭魚
 - 青花菜
 - 蒜頭
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - Shredded pork
 - Shrimp

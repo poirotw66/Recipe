@@ -4,9 +4,9 @@ recipeId: cajun-fries
 description: Double-fried potato sticks tossed in Cajun spice—crisp outside, fluffy inside.
 coverImage: /images/recipes/cajun-fries.webp
 servings: 1
-prepTime: 12
+prepTime: 22
 cookTime: 18
-totalTime: 30
+totalTime: 40
 difficulty: Medium
 calories: 380
 protein: 5
@@ -27,11 +27,10 @@ tips:
 substitutions:
 - Sweet potato fries
 faqs:
-- question: "What should I do if the vegetables release water?"
-  answer: "Drain them well and cook in batches so the pan stays hot instead of turning the vegetables soft and watery."
-- question: "How do I keep Cajun fries crispy long after cooking?"
-  answer: "Soak sliced potatoes in cold water for 15 minutes to wash off surface starch, pat completely dry, and dust lightly with cornstarch and oil before air-frying."
-
+- question: Why do fries soften in a pile?
+  answer: Trapped steam softens the crust. Drain in a single layer before tossing with spices.
+- question: When should the spices go on?
+  answer: Mix the spices in a dry bowl during the soak. Toss the fries in it right after draining the second fry.
 relatedIngredients: []
 customAdditions: []
 ingredients:
@@ -70,7 +69,7 @@ steps:
 storage: Best eaten fresh; leftovers soften overnight.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 Cajun fries are a crowd-pleasing side or snack with a kick.

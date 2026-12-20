@@ -4,9 +4,9 @@ recipeId: air-fryer-garlic-pork-chop
 description: A single pork loin chop seasoned with garlic-soy marinade and air-fried, served with shredded cabbage and rice.
 coverImage: /images/recipes/air-fryer-garlic-pork-chop.webp
 servings: 1
-prepTime: 10
-cookTime: 17
-totalTime: 27
+prepTime: 15
+cookTime: 20
+totalTime: 35
 difficulty: Easy
 calories: 480
 protein: 38
@@ -73,11 +73,11 @@ storage: Best fresh; refrigerate up to 1 day; reheat at 160°C for 3 minutes.
 faqs:
 - question: No air fryer?
   answer: Pan-sear with a little oil; 3–4 minutes per side is only a starting estimate. Check the thickest part reaches 63°C (145°F), then rest for at least 3 minutes.
-- question: "How should I adjust the air-frying time for different thicknesses?"
-  answer: "Timing varies with chop thickness and the air fryer. Check the center of the thickest part from the side; it should reach 63°C (145°F) and rest for at least 3 minutes. If it has not reached the target, air-fry for 2–3 more minutes and check again."
+- question: When does the rest start?
+  answer: Start the three-minute rest once the thickest part reaches 63°C and the chop is out of the fryer.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 references:
   - label: Food-safety guidance
     name: Safe Minimum Internal Temperature Chart — FoodSafety.gov

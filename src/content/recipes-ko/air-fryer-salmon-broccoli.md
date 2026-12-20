@@ -1,12 +1,12 @@
 ---
 recipeId: air-fryer-salmon-broccoli
 title: 에어프라이어 연어와 브로콜리
-description: 에어프라이어로 연어와 브로콜리를 1인분 조리하는 고단백 저녁으로, 기름 연기가 적고 손이 덜 가는 다이어트 메인에 잘 맞습니다.
+description: 연어 껍질을 아래로 놓고 8분간 구운 다음 브로콜리를 넣어 약 6분 더 익혀요. 손질과 예열까지 약 23분 걸려요.
 coverImage: /images/recipes/air-fryer-salmon-broccoli.webp
 servings: 1
 prepTime: 6
-cookTime: 14
-totalTime: 20
+cookTime: 17
+totalTime: 23
 difficulty: 쉬움
 calories: 430
 protein: 34
@@ -59,17 +59,17 @@ substitutions:
 - 고등어
 - 아스파라거스
 faqs:
-- question: 에어프라이어가 없어도 되나요?
-  answer: 오븐 190°C에서 약 15분 굽으면 비슷하게 할 수 있습니다.
-- question: "재료 두께가 다르면 조리 시간을 어떻게 조절하나요?"
-  answer: "표시된 시간에 먼저 확인하고 가장 두꺼운 부분의 익힘을 봅니다. 필요하면 2~3분씩 추가하세요."
+- question: 두꺼운 연어는 어떻게 확인하나요?
+  answer: 가장 두꺼운 부분에 옆으로 온도계를 넣고 중심이 63°C가 될 때까지 필요하면 1~2분씩 더 익히세요.
+- question: 브로콜리는 왜 나중에 넣나요?
+  answer: 작은 송이가 연어보다 빨리 갈색으로 변해요. 연어를 먼저 8분간 익힌 뒤 넣으세요.
 relatedIngredients:
 - 연어
 - 브로콜리
 - 마늘
 featured: true
 publishedAt: '2026-05-29'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - 채 썬 고기
 - 새우

@@ -5,8 +5,8 @@ description: "버터를 발라 구운 롤빵에 햄 100g, 치즈, 프라이드 �
 coverImage: /images/recipes/sf-griddled-butter-ham-sandwich.webp
 servings: 2
 prepTime: 18
-cookTime: 15
-totalTime: 33
+cookTime: 32
+totalTime: 50
 difficulty: 보통
 calories: 540
 protein: 24
@@ -48,7 +48,7 @@ customAdditions:
   - 피클 추가
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 롤빵
     amount: "2"
@@ -92,8 +92,8 @@ references:
     url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
     note: "일반 달걀은 흰자와 노른자가 굳을 때까지 익히고, 반숙에는 살균 달걀을 사용하세요."
 faqs:
-  - question: "메이플 시럽은 언제 넣나요?"
-    answer: "햄, 치즈, 달걀을 빵에 올려 조립한 다음 재료표의 메이플 시럽 2큰술을 뿌리고 감자 웨지를 곁들입니다."
-  - question: "달걀 노른자를 반숙으로 익혀도 되나요?"
-    answer: "반숙으로 먹으려면 살균 달걀을 사용하세요. 일반 달걀은 흰자와 노른자가 굳을 때까지 익히세요."
+- question: 메이플 시럽은 언제 넣나요?
+  answer: 햄, 치즈, 달걀을 빵에 올려 조립한 다음 재료표의 메이플 시럽 2큰술을 뿌리고 감자 웨지를 곁들입니다.
+- question: 감자를 먼저 굽는 이유는요?
+  answer: 오븐에서 25~30분 걸려요. 중간에 감자를 뒤집고 샌드위치 속을 준비한 뒤 가장 큰 감자 조각이 익었는지 확인하세요.
 ---

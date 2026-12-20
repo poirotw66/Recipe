@@ -5,8 +5,8 @@ description: 鶏むねを角切りにして粉をまぶしエアフライヤー�
 coverImage: /images/recipes/air-fryer-crispy-chicken-bites.webp
 servings: 1
 prepTime: 12
-cookTime: 14
-totalTime: 26
+cookTime: 15
+totalTime: 27
 difficulty: かんたん
 calories: 360
 protein: 42
@@ -71,11 +71,11 @@ storage: できたてがおすすめ。冷蔵後は軟らかくなりやすい�
 faqs:
 - question: 卵なしでもできますか？
   answer: 水や牛乳で薄い衣液を作ってつけてもよいですが、付きにくくなります。
-- question: "厚みが違う食材の加熱時間はどう調整しますか？"
-  answer: "表示時間で一度確認し、最も厚い部分の火通りを見ます。必要なら2～3分ずつ追加してください。"
+- question: 白い部分が残るのは？
+  answer: 裏返す時にくっついた肉を離します。厚いものを数個選び、中心が74°Cに達したことを確認します。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 大きな鍋で揚げずに、罪悪感少なめでチキンが食べたい夜に向いています。

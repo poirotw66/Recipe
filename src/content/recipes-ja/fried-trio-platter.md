@@ -5,8 +5,8 @@ description: ポテトフライ・揚げタラ・チーズスティックを一�
 coverImage: /images/recipes/fried-trio-platter.webp
 servings: 2
 prepTime: 15
-cookTime: 22
-totalTime: 37
+cookTime: 30
+totalTime: 45
 difficulty: 普通
 calories: 720
 protein: 32
@@ -59,19 +59,21 @@ steps:
 - "油を170°Cに戻す。タラに粉と衣を順につけて余分な衣を落とし、分けて両面2〜3分ずつ揚げる。中心が63°Cになれば清潔なトングで取り出す。残った粉と衣は捨てる。"
 - 三種類を分けて盛り、熱いうちにケチャップやマスタードを添える。
 tips:
-- チーズは揚げすぎると皮が破れて中身が漏れます。
-- 野菜の水気をよく切ってから炒めると、蒸れにくく歯ごたえが残ります。
+- チーズスティックは袋の温度と時間に従い、魚の衣は揚げたポテトから離します。
+- たらの水分を拭いて薄く粉をまぶし、余分な衣を落としてから揚げます。
 storage: 揚げたてが最良。チーズは冷めると硬くなります。
 substitutions:
 - チキンナゲット
 faqs:
-- question: "野菜から水が出るときは？"
-  answer: "水気を切って少量ずつ炒め、フライパンの温度を保つと水っぽくなりにくいです。"
+- question: 最後に揚げるのは？
+  answer: ポテト、チーズスティックの順で揚げ、油を170°Cに戻してから衣をつけたたらを揚げます。
+- question: 揚げかすを取るのはなぜ？
+  answer: 次の具材より先に焦げるためです。乾いた網じゃくしですくい、油温を再確認します。
 relatedIngredients:
 - 卵
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 customAdditions: []
 ---
 

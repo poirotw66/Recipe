@@ -5,8 +5,8 @@ description: "구운 롤빵에 볶은 버섯, 구운 소고기, 수란을 올리
 coverImage: /images/recipes/sf-classic-beef-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 35
+totalTime: 55
 difficulty: 보통
 calories: 620
 protein: 34
@@ -47,7 +47,7 @@ customAdditions:
   - 발사믹 별도 제공
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 식사용 빵
     amount: '2'
@@ -94,6 +94,8 @@ seasonings:
     amount: "1"
     unit: 큰술
 faqs:
-  - question: "수란은 언제 만들고 롤빵에 물기가 묻지 않게 하려면 어떻게 하나요?"
-    answer: "약 3분은 기준일 뿐이며 물 온도와 함께 넣는 달걀 수에 따라 시간이 달라집니다. 흰자가 익고 노른자가 흐를 때 건져 물기를 뺀 뒤 따뜻한 소고기 위에 올리세요. 버섯의 수분은 먼저 졸입니다. 일반 달걀은 노른자까지 익히고, 반숙은 살균란을 사용하세요."
+- question: 수란은 언제 만들고 롤빵에 물기가 묻지 않게 하려면 어떻게 하나요?
+  answer: 약 3분은 기준일 뿐이며 물 온도와 함께 넣는 달걀 수에 따라 시간이 달라집니다. 흰자가 익고 노른자가 흐를 때 건져 물기를 뺀 뒤 따뜻한 소고기 위에 올리세요. 버섯의 수분은 먼저 졸입니다. 일반 달걀은 노른자까지 익히고, 반숙은 살균란을 사용하세요.
+- question: 버섯 때문에 빵이 눅눅해지지 않으려면요?
+  answer: 팬에서 버섯의 물기를 날린 뒤 노릇한 버섯만 빵에 올리고 그 위에 쇠고기를 얹으세요.
 ---

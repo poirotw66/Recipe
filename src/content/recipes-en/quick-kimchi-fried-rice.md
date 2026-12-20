@@ -4,9 +4,9 @@ recipeId: quick-kimchi-fried-rice
 description: Kimchi and rice stir-fried fast—tangy, spicy, one-person dinner in about ten minutes.
 coverImage: /images/recipes/quick-kimchi-fried-rice.webp
 servings: 1
-prepTime: 5
-cookTime: 8
-totalTime: 13
+prepTime: 3
+cookTime: 7
+totalTime: 10
 difficulty: Easy
 calories: 440
 protein: 12
@@ -24,8 +24,8 @@ tags:
 - Quick
 - Fried rice
 tips:
-- Save kimchi brine—add 1 tbsp while frying for extra punch.
-- Spread chilled rice or cooked noodles before cooking so they separate instead of clumping and take on sauce evenly.
+- Cook the kimchi until its liquid evaporates before adding rice.
+- Move the cooked egg to a clean plate before frying the kimchi so it stays in soft pieces.
 substitutions:
 - Korean spicy cabbage kimchi
 relatedIngredients:
@@ -60,21 +60,21 @@ seasonings:
   unit: tsp
 intro: Kimchi is salty—use little soy sauce; fluff rice first so it doesn’t clump.
 steps:
-- "Fluff 1 bowl cooked rice by hand or spatula (chilled rice clumps less); dice 80 g kimchi small and reserve 1 tbsp kimchi brine if you have it."
-- Beat 1 egg with a pinch of salt until even.
-- "Heat 1 tbsp olive oil in a skillet over medium-high; pour in egg and scramble into soft curds in about 30 seconds; set aside."
-- "In the same pan over medium heat, stir-fry kimchi 1 minute until tangy aroma is clear."
-- "Add rice and toss quickly 1–2 minutes until grains separate and pick up light golden spots."
-- "Drizzle 1 tsp soy sauce around the rim. If dry add 1 tsp kimchi brine. Return eggs and stir-fry until hot. If using chilled rice, check that the center reaches 74°C. Sprinkle 1 tsp sesame seeds."
+- Break up a bowl of rice with a spatula. Drain and chop 80 g kimchi, reserving a little juice.
+- Beat one egg without salt. The kimchi and soy sauce season the rice.
+- Heat 1 tbsp olive oil over medium-high heat. Scramble the egg until fully set and transfer to a clean plate.
+- In the same pan over medium heat, stir-fry kimchi 1 minute until tangy aroma is clear.
+- Spread out the rice, then stir-fry for 2–3 minutes. Break up clumps with the edge of the spatula.
+- Drizzle 1 tsp soy sauce around the rim. If dry add 1 tsp kimchi brine. Return eggs and stir-fry until hot. If using chilled rice, check that the center reaches 74°C. Sprinkle 1 tsp sesame seeds.
 storage: Best fresh; if reheating next day, splash a little water.
 faqs:
-- question: Rice too wet?
-  answer: Cool fresh rice 10 minutes before frying—less moisture, less sticking.
-- question: "Can I prepare this ahead of time?"
-  answer: "Yes. Refrigerate the cooked starch and toppings separately, then reheat and combine just before serving for better texture."
+- question: Should all the kimchi juice go in?
+  answer: Only add a teaspoon if the rice looks dry. When the pan is still wet, spread the rice out first.
+- question: What if there are cold clumps?
+  answer: Break them up and keep cooking. Reheated rice must reach 74°C in the center.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-07-30"
+updatedAt: "2026-12-20"
 ---
 
 Tangy and bold—one of the fastest dinners when you have kimchi on hand.

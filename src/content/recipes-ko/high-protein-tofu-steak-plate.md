@@ -4,9 +4,9 @@ title: 고단백 두부 스테이크
 description: 단단한 두부를 눌러 물기를 빼고 팬에 구워 단백질은 높고 기름은 적게, 채식으로도 든든합니다.
 coverImage: /images/recipes/high-protein-tofu-steak-plate.webp
 servings: 1
-prepTime: 12
-cookTime: 10
-totalTime: 22
+prepTime: 18
+cookTime: 15
+totalTime: 33
 difficulty: 쉬움
 calories: 280
 protein: 22
@@ -24,7 +24,7 @@ tags:
 - 두부 요리
 tips:
 - 에어프라이어 190°C 10분으로 더 적은 기름 버전도 가능합니다.
-
+- 납작한 접시로 15분간 눌러 주세요. 너무 무거우면 두부 모서리가 부서져요.
 substitutions: []
 relatedIngredients:
 - 두부
@@ -66,12 +66,13 @@ steps:
 - 두부를 접시에 담고 옆에 데친 브로콜리를 올리고 흰깨 1작은술을 뿌립니다. 팬에 남은 소스를 두부에 뿌리고 뜨거울 때 드세요.
 storage: 냉장 2일. 재가열은 프라이팬에 1분 구우면 됩니다.
 faqs:
-- question: 달걀로 대체할 수 있나요?
-  answer: 이 요리는 두부가 중심이나, 프라이 달걀을 추가해 단백질을 늘릴 수 있습니다.
-
+- question: 두부가 팬에 붙으면요?
+  answer: 살짝 밀어 한 덩어리로 움직일 때까지 기다렸다가 넓은 뒤집개로 받쳐 뒤집으세요.
+- question: 두부 물기를 빼는 동안 뭘 준비하나요?
+  answer: 양념을 섞고 채소를 손질하세요. 굽기 직전에 두부 양면의 물기를 한 번 더 닦아 주세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ---
 
 계란·유제품을 먹는 채식자도 든든히 먹을 수 있는 메인입니다.

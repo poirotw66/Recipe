@@ -5,8 +5,8 @@ description: "Brown the beef meatballs, then toss with sun-dried tomatoes, meat 
 coverImage: /images/recipes/sf-homestyle-meat-sauce-penne-with-meatballs.webp
 servings: 2
 prepTime: 18
-cookTime: 18
-totalTime: 36
+cookTime: 25
+totalTime: 43
 difficulty: Medium
 calories: 680
 protein: 36
@@ -44,7 +44,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: beef meatballs
     amount: "160"
@@ -84,8 +84,8 @@ seasonings:
     amount: "180"
     unit: g
 faqs:
-  - question: "How do I make meatballs tender and juicy without falling apart?"
-    answer: "Combine ground meat with milk-soaked breadcrumbs, egg, and salt. Mix until tacky and sear all sides before simmering in sauce."
-  - question: "How do I balance acidity in homemade tomato meat sauce?"
-    answer: "Sauté finely diced onions and carrots patiently until deeply golden and sweet before pouring in canned tomatoes."
+- question: What if the cheese clumps?
+  answer: Take the pan off the heat. Loosen the sauce with a spoonful of hot pasta water before adding more cheese.
+- question: How do I keep the meatballs intact?
+  answer: Toss the penne with the sauce first. Return the cooked meatballs last and nudge them through the sauce with a spoon.
 ---

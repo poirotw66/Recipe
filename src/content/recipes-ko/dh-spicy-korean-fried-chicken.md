@@ -1,12 +1,12 @@
 ---
 title: 매콤한 한국식 치킨
 recipeId: dh-spicy-korean-fried-chicken
-description: 재료 분량과 불 조절 기준을 정리한 가정식 매콤한 한국식 치킨 레시피입니다. 재료 목록과 조리 순서가 맞도록 구성했습니다.
+description: "닭다리살을 두 번 튀겨 양파와 대파를 넣은 매콤한 꿀 소스에 버무려요."
 coverImage: /images/recipes/dh-spicy-korean-fried-chicken.webp
 servings: 2
 prepTime: 40
-cookTime: 25
-totalTime: 65
+cookTime: 35
+totalTime: 75
 difficulty: 어려움
 calories: 540
 protein: 31
@@ -21,7 +21,7 @@ equipment:
 - 식힘망
 tags:
 - 치킨
-intro: 구하기 쉬운 재료와 가정용 조리도구로 만드는 2인분 매콤한 한국식 치킨 레시피입니다. 간은 입맛에 맞게 조절하세요.
+intro: "밑간을 하는 동안 소스를 섞으세요. 다음 분량을 튀길 때 먼저 튀긴 닭을 넓게 펼쳐 기름을 뺄 수 있도록 망을 준비하세요."
 steps:
 - 닭다리살 250g을 한입 크기(약 3~4cm)로 자르고 키친타월로 표면 수분을 충분히 제거합니다.
 - 소금 약간, 후춧가루 약간, 참기름 1큰술을 넣고 재워 냉장고에서 30분 숙성합니다.
@@ -44,11 +44,13 @@ customAdditions:
 - 다진 파
 - 참깨
 faqs:
-- question: 재료를 미리 준비해도 되나요?
-  answer: 양념을 계량하고 재료를 썰어 둘 수 있습니다. 상하기 쉬운 재료는 바로 냉장하고 식감을 위해 먹기 직전에 조리하세요.
+- question: 맵지 않은 것도 같이 만들 수 있나요?
+  answer: 두 번 튀겨 속까지 익힌 닭을 깨끗한 망에 일부 덜고 나머지만 매운 소스에 버무리세요.
+- question: 튀김옷이 눅눅해지지 않으려면요?
+  answer: 망에 한 겹으로 펼쳐 김을 빼고 두 번째 튀김까지 마친 뒤 소스를 묻히세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 닭다리살
   amount: '250'

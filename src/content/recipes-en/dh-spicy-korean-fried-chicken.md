@@ -1,13 +1,12 @@
 ---
 title: Spicy Korean Fried Chicken
 recipeId: dh-spicy-korean-fried-chicken
-description: A practical home recipe for Spicy Korean Fried Chicken, with measured portions, clear heat cues, and
-  an order that matches the ingredients listed.
+description: "Double-fried chicken thighs with a spicy honey glaze, onion and scallion."
 coverImage: /images/recipes/dh-spicy-korean-fried-chicken.webp
 servings: 2
 prepTime: 40
-cookTime: 25
-totalTime: 65
+cookTime: 35
+totalTime: 75
 difficulty: Advanced
 calories: 540
 protein: 31
@@ -22,8 +21,7 @@ equipment:
 - Wire rack
 tags:
 - fried chicken
-intro: This two-serving home recipe for Spicy Korean Fried Chicken uses common ingredients, clear steps, and standard
-  cookware. Adjust the seasoning to taste.
+intro: "Mix the glaze while the chicken marinates. Leave room on the rack for the first batch to drain while the next one cooks."
 steps:
 - Cut boneless chicken thigh 250 g into bite-size pieces (about 3–4 cm); pat the surface thoroughly dry with paper
   towels.
@@ -55,15 +53,13 @@ customAdditions:
 - chopped scallions
 - sesame seeds
 faqs:
-- question: Can I prep the ingredients ahead?
-  answer: You can measure the seasonings and cut the ingredients ahead. Refrigerate perishable items promptly and
-    cook shortly before serving for the best texture.
-- question: "How can I tone down the heat in Korean spicy fried chicken sauce?"
-  answer: "Increase the ratio of ketchup and honey, or stir in a tablespoon of grated apple or plain yogurt to mellow the gochujang heat while keeping authentic tangy aroma."
-
+- question: Can I serve some chicken without chili sauce?
+  answer: Keep some fully cooked pieces on a clean rack after the second fry. Toss only the rest with the glaze.
+- question: How do I keep the crust crisp between batches?
+  answer: Rest the chicken in a single layer on a rack. Wait until the second fry is done to coat it with sauce.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: boneless chicken thigh
   amount: '250'

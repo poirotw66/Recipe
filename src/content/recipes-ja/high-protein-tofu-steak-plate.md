@@ -4,9 +4,9 @@ title: 高タンパク豆腐ステーキプレート
 description: 木綿豆腐を水切りして厚切りステーキに。高タンパク・控えめな油で、菜食でも満足感あり。
 coverImage: /images/recipes/high-protein-tofu-steak-plate.webp
 servings: 1
-prepTime: 12
-cookTime: 10
-totalTime: 22
+prepTime: 18
+cookTime: 15
+totalTime: 33
 difficulty: かんたん
 calories: 280
 protein: 22
@@ -24,7 +24,7 @@ tags:
 - 豆腐料理
 tips:
 - エアフライヤー190°C・10分でも油少なめに作れます。
-
+- 平皿で15分ほど押します。重すぎると豆腐の角が崩れます。
 substitutions: []
 relatedIngredients:
 - 豆腐
@@ -66,12 +66,13 @@ steps:
 - 豆腐を皿に盛り、横にゆでブロッコリーを添え、白ごま小さじ1を振る。鍋に残ったタレを豆腐にかけ、温かいうちにいただく。
 storage: 冷蔵2日。再加熱はフライパンで1分ほど焼き直し。
 faqs:
-- question: 卵に替えられますか？
-  answer: このレシピは豆腐メインですが、目玉焼きを添えればタンパク質を増やせます。
-
+- question: 豆腐が鍋にくっついたら？
+  answer: 軽く押して全体が滑るまで待ち、幅広のへらで支えて返します。
+- question: 豆腐の水切り中にできることは？
+  answer: たれを合わせて野菜を準備します。焼く直前に豆腐の両面をもう一度拭きます。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ---
 
 卵・乳製品を取り入れる菜食でも、しっかり食べられる主菜です。

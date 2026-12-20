@@ -5,8 +5,8 @@ description: "Toasted rolls carry sautéed mushrooms, smoked salmon, and poached
 coverImage: /images/recipes/sf-smoked-salmon-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 30
+totalTime: 50
 difficulty: Medium
 calories: 580
 protein: 29
@@ -31,7 +31,8 @@ steps:
   - "Divide mushrooms between both slices of toast. Take the salmon from the fridge and fold slices over the mushrooms. Top each with one poached egg."
   - "Spoon hollandaise over eggs. Divide capers and ¼ tsp pepper between them and serve immediately."
 tips:
-  - "Drain the measured tablespoon of capers, and reduce the mushrooms’ released moisture before holding them warm."
+- Drain the measured tablespoon of capers, and reduce the mushrooms’ released moisture before holding them warm.
+- Fold thin salmon slices loosely over the mushrooms to leave room for the egg.
 storage: Serve freshly made when possible. Refrigerate leftovers within 2 hours
   and use within 3 to 4 days. Reheat leftovers to 165°F (74°C). Store crisp
   toppings, greens, or soft-cooked eggs separately to protect texture.
@@ -48,7 +49,7 @@ customAdditions:
   - Balsamic on the side
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Crusty bread
     amount: '2'
@@ -96,9 +97,8 @@ seasonings:
     amount: "1"
     unit: tbsp
 faqs:
-  - question: "When do the smoked salmon and capers go onto the Benedict?"
-    answer: "Drain the listed tablespoon of capers first; reduce the mushrooms and hold them warm, and set the salmon aside as directed. About 3 minutes is a guide for poaching: judge by a set white and the yolk doneness you want, then drain before assembly. Cook ordinary eggs until the yolk is firm, or use pasteurized eggs for a runny yolk."
-  - question: "What is the proper stacking sequence for smoked salmon mushroom benedict?"
-    answer: "Start with toasted English muffin, layer warm buttered mushrooms, place room-temperature smoked salmon, crown with poached egg, and coat with warm hollandaise."
-
+- question: When do the smoked salmon and capers go onto the Benedict?
+  answer: "Drain the listed tablespoon of capers first; reduce the mushrooms and hold them warm, and set the salmon aside as directed. About 3 minutes is a guide for poaching: judge by a set white and the yolk doneness you want, then drain before assembly. Cook ordinary eggs until the yolk is firm, or use pasteurized eggs for a runny yolk."
+- question: Why drain the capers?
+  answer: Their brine can pool in the hollandaise. Drain them first and scatter them over the finished eggs.
 ---

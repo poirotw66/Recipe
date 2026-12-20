@@ -5,8 +5,8 @@ description: "A three-egg omelette folds around ham, corn, and mixed cheese, ser
 coverImage: /images/recipes/sf-supreme-cheese-omelette.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 25
+totalTime: 45
 difficulty: Medium
 calories: 510
 protein: 28
@@ -48,7 +48,7 @@ customAdditions:
   - Balsamic on the side
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: eggs
     amount: "3"
@@ -85,9 +85,8 @@ seasonings:
     amount: 1/4
     unit: tsp
 faqs:
-  - question: "When should I add the ham, corn, and cheese so the omelette folds cleanly?"
-    answer: "Cook the ham and corn first. Once the eggs are partly set, place the filling and cheese down the center, fold, then cover over low heat for 30 seconds and check that the fold is cooked through. Cook ordinary eggs until both white and yolk are firm; use pasteurized eggs for a softer center."
-  - question: "How do I prevent the loaded omelette from splitting under generous fillings?"
-    answer: "Dry ham cubes and corn kernels thoroughly. Use 2-3 eggs for a sturdy skin and sprinkle cheese first so melted cheese binds toppings safely inside."
-
+- question: When should I add the ham, corn, and cheese so the omelette folds cleanly?
+  answer: Cook the ham and corn first. Once the eggs are partly set, place the filling and cheese down the center, fold, then cover over low heat for 30 seconds and check that the fold is cooked through. Cook ordinary eggs until both white and yolk are firm; use pasteurized eggs for a softer center.
+- question: How do I check the fold?
+  answer: Lift the edge gently to check for liquid egg. Continue cooking covered on low until set and 71°C in the center.
 ---

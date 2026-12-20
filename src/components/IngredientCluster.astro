@@ -1,0 +1,64 @@
+---
+import type { LocalizedRecipeEntry } from "../lib/recipe-locale";
+import type clusters from "../data/ingredient-clusters.json";
+import problems from "../data/troubleshooting.json";
+import lessons from "../data/cooking-lessons.json";
+import guides from "../data/kitchen-guides.json";
+
+interface Props {
+  cluster: (typeof clusters)[number];
+  recipes: LocalizedRecipeEntry[];
+}
+const {cluster,recipes}=Astro.props;
+const dishes=cluster.choices.map(choice=>{
+  const match=recipes.find(r=>r.slug===choice.recipe);
+  if (!match) throw new Error("Missing recipe "+choice.recipe);
+  return {...choice,...match.data};
+});
+const guide=[...guides,...lessons].find(item=>item.path==="/guides/"+cluster.guide+"/")!;
+const problem=problems.find(item=>item.slug===cluster.problem)!;
+---
+<section id="choose" aria-labelledby="cook-question">
+  <p class="eyebrow">{cluster.name}料理筆記</p>
+  <h2 id="cook-question">{cluster.question}</h2>
+  <div class="advice">
+    <p>{cluster.answer}</p>
+    <p>{cluster.tip}</p>
+  </div>
+  <ul class="dishes">
+    {dishes.map(d=><li>
+      <a href={"/recipes/"+d.recipe+"/"}>
+        <img src={d.coverImage} width="108" height="96" loading="lazy" alt="" />
+        <div>
+          <small>{d.label}</small>
+          <strong>{d.title}</strong>
+          <span>{d.totalTime} 分鐘 · {d.servings} 人份</span>
+        </div>
+      </a>
+      <p>{d.reason}</p>
+    </li>)}
+  </ul>
+  <nav aria-label={cluster.name+"進階做法"}>
+    <a href={guide.path}>{guide.title}</a>
+    <a href={"/troubleshooting/"+problem.slug+"/"}>{problem.title}</a>
+  </nav>
+</section>
+<style>
+  #choose {margin-top:var(--space-5);scroll-margin-top:8rem}
+  h2 {margin:.35rem 0 1rem;line-height:1.4}
+  .advice {max-width:46rem}
+  .advice p {margin:.6rem 0}
+  .dishes {padding:0;display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none}
+  li {border:1px solid var(--bran-line);border-radius:var(--radius-md);padding:1rem;background:var(--note)}
+  li p {margin:.65rem 0 0}
+  li a {display:flex;align-items:center;gap:1rem;text-decoration:none;color:var(--soy-ink)}
+  li a:hover strong {text-decoration:underline}
+  img {border-radius:.55rem;object-fit:cover;width:clamp(76px,20vw,108px);height:96px}
+  small,strong,span {display:block}
+  strong {font-size:1.1rem}
+  small {color:var(--scallion-deep);font-size:.92rem}
+  span {font-size:.92rem;color:var(--mushroom)}
+  nav {display:flex;gap:0 1.5rem;flex-wrap:wrap}
+  nav a {display:flex;align-items:center;min-height:44px}
+  @media(max-width:760px){.dishes{grid-template-columns:1fr}li{padding:.8rem}li a{gap:.75rem}}
+</style>

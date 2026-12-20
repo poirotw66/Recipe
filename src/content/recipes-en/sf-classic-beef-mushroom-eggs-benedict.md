@@ -5,8 +5,8 @@ description: "Toasted rolls are layered with sautéed mushrooms, seared beef, an
 coverImage: /images/recipes/sf-classic-beef-mushroom-eggs-benedict.webp
 servings: 2
 prepTime: 20
-cookTime: 18
-totalTime: 38
+cookTime: 35
+totalTime: 55
 difficulty: Medium
 calories: 620
 protein: 34
@@ -48,7 +48,7 @@ customAdditions:
   - Balsamic on the side
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: Crusty bread
     amount: '2'
@@ -95,9 +95,8 @@ seasonings:
     amount: "1"
     unit: tbsp
 faqs:
-  - question: "When should I poach the eggs, and how do I keep extra water off the rolls?"
-    answer: "About 3 minutes is a starting point: water temperature and the number of eggs affect timing. Lift the egg when the white is set and the yolk still flows, drain it, then place it on the warm beef. Reduce the mushrooms first. Cook ordinary eggs until the yolk is firm, or use pasteurized eggs for a runny yolk."
-  - question: "How do I whisk hollandaise sauce smoothly without breaking the emulsion?"
-    answer: "Whisk egg yolks over gentle steam (around 60°C/140°F) until pale and thickened. Stream in warm clarified butter drop by drop while whisking constantly, then add lemon."
-
+- question: When should I poach the eggs, and how do I keep extra water off the rolls?
+  answer: "About 3 minutes is a starting point: water temperature and the number of eggs affect timing. Lift the egg when the white is set and the yolk still flows, drain it, then place it on the warm beef. Reduce the mushrooms first. Cook ordinary eggs until the yolk is firm, or use pasteurized eggs for a runny yolk."
+- question: How do I keep the toast crisp under the mushrooms?
+  answer: Let the mushroom juices evaporate in the pan. Transfer only the browned mushrooms to the toast and layer the beef on top.
 ---

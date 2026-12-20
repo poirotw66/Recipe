@@ -5,8 +5,8 @@ description: 焼いたパンにアボカド、ベーコン、十分に火を通�
 coverImage: /images/recipes/sf-avocado-bacon-open-toast.webp
 servings: 2
 prepTime: 18
-cookTime: 14
-totalTime: 32
+cookTime: 20
+totalTime: 38
 difficulty: 普通
 calories: 520
 protein: 18
@@ -42,10 +42,14 @@ relatedIngredients:
 - 培根
 - 水波蛋
 customAdditions: []
-faqs: []
+faqs:
+- question: 皮が緑だと未熟ですか？
+  answer: 緑のまま熟す品種もあります。へたの近くをそっと押し、へこまず少し弾力があるものを選びます。
+- question: 卵が滑り落ちるときは？
+  answer: アボカドの中央を少しくぼませ、水を切ったポーチドエッグをのせます。ベーコンは両脇に置きます。
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
 - name: バゲット
   amount: '2'
@@ -69,23 +73,23 @@ ingredients:
   isCore: false
 seasonings:
 - name: オリーブオイル
-  amount: 小さじ1
-  unit: ''
+  amount: "1"
+  unit: 小さじ
 - name: 無塩バター
-  amount: '5'
+  amount: "5"
   unit: g
 - name: 白ワインビネガー
-  amount: 小さじ1
-  unit: ''
+  amount: "1"
+  unit: 小さじ
 - name: 塩
-  amount: 小さじ1/8
-  unit: ''
+  amount: 1/8
+  unit: 小さじ
 - name: 黒こしょう
-  amount: 小さじ1/8
-  unit: ''
+  amount: 1/8
+  unit: 小さじ
 - name: バルサミコ酢
-  amount: 小さじ1
-  unit: ''
+  amount: "1"
+  unit: 小さじ
 ---
 
 焼いたパンにアボカド、ベーコン、十分に火を通したポーチドエッグを合わせる二人分の軽食です。パンが湿らないよう食べる直前に組み立てます。
