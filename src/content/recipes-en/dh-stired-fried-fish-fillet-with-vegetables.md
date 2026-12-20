@@ -1,8 +1,7 @@
 ---
 title: Pan-Seared Fish with Vegetables
 recipeId: dh-stired-fried-fish-fillet-with-vegetables
-description: A practical home recipe for Pan-Seared Fish with Vegetables, with measured portions, clear heat cues,
-  and an order that matches the ingredients listed.
+description: "Sear 180 g of mahi-mahi and lift it out while the onion and carrot simmer. Spoon the thickened glaze over the fish to finish."
 coverImage: /images/recipes/dh-stired-fried-fish-fillet-with-vegetables.webp
 servings: 2
 prepTime: 20
@@ -21,8 +20,7 @@ equipment:
 - Fish spatula
 tags:
 - fish main
-intro: This two-serving home recipe for Pan-Seared Fish with Vegetables uses common ingredients, clear steps, and
-  standard cookware. Adjust the seasoning to taste.
+intro: "Leave room in the pan for the fillets to lie flat when you return them. Baste the tops with a spoon to avoid breaking the fish by turning it."
 steps:
 - Pat mahi-mahi fillet 180 g dry with paper towels; slice carrot 30 g thinly and julienne onion ½ pc.
 - Lightly salt the fish with a pinch of salt for 10 minutes; drain excess moisture.
@@ -55,7 +53,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: mahi-mahi fillet
   amount: '180'

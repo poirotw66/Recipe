@@ -42,7 +42,7 @@ steps:
     on the bottom, you smell toasted rice, and hear sizzling. Turn off the heat.
   - Before serving, season with 1 tbsp soy sauce and a pinch of salt. Mix and
     enjoy, or eat the crispy crust with the toppings.
-tips: []
+tips: ["Level the rice all the way to the edges. Lift just one corner to check the crust without disturbing the rest."]
 storage: "Refrigerate for up to 1 day. Reheat in a lightly oiled skillet over medium heat to bring back the crisp rice crust."
 substitutions:
   - uncooked white rice
@@ -62,7 +62,7 @@ faqs:
     answer: "Yes, blanch and season the spinach, bean sprouts, and mushrooms in advance. Store chilled and assemble over hot rice when ready to eat."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: uncooked white rice
     amount: "150"

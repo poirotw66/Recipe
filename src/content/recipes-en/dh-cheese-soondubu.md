@@ -45,7 +45,7 @@ steps:
     food thermometer to confirm the center of the egg reaches 71°C (160°F) and both the white and
     yolk are fully set before turning off the heat.
   - Scatter scallion sections and a pinch of sesame seeds over the top. Serve hot.
-tips: []
+tips: ["Tear the cheese into pieces and spread them between the beef and tofu so each bowl gets some."]
 storage: "Refrigerate for 1 day. Reheat gently over medium-low heat to prevent cheese separation."
 substitutions:
   - soft tofu
@@ -65,7 +65,7 @@ faqs:
     answer: "American processed cheese slices melt seamlessly into the spicy broth, while mozzarella adds dramatic cheese pull."
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

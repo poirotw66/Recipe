@@ -1,7 +1,7 @@
 ---
 title: 흑설탕 호떡
 recipeId: dh-brown-sugar-pancake
-description: 흑설탕 호떡을(를) 가정에서 만드는 레시피입니다. 2인분 기준입니다.
+description: "흑설탕 50g과 계핏가루, 잘게 다진 견과류를 섞어 네 몫으로 나눠요. 반죽으로 감싸고 약 1cm 두께로 눌러 양면을 구워요."
 coverImage: /images/recipes/dh-brown-sugar-pancake.webp
 servings: 2
 prepTime: 30
@@ -31,7 +31,7 @@ steps:
   - 반죽을 간격을 두고 넣고 3분 굽어 바닥이 노릇하고 살짝 부풀면 뒤집개로 가볍게 눌러 고르게 가열합니다.
   - 조심히 뒤집어 3분 더 양면이 노릇하고 살짝 부풀 때까지 굽습니다. 불을 끄고 뚜껑을 덮어 1분 더 두어 속이 걸쭉한 시럽이 되게 합니다.
   - 뜨거울 때 잘라 먹습니다. 흑설탕이 터질 수 있으니 주의하세요. 겉은 바삭하고 속은 쫄깃할 때가 가장 좋습니다.
-tips: []
+tips: ["한 장씩 빚을 때마다 흑설탕과 견과류를 다시 섞어야 마지막 장에도 견과류가 골고루 들어가요."]
 storage: 남은 음식은 조리 후 2시간 안에 얕은 용기에 나눠 냉장하고, 다시 먹을 때는 중심부를 74°C(165°F)까지 가열합니다.
 substitutions:
   - 중력분
@@ -45,7 +45,7 @@ customAdditions: []
 faqs: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 중력분
     amount: '150'

@@ -1,5 +1,5 @@
 ---
-title: 훈제 연어 시저 샐러드
+title: "삶은 달걀과 크루통을 곁들인 훈제 연어 시저 샐러드"
 recipeId: sf-smoked-salmon-caesar-salad
 description: "로메인 시저 샐러드에 훈제 연어, 완숙 달걀, 크루통, 파르메산을 올립니다."
 coverImage: /images/recipes/sf-smoked-salmon-caesar-salad.webp
@@ -40,7 +40,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 로메인 상추
     amount: "120"

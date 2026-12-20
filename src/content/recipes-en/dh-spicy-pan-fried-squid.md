@@ -1,8 +1,7 @@
 ---
 title: Spicy Stir-Fried Squid
 recipeId: dh-spicy-pan-fried-squid
-description: A practical home recipe for Spicy Stir-Fried Squid, with measured portions, clear heat cues, and an
-  order that matches the ingredients listed.
+description: "Drain 150 g of squid well before stir-frying with onion and a spicy sauce. Look for a glossy coating on the rings."
 coverImage: /images/recipes/dh-spicy-pan-fried-squid.webp
 servings: 2
 prepTime: 15
@@ -21,8 +20,7 @@ equipment:
 - Saucepan
 tags:
 - seafood main
-intro: This two-serving home recipe for Spicy Stir-Fried Squid uses common ingredients, clear steps, and standard
-  cookware. Adjust the seasoning to taste.
+intro: "If the squid is cooked but the sauce still pools in the pan, lift out the rings and reduce the onion sauce on its own. Toss the squid back in to coat."
 steps:
 - 'Prep: Clean squid 150 g, remove innards and cartilage, rinse, and cut into rings or score; shred onion ½; cut
   scallion 1 into segments. Pat squid dry with paper towels.'
@@ -59,7 +57,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: squid
   amount: '150'

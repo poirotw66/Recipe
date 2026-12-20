@@ -1,7 +1,7 @@
 ---
 title: 牛肉とトックのキャベツ巻き
 recipeId: dh-bbq-wrap
-description: 「牛肉とトックのキャベツ巻き」を家庭で作るレシピです。分量は2人分です。
+description: "焼いた牛肉ともちもちのトックを、青ねぎと一緒にキャベツの葉で包みます。コチュジャンを添え、ひと包みずつ辛さを調節できます。"
 coverImage: /images/recipes/dh-bbq-wrap.webp
 servings: 2
 prepTime: 25
@@ -48,7 +48,7 @@ faqs:
     answer: キャベツの葉が硬い場合は、さっと湯通しして水気を切ると巻きやすくなります。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 牛カルビスライス
     amount: '180'

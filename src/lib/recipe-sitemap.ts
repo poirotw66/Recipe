@@ -43,6 +43,8 @@ export async function buildRecipeSitemapEntries(
   group: RecipeSitemapGroup
 ): Promise<SitemapEntry[]> {
   const all = await localizedEntries();
+  const originals = new Map(all.filter(row => row.locale === "zh-TW")
+    .map(({ recipe }) => [recipe.slug, recipe.data] as const));
   const availableBySlug = new Map<string, Locale[]>();
 
   for (const { locale, recipe } of all) {
@@ -55,6 +57,19 @@ export async function buildRecipeSitemapEntries(
     const eligibility = getRecipeIndexEligibility(recipe.slug, locale);
     if (!eligibility.indexable || !belongsToGroup(group, locale, eligibility.tier)) {
       return [];
+    }
+
+    // Reject a broken translation before publishing a new sitemap. Do not
+    // silently drop a previously submitted URL or change its robots policy.
+    if (locale !== "zh-TW") {
+      const source = originals.get(recipe.slug);
+      const data = recipe.data;
+      if (!source || data.title === source.title || data.description === source.description ||
+          data.steps.some(step => source.steps.includes(step)) ||
+          data.steps.length !== source.steps.length || data.totalTime !== source.totalTime ||
+          data.servings !== source.servings || data.coverImage !== source.coverImage) {
+        throw new Error(`Review translation before submission: ${locale}/${recipe.slug}`);
+      }
     }
 
     const alternates = indexableRecipeLocales(

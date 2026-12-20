@@ -43,7 +43,7 @@ steps:
     filling melts into a thick syrup.
   - Cut open and enjoy while hot—watch for molten brown sugar. Best texture is
     crisp outside and chewy inside.
-tips: []
+tips: ["Stir the nuts back into the brown sugar before filling each pancake so the last one gets a share of the nuts."]
 storage: "Cool and refrigerate in an airtight container for up to 2 days. Reheat in a dry skillet over low heat for 2 minutes or in an air fryer at 160°C for 3 minutes to restore the crispy crust and molten center."
 substitutions:
   - "all-purpose flour"
@@ -61,7 +61,7 @@ faqs:
     answer: "Lightly coat your hands and workspace with cooking oil instead of flour. The oil prevents sticking without drying out the soft dough."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: all-purpose flour
     amount: '150'

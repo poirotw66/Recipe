@@ -1,7 +1,7 @@
 ---
 title: 트러플 짜장 치즈 떡볶이
 recipeId: dh-truffle-jjajang-cheese-rice-cake
-description: 재료 분량과 불 조절 기준을 정리한 가정식 트러플 짜장 치즈 떡볶이 레시피입니다. 재료 목록과 조리 순서가 맞도록 구성했습니다.
+description: "굳은 치즈떡을 미지근한 물에 10분 불린 뒤 짜장 소스와 물 100ml를 넣고 끓이는 트러플 떡볶이예요."
 coverImage: /images/recipes/dh-truffle-jjajang-cheese-rice-cake.webp
 servings: 2
 prepTime: 15
@@ -20,7 +20,7 @@ equipment:
 - 작은 볼
 tags:
 - 떡볶이
-intro: 구하기 쉬운 재료와 가정용 조리도구로 만드는 2인분 트러플 짜장 치즈 떡볶이 레시피입니다. 간은 입맛에 맞게 조절하세요.
+intro: "소스를 졸이기 전에 떡 한 개를 잘라 속까지 부드러운지 확인해요. 가운데가 단단하면 바닥을 저어 주고 뚜껑을 덮어 조금 더 익혀요."
 steps:
 - '준비: 치즈 떡 300g이 냉장으로 딱딱하면 미지근한 물에 10분 담가 살짝 부드럽게 한 뒤 건집니다. 양파 1/2개는 채 썹니다.'
 - 작은 그릇에 한국식 검은 짜장 2큰술, 체다 치즈 소스 2큰술, 트러플 소스 1작은술, 다진 마늘 1큰술을 섞어 트러플 짜장 소스를 만듭니다.
@@ -45,7 +45,7 @@ faqs:
   answer: 양념을 계량하고 재료를 썰어 둘 수 있습니다. 상하기 쉬운 재료는 바로 냉장하고 식감을 위해 먹기 직전에 조리하세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 치즈떡
   amount: '300'

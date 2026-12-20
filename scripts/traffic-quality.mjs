@@ -54,7 +54,7 @@ export async function traffic(end) {
   const query=`query($z:String!, $filter:ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!){
     viewer{zones(filter:{zoneTag:$z}){
       totals:httpRequestsAdaptiveGroups(limit:100,filter:$filter){count dimensions{edgeResponseStatus}}
-      agents:httpRequestsAdaptiveGroups(limit:1000,filter:$filter,orderBy:[count_DESC]){count dimensions{userAgent}}
+      agents:httpRequestsAdaptiveGroups(limit:1000,filter:$filter,orderBy:[count_DESC]){count dimensions{userAgent edgeResponseStatus}}
       peaks:httpRequestsAdaptiveGroups(limit:100,filter:$filter,orderBy:[count_DESC]){count dimensions{datetimeHour clientCountryName userAgent}}
     }}
   }`;
@@ -69,7 +69,9 @@ export async function traffic(end) {
     assert(totals.length<100,"Status groups truncated");
     const stats=summarize(totals,agents);
     days.push({date:new Date(start+28800000).toISOString().slice(0,10),agentLimit:agents.length===1000,
-      ...stats,unclassifiedPeaks:concentration(peaks,stats.html)});
+      ...stats,google403:agents.filter(({dimensions:d}) =>
+        d.edgeResponseStatus===403 && classify(d.userAgent??"")==="google"
+      ).reduce((sum,row)=>sum+row.count,0),unclassifiedPeaks:concentration(peaks,stats.html)});
   }
   const total=Object.fromEntries(Object.keys(summarize([],[])).map(k=>[k,days.reduce((s,d)=>s+d[k],0)]));
   return {host:"recipe.bloss0m.com",timezone:"Asia/Taipei",unit:"estimated HTML requests by declared user agent",days,total};

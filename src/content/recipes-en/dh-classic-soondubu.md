@@ -40,7 +40,7 @@ steps:
     center of the egg reaches 71°C (160°F) and both the white and yolk are fully set before turning
     off the heat.
   - Scatter scallion sections and a pinch of sesame seeds over the top. Serve hot.
-tips: []
+tips: ["Clear a patch between the onions and spread the chili paste thinly there before stirring it through to avoid lumps in the broth."]
 storage: "Refrigerate for 1 day. Reheat to a rolling boil over medium heat for 1 minute before serving."
 substitutions:
   - soft tofu
@@ -60,7 +60,7 @@ faqs:
     answer: "Add the soft tofu in large spoonfuls after the broth is seasoned and boiling, then simmer gently without stirring vigorously."
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

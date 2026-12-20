@@ -45,7 +45,7 @@ steps:
     3–5 minutes; use a food thermometer to confirm the center of the egg reaches 71°C (160°F) and
     both the white and yolk are fully set before turning off the heat.
   - Scatter scallion sections and a pinch of sesame seeds over the top. Serve hot.
-tips: []
+tips: ["Leave the seared fish in place and pour the broth slowly down the side of the pot to protect the delicate pieces."]
 storage: "Refrigerate for 1 day. Seafood stews taste freshest when consumed on the day of cooking."
 substitutions:
   - soft tofu
@@ -65,7 +65,7 @@ faqs:
     answer: "Sauté ginger shreds and garlic in sesame oil and add a splash of cooking wine to lift the natural sweetness of the fish."
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

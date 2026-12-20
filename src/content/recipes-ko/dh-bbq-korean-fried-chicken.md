@@ -1,7 +1,7 @@
 ---
 title: 간장 BBQ 한국식 치킨
 recipeId: dh-bbq-korean-fried-chicken
-description: 간장 BBQ 한국식 치킨을 가정에서 만드는 레시피입니다. 2인분 기준입니다.
+description: "닭다리살을 두 번 튀겨요. BBQ 소스 3큰술과 꿀 1큰술을 양파와 함께 졸인 뒤 불을 끄고 치킨을 버무려요."
 coverImage: /images/recipes/dh-bbq-korean-fried-chicken.webp
 servings: 2
 prepTime: 35
@@ -52,7 +52,7 @@ faqs:
     answer: 가장 두꺼운 조각의 중심이 온도계로 74°C(165°F)에 도달했는지 확인하고, 미달이면 더 튀긴 뒤 다시 측정합니다.
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 닭다리살
     amount: '250'

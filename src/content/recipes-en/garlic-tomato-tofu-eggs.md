@@ -47,13 +47,7 @@ tags:
 - Tofu dishes
 - Rice-friendly home cooking
 intro: Lightly sear the tofu before folding in tomato and egg for more texture and less watery pooling.
-steps:
-- Beat 2 eggs with a pinch of salt; pat 150 g firm tofu dry and cut into 1.5 cm cubes; cut 1 tomato into chunks; mince 2 garlic cloves.
-- "Heat 1 tsp olive oil in a skillet over medium heat; sear the two broad sides of the tofu for 1–2 minutes per side until lightly golden, then set aside."
-- "Add the remaining 1 tsp olive oil to the same pan; sauté garlic for 30 seconds, then cook tomato over medium heat for 2 minutes until slightly soft and juicy."
-- Return tofu and gently toss so tomato juices coat the cubes.
-- "Push ingredients to one side; pour in eggs; when half-set, gently fold into soft curds over about 1 minute."
-- "Drizzle 1 tsp soy sauce around the edge and fold from the bottom. Cook until the egg sets and reaches 71°C in the center."
+steps: ["Beat 2 eggs with a pinch of salt; pat 150 g firm tofu dry and cut into 1.5 cm cubes; cut 1 tomato into chunks; mince 2 garlic cloves.","Heat 1 tsp olive oil in a skillet over medium heat; sear the two broad sides of the tofu for 1–2 minutes per side until lightly golden, then set aside.","Add the remaining 1 tsp olive oil to the same pan; sauté garlic for 30 seconds, then cook tomato over medium heat for 2 minutes until slightly soft and juicy.","Draw a spatula through the tomato juices. If the line fills immediately, reduce until it briefly holds. Return the tofu and shake the pan gently to coat.","Push ingredients to one side; pour in eggs; when half-set, gently fold into soft curds over about 1 minute.","Drizzle 1 tsp soy sauce around the edge and fold from the bottom. Cook until the egg sets and reaches 71°C in the center."]
 tips:
 - Do not overcook the eggs—slightly soft curds taste best.
 - Pat firm tofu dry before frying so it browns more readily and stays intact when folded with the tomato and egg.
@@ -71,7 +65,7 @@ relatedIngredients:
 - 番茄
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-08-28"
+updatedAt: "2026-12-20"
 customAdditions:
 - Diced ham
 - Shredded cheese

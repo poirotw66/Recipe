@@ -11,6 +11,7 @@ import { buildBreadcrumbJsonLd, buildDefinedTermJsonLd, buildFaqJsonLd, buildIte
 import { getIngredientFaqs } from "../../../lib/taxonomy-faqs";
 import {
   buildIngredientIntro,
+  ingredientTerm,
   formatIngredientRecipesLead,
   getIngredientBySlug,
   getIngredientLabel,
@@ -66,7 +67,7 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
 ]);
 const ingredientFaqs = getIngredientFaqs(ingredient, locale);
 const faqJsonLd = buildFaqJsonLd(ingredientFaqs);
-const ingredientJsonLd = buildDefinedTermJsonLd(ingredient, ingredientIntro);
+const ingredientJsonLd = buildDefinedTermJsonLd({ ...ingredient, name: ingredientName }, ingredientIntro, locale);
 const relatedRecipeListJsonLd =
   relatedRecipes.length > 0
     ? buildItemListJsonLd(
@@ -81,7 +82,7 @@ const relatedRecipeListJsonLd =
 ---
 
 <BaseLayout
-  title={`${ingredientName} ${t(locale, "nav.ingredients")}`}
+  title={locale === "en" ? `${ingredientName} recipes and storage tips` : locale === "ja" ? `${ingredientName}のレシピと保存方法` : `${ingredientName} 요리와 보관법`}
   description={truncateMetaDescription(ingredientIntro)}
   canonicalPath={canonical}
   alternatePath={`/ingredients/${ingredient.slug}`}
@@ -107,7 +108,7 @@ const relatedRecipeListJsonLd =
         <div>
           <p class="page-copy">{ingredientIntro}</p>
           <div class="chip-row">
-            {ingredient.aliases.map((alias) => <span class="chip note">{alias}</span>)}
+            <span class="chip note" lang="zh-TW">{ingredient.name}</span>
           </div>
         </div>
         <div class="card card-body taxonomy-summary">
@@ -136,11 +137,11 @@ const relatedRecipeListJsonLd =
               <p class="eyebrow">{t(locale, "taxonomy.pairingsEyebrow")}</p>
               <h2>{t(locale, "taxonomy.pairingsTitle")}</h2>
               <div class="chip-row">
-                {ingredient.commonPairings.map((item) => <span class="chip note">{item}</span>)}
+                {ingredient.commonPairings.map((item) => <span class="chip note">{ingredientTerm(item, locale)}</span>)}
               </div>
               <h3>{t(locale, "taxonomy.substitutesTitle")}</h3>
               <div class="chip-row">
-                {ingredient.substitutes.map((item) => <span class="chip">{item}</span>)}
+                {ingredient.substitutes.map((item) => <span class="chip">{ingredientTerm(item, locale)}</span>)}
               </div>
             </div>
           </article>

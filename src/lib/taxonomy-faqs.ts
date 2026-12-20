@@ -2,6 +2,7 @@ import type { Locale } from "./i18n";
 import { defaultLocale } from "./i18n";
 import type { IngredientItem, ScenarioItem } from "./taxonomy";
 import {
+  ingredientTerm,
   getIngredientCategoryLabel,
   getIngredientLabel,
   getIngredientStorage,
@@ -586,8 +587,8 @@ export const getIngredientFaqs = (
   const name = getIngredientLabel(ingredient, locale);
   const category = getIngredientCategoryLabel(ingredient, locale);
   const storage = getIngredientStorage(ingredient, locale);
-  const pairings = ingredient.commonPairings.slice(0, 3).join(locale === "en" || locale === "ko" ? ", " : "、");
-  const substitutes = ingredient.substitutes.slice(0, 2).join(locale === "en" || locale === "ko" ? ", " : "、");
+  const pairings = ingredient.commonPairings.slice(0, 3).map(term => ingredientTerm(term, locale)).join(locale === "en" || locale === "ko" ? ", " : "、");
+  const substitutes = ingredient.substitutes.slice(0, 2).map(term => ingredientTerm(term, locale)).join(locale === "en" || locale === "ko" ? ", " : "、");
 
   if (locale === "en") {
     return [

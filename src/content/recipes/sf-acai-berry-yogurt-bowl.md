@@ -30,6 +30,7 @@ references:
     name: Bacteria and Viruses
     url: https://www.foodsafety.gov/food-poisoning/bacteria-and-viruses
     note: FoodSafety.gov 官方指引：易腐食物應在 2 小時內冷藏；本文另依品項補充保存或加熱提醒。
+kitchenNote: ["沒有果汁機，怎麼讓穀麥片浮在巴西莓泥上？","用熟香蕉做碗底。把其中 30 公克用叉背壓到看不見大塊果肉，加即食巴西莓泥拌勻，再分次拌進無糖優格。","先放一片香蕉試試看。若馬上沉下去，剩下的水果靠碗邊排成一圈，穀麥片撒在水果上，避免整把泡進碗底。"]
 intro: 這碗以無糖優格和巴西莓打底，搭配水果、穀物與堅果；以下是家常組合，不宣稱還原特定餐廳配方。
 steps:
 - 使用可直接食用的巴西莓泥 100 公克；冷凍產品先依包裝方式退冰。香蕉 60 公克切片，綜合莓果 75 公克洗淨瀝乾。
@@ -52,7 +53,7 @@ faqs:
   answer: 可以先打好莓果優格底並冷藏，穀物與堅果請上桌前再加。
 featured: false
 publishedAt: '2026-06-09'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 ingredients:
 - name: 巴西莓泥（即食）
   amount: '100'

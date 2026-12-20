@@ -39,7 +39,7 @@ steps:
     the sauce is thick, rosy, and clings to everything.
   - Before serving, toss in mozzarella cheese 60 g until melted and stretchy;
     top with sesame seeds or scallions and serve hot.
-tips: []
+tips: ["Press a rice cake with the edge of a spatula. If the middle is hard, keep simmering before returning the cooked squid."]
 storage: "Refrigerate for up to 1 day. Reheat gently in a pan with 1 tbsp of milk or water over low heat until cheese melts."
 substitutions:
   - squid
@@ -58,7 +58,7 @@ faqs:
     answer: "Soak dry rice cakes in warm water for 10 minutes first. Cook over medium-low heat with regular stirring until soft."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: squid
     amount: "150"

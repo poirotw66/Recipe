@@ -1,8 +1,7 @@
 ---
 title: Truffle Jjajang Cheese Tteokbokki
 recipeId: dh-truffle-jjajang-cheese-rice-cake
-description: A practical home recipe for Truffle Jjajang Cheese Tteokbokki, with measured portions, clear heat cues,
-  and an order that matches the ingredients listed.
+description: "Soak firm cheese rice cakes in warm water for 10 minutes. Simmer them with black bean sauce and 100 ml water for a glossy truffle tteokbokki."
 coverImage: /images/recipes/dh-truffle-jjajang-cheese-rice-cake.webp
 servings: 2
 prepTime: 15
@@ -21,8 +20,7 @@ equipment:
 - Small bowl
 tags:
 - rice cake
-intro: This two-serving home recipe for Truffle Jjajang Cheese Tteokbokki uses common ingredients, clear steps,
-  and standard cookware. Adjust the seasoning to taste.
+intro: "Check the center of one rice cake before reducing the sauce. If it is still firm, keep the pan covered a little longer and stir along the bottom."
 steps:
 - 'Prep: If cheese rice cakes 300 g are firm from the fridge, soak in warm water 10 minutes until slightly soft,
   then drain; shred onion ½.'
@@ -58,7 +56,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: cheese-stuffed rice cake
   amount: '300'

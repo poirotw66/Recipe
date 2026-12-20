@@ -49,7 +49,7 @@ steps:
   - In a small bowl, mix 1 Tbsp soy sauce, 1 Tbsp minced garlic, and 1 tsp sugar
     into a dipping sauce. Plate hot fried tofu, sprinkle with chopped scallions
     and sesame seeds, and serve with the dipping sauce.
-tips: []
+tips: ["Dust only the next batch of tofu. Starch left on wet tofu too long turns into sticky patches."]
 storage: "Best enjoyed immediately. To revive leftovers, air-fry at 190°C (375°F) for 4-5 minutes to restore the crisp exterior."
 substitutions:
   - soft tofu
@@ -66,7 +66,7 @@ faqs:
     answer: "Dredge in sweet potato starch (tapioca starch) and let rest for 1 minute to hydrate slightly before frying."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

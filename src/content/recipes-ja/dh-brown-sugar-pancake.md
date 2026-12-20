@@ -1,7 +1,7 @@
 ---
 title: 黒糖ホットク
 recipeId: dh-brown-sugar-pancake
-description: 「黒糖ホットク」を家庭で作るレシピです。分量は2人分です。
+description: "黒糖とシナモンに刻んだナッツを混ぜ、4等分して生地で包みます。フライパンで両面をこんがりと焼く韓国のおやつです。"
 coverImage: /images/recipes/dh-brown-sugar-pancake.webp
 servings: 2
 prepTime: 30
@@ -29,7 +29,7 @@ steps:
   - 生地を間隔を空けて並べ、3分焼き底面がきつね色で少し膨らんだら、ヘラで軽く押して均一に加熱する。
   - 裏返し、さらに3分両面きつね色で少し膨らむまで。火を止め蓋をして1分蒸らし、黒糖餡をとろみのあるシロップ状にする。
   - 温かいうちに切って食べる。黒糖がとろけるのでやけどに注意。外はカリッ、中はもちっとした食感が一番よい。
-tips: []
+tips: ["黒糖とナッツは一枚包むごとに混ぜ直すと、最後の一枚まで均等に入ります。"]
 storage: 残りは調理後2時間以内に浅い容器へ小分けして冷蔵し、再加熱時は中心74°C（165°F）にします。
 substitutions:
   - 中力粉
@@ -43,7 +43,7 @@ customAdditions: []
 faqs: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 中力粉
     amount: '150'

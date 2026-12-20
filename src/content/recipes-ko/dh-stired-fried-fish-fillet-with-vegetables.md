@@ -1,7 +1,7 @@
 ---
 title: 채소 곁들인 생선 간장조림
 recipeId: dh-stired-fried-fish-fillet-with-vegetables
-description: 재료 분량과 불 조절 기준을 정리한 가정식 채소 곁들인 생선 간장조림 레시피입니다. 재료 목록과 조리 순서가 맞도록 구성했습니다.
+description: "생선살 180g을 앞뒤로 구워 덜어 둔 뒤 양파와 당근을 졸여요. 간장 소스가 걸쭉해지면 생선을 다시 넣어요."
 coverImage: /images/recipes/dh-stired-fried-fish-fillet-with-vegetables.webp
 servings: 2
 prepTime: 20
@@ -20,7 +20,7 @@ equipment:
 - 생선 뒤집개
 tags:
 - 생선 요리
-intro: 구하기 쉬운 재료와 가정용 조리도구로 만드는 2인분 채소 곁들인 생선 간장조림 레시피입니다. 간은 입맛에 맞게 조절하세요.
+intro: "생선이 겹치지 않게 채소를 옆으로 밀어 두세요. 여러 번 뒤집지 말고 숟가락으로 소스를 끼얹으면 살이 덜 부서져요."
 steps:
 - 만새기 필레 180g의 수분을 키친타월로 닦습니다. 당근 30g은 얇게 썰고, 양파 1/2개는 채 썹니다.
 - 생선에 소금 약간을 뿌려 10분 가볍게 절인 뒤 물기를 뺍니다.
@@ -46,7 +46,7 @@ faqs:
   answer: 양념을 계량하고 재료를 썰어 둘 수 있습니다. 상하기 쉬운 재료는 바로 냉장하고 식감을 위해 먹기 직전에 조리하세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 만새기 필레
   amount: '180'

@@ -1,5 +1,5 @@
 ---
-title: 石燒拌飯
+title: "牛肉と野菜の石焼きビビンバ"
 recipeId: dh-bibimbap
 description: 牛肉と野菜を別々に調理して盛り付ける2人分のビビンバです。石鍋がない場合は器でも作れます。
 coverImage: /images/recipes/dh-bibimbap.webp
@@ -57,7 +57,7 @@ faqs:
     answer: このレシピの3～5分は目安です。鍋底から軽い音がして香ばしい香りが立ったら火から外します。鍋や火力で時間は変わり、加熱を続けると焦げることがあります。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 白米
     amount: '150'

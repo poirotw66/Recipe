@@ -1,5 +1,6 @@
 import ingredients from "../data/ingredients.json";
 import scenarios from "../data/scenarios.json";
+import terms from "../data/ingredient-terms.json";
 import topicHubs from "../data/topic-hubs.json";
 import type { Locale } from "./i18n";
 import { defaultLocale } from "./i18n";
@@ -79,6 +80,14 @@ export const topicHubItems = topicHubs as TopicHubItem[];
 
 export const getIngredientLabel = (item: IngredientItem, locale: Locale) =>
   item.labels?.[locale] ?? item.labels?.[defaultLocale] ?? item.name;
+
+export function ingredientTerm(name: string, locale: Locale) {
+  if (locale === "zh-TW") return name;
+  const exact = ingredientItems.find(item => item.name === name);
+  const item = exact ?? ingredientItems.find(item => item.aliases.includes(name));
+  if (item) return getIngredientLabel(item, locale);
+  return terms[name as keyof typeof terms]?.[locale] ?? name;
+}
 
 export const getIngredientCategoryLabel = (item: IngredientItem, locale: Locale) =>
   item.categoryLabels?.[locale] ?? item.categoryLabels?.[defaultLocale] ?? item.category;
@@ -278,7 +287,7 @@ export const getIngredientIntro = (item: IngredientItem, locale: Locale): string
   if (locale === "zh-TW") {
     return zhIntro || undefined;
   }
-  const localized = getLocaleCopyField(item.localeCopy, locale, "intro", zhIntro);
+  const localized = item.localeCopy?.[locale]?.intro ?? item.localeCopy?.[locale]?.description;
   return localized?.trim() || undefined;
 };
 
@@ -305,8 +314,8 @@ export const buildIngredientIntro = (
   const category = getIngredientCategoryLabel(item, locale);
   const description = getIngredientDescription(item, locale);
   const storage = getIngredientStorage(item, locale);
-  const pairings = listJoinForLocale(item.commonPairings.slice(0, 3), locale);
-  const substitutes = listJoinForLocale(item.substitutes.slice(0, 2), locale);
+  const pairings = listJoinForLocale(item.commonPairings.slice(0, 3).map(name => ingredientTerm(name, locale)), locale);
+  const substitutes = listJoinForLocale(item.substitutes.slice(0, 2).map(name => ingredientTerm(name, locale)), locale);
 
   if (locale === "en") {
     const parts = [

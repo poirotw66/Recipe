@@ -1,5 +1,5 @@
 ---
-title: "小黃瓜炒蛋白｜低脂高蛋白料理"
+title: "小黃瓜炒蛋白"
 searchTitle: "小黃瓜炒蛋白｜瓜丁先盛出，蛋白怎麼炒才不出水？"
 description: "半條小黃瓜搭配 180 克蛋白。瓜丁先炒好盛出，等蛋白凝固後只撥入瓜丁，把多餘瓜汁留在盤底，省去反覆加熱收汁的時間。"
 coverImage: /images/recipes/high-protein-egg-white-stirfry.webp
@@ -76,5 +76,5 @@ references:
   note: 蛋料理中心達 71°C，剩菜復熱至 74°C。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-20"
 ---

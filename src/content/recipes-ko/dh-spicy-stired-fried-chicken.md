@@ -1,7 +1,7 @@
 ---
 title: 춘천식 닭갈비
 recipeId: dh-spicy-stired-fried-chicken
-description: 재료 분량과 불 조절 기준을 정리한 가정식 춘천식 닭갈비 레시피입니다. 재료 목록과 조리 순서가 맞도록 구성했습니다.
+description: "닭다리살 250g을 3cm 크기로 썰어요. 춘천 닭갈비 양념은 고기를 재우기 전에 절반을 따로 덜어 두세요."
 coverImage: /images/recipes/dh-spicy-stired-fried-chicken.webp
 servings: 2
 prepTime: 30
@@ -20,7 +20,7 @@ equipment:
 - 뚜껑
 tags:
 - 닭고기 요리
-intro: 구하기 쉬운 재료와 가정용 조리도구로 만드는 2인분 춘천식 닭갈비 레시피입니다. 간은 입맛에 맞게 조절하세요.
+intro: "그릇 두 개에 양념을 1.5큰술씩 나눠요. 한 그릇은 밑간에 쓰고 나머지는 양파와 물을 넣어 익힐 때 써요."
 steps:
 - 닭다리살 250g을 약 3cm 크기로 썰고, 양파 1/2개는 채 썰며, 대파 1대는 토막 냅니다.
 - 닭고기에 닭갈비 소스 1.5큰술, 다진 마늘 1큰술을 넣고 20분 재웁니다(남은 소스는 나중에 씁니다).
@@ -45,7 +45,7 @@ faqs:
   answer: 양념을 계량하고 재료를 썰어 둘 수 있습니다. 상하기 쉬운 재료는 바로 냉장하고 식감을 위해 먹기 직전에 조리하세요.
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 닭다리살
   amount: '250'

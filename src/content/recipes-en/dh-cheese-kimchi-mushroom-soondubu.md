@@ -43,7 +43,7 @@ steps:
     food thermometer to confirm the center of the egg reaches 71°C (160°F) and both the white and
     yolk are fully set before turning off the heat.
   - Scatter scallion sections and a pinch of sesame seeds over the top. Serve hot.
-tips: []
+tips: ["Slice thick mushroom caps on an angle to get even slices that soften together in the kimchi broth."]
 storage: "Refrigerate for 1 day. Reheat gently over medium heat to a boil."
 substitutions:
   - soft tofu
@@ -63,7 +63,7 @@ faqs:
     answer: "The tangy acidity of kimchi cuts through the rich creaminess of the cheese, creating a balanced, comforting flavor profile."
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

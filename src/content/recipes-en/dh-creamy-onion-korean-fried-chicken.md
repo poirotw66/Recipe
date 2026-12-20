@@ -46,7 +46,7 @@ steps:
   - Add 3 tbsp creamy onion white sauce; stir until slightly thickened, turn off
     heat, quickly toss fried chicken to coat (turning off heat keeps the crust
     crispy), sprinkle a pinch of sesame seeds, and serve.
-tips: []
+tips: ["Spoon a narrow ribbon of onion cream down the middle of the chicken, leaving the edges crisp for dipping."]
 storage: "Store the white sauce and fried chicken separately in the fridge. Reheat chicken at 180°C for 5 minutes and top with sauce and fresh onion before serving."
 substitutions:
   - boneless chicken thigh
@@ -65,7 +65,7 @@ faqs:
     answer: "Soak thinly sliced onions in ice water for 10-15 minutes, then drain thoroughly before topping."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: boneless chicken thigh
     amount: "250"

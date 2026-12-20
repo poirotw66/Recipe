@@ -44,7 +44,7 @@ steps:
   - Add 3 tbsp honey Cajun sauce; stir until slightly thickened, turn off heat,
     quickly toss fried chicken to coat (turning off heat keeps the crust
     crispy), sprinkle a pinch of sesame seeds, and serve.
-tips: []
+tips: ["Start with half the Cajun sauce in a bowl. Toss the chicken twice and spoon more over any bare patches."]
 storage: "Store chicken and sauce in the fridge for up to 2 days. Reheat in an air fryer at 180°C (350°F) for 5 minutes to restore crunch before coating with sauce."
 substitutions:
   - boneless chicken thigh
@@ -63,7 +63,7 @@ faqs:
     answer: "Mix in a spoonful of honey, mayonnaise, or plain yogurt to mellow the heat and add a velvety finish."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: boneless chicken thigh
     amount: '250'

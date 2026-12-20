@@ -42,7 +42,7 @@ steps:
     minutes until the white and yolk are fully set and the center reaches 71°C
     (160°F). Turn off the heat, then scatter scallions and sesame seeds over the
     stew.
-tips: []
+tips: ["Separate the beef slices to make pockets of broth for the tofu so it doesn't sit on top of the shrimp shells."]
 storage: "Refrigerate for 1 day. Reheat to a full boil to ensure meat and seafood are safely heated."
 substitutions:
   - soft tofu
@@ -62,7 +62,7 @@ faqs:
     answer: "Crack a raw egg into the bubbling center right before taking the pot off the heat, letting residual heat gently soft-poach it."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

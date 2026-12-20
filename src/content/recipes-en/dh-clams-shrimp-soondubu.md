@@ -42,7 +42,7 @@ steps:
     minutes until the white and yolk are fully set and the center reaches 71°C
     (160°F). Turn off the heat, then scatter scallions and sesame seeds over the
     stew.
-tips: []
+tips: ["Move the clam shells to the edges before adding shrimp so each shrimp can sit in the broth."]
 storage: "Refrigerate for 1 day. Reheat to a full rolling boil before eating."
 substitutions:
   - soft tofu
@@ -62,7 +62,7 @@ faqs:
     answer: "Sear shrimp shells and heads briefly in sesame oil before adding the broth to extract rich aromatic shrimp oil."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

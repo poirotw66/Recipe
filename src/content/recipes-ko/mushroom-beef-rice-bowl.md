@@ -63,14 +63,14 @@ tips:
 storage: 바로 드시는 것을 권합니다.
 substitutions:
 - 새송이버섯
-faqs: []
+faqs: [{"question":"간장 1.5큰술을 언제 넣나요?","answer":"절반은 소고기 밑간에 써요. 물 60ml를 넣고 끓인 다음 뚜껑을 열고 나머지 간장을 둘러요."},{"question":"버섯에서 물이 나올 때 소고기를 넣어도 되나요?","answer":"버섯 가장자리가 노릇해지고 팬에 국물이 얇게 남을 때까지 기다려요. 물이 흥건하면 버섯을 펼쳐 조금 더 볶아요."}]
 relatedIngredients:
 - 소고기
 - 버섯
 - 밥
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - 대파
 - 고추

@@ -45,7 +45,7 @@ steps:
     3–5 minutes; use a food thermometer to confirm the center of the egg reaches 71°C (160°F) and
     both the white and yolk are fully set before turning off the heat.
   - Scatter scallion sections and a pinch of sesame seeds over the top. Serve hot.
-tips: []
+tips: ["Loosen toasted curry powder with a splash of broth before pouring in the rest so you won't need to stir hard around the tofu."]
 storage: "Refrigerate for 1 day. Stir in a splash of water or broth when reheating if the curry base has thickened."
 substitutions:
   - soft tofu
@@ -65,7 +65,7 @@ faqs:
     answer: "Spoon the tofu in large pieces and simmer gently for 3 minutes over low heat to allow the curry sauce to infuse."
 featured: false
 publishedAt: 2026-06-03
-updatedAt: 2026-09-29
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

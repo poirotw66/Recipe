@@ -49,7 +49,7 @@ steps:
     cover, and cook for 3–5 minutes until the white and yolk are fully set and
     the center reaches 71°C (160°F). Turn off the heat, then scatter scallions
     and sesame seeds over the stew.
-tips: []
+tips: ["Snip the soaked seaweed into short pieces so it won't catch on rice cakes and pull the fish apart as you serve."]
 storage: "Refrigerate for 1 day. Seafood and seaweed are best enjoyed fresh."
 substitutions:
   - soft tofu
@@ -68,7 +68,7 @@ faqs:
     answer: "The sea-fresh sweetness of the fish broth pairs nicely with the rich, chewy cheese-filled rice cakes for a balanced bowl."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

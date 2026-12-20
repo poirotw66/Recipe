@@ -16,7 +16,7 @@ const canonical = localePath(locale, "/");
 ---
 
 <BaseLayout
-  title={brandDisplayName}
+  title={{en:"Taiwanese home recipes",ja:"台湾の家庭料理レシピ",ko:"대만 가정식 레시피"}[locale] + "｜" + brandDisplayName}
   description={content.metaDescription}
   canonicalPath={canonical}
   alternatePath="/"

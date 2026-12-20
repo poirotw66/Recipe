@@ -1,8 +1,7 @@
 ---
 title: Chuncheon-Style Spicy Chicken
 recipeId: dh-spicy-stired-fried-chicken
-description: A practical home recipe for Chuncheon-Style Spicy Chicken, with measured portions, clear heat cues,
-  and an order that matches the ingredients listed.
+description: "Cut 250 g of chicken thigh into 3 cm pieces. Set aside half the spicy sauce before marinating so you have a fresh portion for the pan."
 coverImage: /images/recipes/dh-spicy-stired-fried-chicken.webp
 servings: 2
 prepTime: 30
@@ -21,8 +20,7 @@ equipment:
 - Lid
 tags:
 - chicken main
-intro: This two-serving home recipe for Chuncheon-Style Spicy Chicken uses common ingredients, clear steps, and
-  standard cookware. Adjust the seasoning to taste.
+intro: "Divide the sauce between two bowls, 1½ tablespoons in each. Use one for the chicken and the other for simmering with onion and water."
 steps:
 - Cut boneless chicken thigh 250 g into about 3 cm chunks; julienne onion ½ pc and cut scallion 1 stalk into segments.
 - Marinate chicken with 1.5 tbsp Chuncheon spicy stir-fry sauce and 1 tbsp minced garlic for 20 minutes (reserve
@@ -56,7 +54,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: boneless chicken thigh
   amount: '250'

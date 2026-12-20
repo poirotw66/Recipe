@@ -1,7 +1,7 @@
 ---
 title: 野菜添え白身魚の照り焼き
 recipeId: dh-stired-fried-fish-fillet-with-vegetables
-description: 分量と火加減の目安を示した、家庭で作る野菜添え白身魚の照り焼きのレシピです。材料表に沿って順に調理できます。
+description: "シイラ180gの両面を焼いて取り出し、玉ねぎとにんじんを煮ます。煮汁にとろみがついたら魚を戻して仕上げます。"
 coverImage: /images/recipes/dh-stired-fried-fish-fillet-with-vegetables.webp
 servings: 2
 prepTime: 20
@@ -20,7 +20,7 @@ equipment:
 - 魚用フライ返し
 tags:
 - 魚料理
-intro: 手に入りやすい食材と家庭用の調理器具を使う、2人分の野菜添え白身魚の照り焼きレシピです。味付けは好みに合わせて調整してください。
+intro: "魚を重ねずに戻せるよう野菜を寄せます。何度も裏返さずにスプーンで煮汁をかけると、身が崩れにくくなります。"
 steps:
 - シイラフィレ 180gの水分をキッチンペーパーで拭き取る。にんじん 30gを薄切り、玉ねぎ 1/2個を千切りにする。
 - 魚に塩 少々を振り10分軽く漬け、水分を切る。
@@ -46,7 +46,7 @@ faqs:
   answer: 調味料を量り、食材を切っておくことはできます。傷みやすい食材は早めに冷蔵し、食感を保つため食べる直前に調理してください。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: シイラフィレ
   amount: '180'

@@ -32,7 +32,7 @@ steps:
     않는다(2분 더 끓여 뜨겁게).
   - 약불로 줄여 달걀 1개를 넣고 뚜껑을 덮어 3~5분 익힙니다. 흰자와 노른자가 완전히 굳고 중심 온도가 71°C에 도달하면 불을 끄고
     대파와 참깨를 뿌립니다.
-tips: []
+tips: ["조개껍데기를 냄비 가장자리로 밀어 두고 새우를 넣으면 국물에 고루 잠겨요."]
 storage: 남은 음식은 조리 후 2시간 안에 얕은 용기에 나누어 냉장하고, 다시 먹을 때는 중심부를 74°C(165°F)까지 가열합니다.
 substitutions:
   - 순두부
@@ -48,7 +48,7 @@ customAdditions:
 faqs: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: 순두부
     amount: "1"

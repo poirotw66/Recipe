@@ -1,5 +1,5 @@
 ---
-title: Smoked Salmon Caesar Salad
+title: "Smoked Salmon Caesar Salad with Eggs and Croutons"
 recipeId: sf-smoked-salmon-caesar-salad
 description: "Romaine Caesar salad topped with smoked salmon, hard-boiled eggs, croutons, and Parmesan."
 coverImage: /images/recipes/sf-smoked-salmon-caesar-salad.webp
@@ -41,7 +41,7 @@ relatedIngredients:
 customAdditions: []
 featured: false
 publishedAt: "2026-06-09"
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 ingredients:
   - name: romaine lettuce
     amount: "120"

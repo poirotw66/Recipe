@@ -1,7 +1,7 @@
 ---
-title: 醬味韓式炸雞
+title: "はちみつBBQソースの韓国風フライドチキン"
 recipeId: dh-bbq-korean-fried-chicken
-description: 「醬味韓式炸雞」を家庭で作るレシピです。分量は2人分です。
+description: "韓国風BBQソース大さじ3にはちみつ大さじ1を加えます。玉ねぎと青ねぎを炒めたフライパンで煮詰め、火を止めてから揚げた鶏肉に絡めます。"
 coverImage: /images/recipes/dh-bbq-korean-fried-chicken.webp
 servings: 2
 prepTime: 35
@@ -50,7 +50,7 @@ faqs:
     answer: 最も厚い鶏肉の中心が温度計で74°C（165°F）に達したことを確認します。未達なら揚げ続けて再測定します。
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 鶏もも肉
     amount: '250'

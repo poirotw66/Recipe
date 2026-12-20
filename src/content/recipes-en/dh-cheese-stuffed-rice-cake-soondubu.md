@@ -44,7 +44,7 @@ steps:
     gentle simmer, crack in 1 egg, cover, and cook for 3–5 minutes until the
     white and yolk are fully set and the center reaches 71°C (160°F). Turn off
     the heat, then scatter scallions and sesame seeds over the stew.
-tips: []
+tips: ["Lift whole rice cakes with a spoon to keep the filling inside. For richer broth, open just one and stir before adding more."]
 storage: "Refrigerate for 1 day. Reheat over low heat with a splash of water if the broth has reduced."
 substitutions:
   - soft tofu
@@ -64,7 +64,7 @@ faqs:
     answer: "Keep the heat at a gentle simmer rather than a violent rolling boil, cooking just until the rice cakes float."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: soft tofu
     amount: "1"

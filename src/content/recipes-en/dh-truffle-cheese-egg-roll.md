@@ -1,8 +1,7 @@
 ---
 title: Truffle Cheese Egg Roll
 recipeId: dh-truffle-cheese-egg-roll
-description: A practical home recipe for Truffle Cheese Egg Roll, with measured portions, clear heat cues, and an
-  order that matches the ingredients listed.
+description: "Snip 60 g of mozzarella into short strands before rolling three eggs into a layered omelet with truffle paste."
 coverImage: /images/recipes/dh-truffle-cheese-egg-roll.webp
 servings: 2
 prepTime: 10
@@ -21,8 +20,7 @@ equipment:
 - Wide spatula
 tags:
 - egg dish
-intro: This two-serving home recipe for Truffle Cheese Egg Roll uses common ingredients, clear steps, and standard
-  cookware. Adjust the seasoning to taste.
+intro: "Leave a narrow strip of egg uncovered along each edge so the melted cheese stays inside. Rest the roll seam down in the pan to seal it."
 steps:
 - "Beat 3 eggs with ¼ tsp salt and 1 tbsp sesame oil. Snip 60 g shredded mozzarella and divide in three. Set out 1 tsp truffle paste."
 - Brush a skillet or Korean egg-roll pan with 1 tsp neutral oil and preheat over low heat. Pour in about 1/3 of
@@ -57,7 +55,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: egg
   amount: '3'

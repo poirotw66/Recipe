@@ -41,7 +41,7 @@ steps:
     the heat.
   - Before serving, mix rice and toppings together, or enjoy the crispy edge
     crust with duck jerky and vegetables for the best flavor.
-tips: []
+tips: ["Separate the duck slices before tossing with cabbage so you won't get a whole stack in one salty bite."]
 storage: "Refrigerate in an airtight container for 1 day. Reheat in the microwave until steaming hot throughout."
 substitutions:
   - uncooked white rice
@@ -61,7 +61,7 @@ faqs:
     answer: "Garlic sprouts, shredded cabbage, and sweet onions complement the smoky duck fat with natural sweetness and crisp texture."
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-20"
 ingredients:
   - name: uncooked white rice
     amount: "150"

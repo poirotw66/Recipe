@@ -66,18 +66,14 @@ tips:
 storage: "Refrigerate for 1 day. Reheat in the microwave until steaming hot before spooning over rice."
 substitutions:
 - King oyster mushrooms
-faqs:
-  - question: "What is the secret to a rich, savory donburi sauce for beef rice bowls?"
-    answer: "Simmer soy sauce, mirin, sake, and water with sliced onions and shiitake mushrooms first so the sauce absorbs natural mushroom sweetness."
-  - question: "How should fresh mushrooms be prepped for maximum flavor?"
-    answer: "Wipe mushrooms clean with a damp paper towel and sear in a dry pan for 1 minute before adding sauce to concentrate aroma."
+faqs: [{"question":"When do I add the soy sauce?","answer":"Divide 1½ tablespoons equally. Marinate the beef with ¾ tablespoon. After simmering with 60 ml of water, uncover and add the reserved half."},{"question":"Should I add the beef while the mushrooms are releasing water?","answer":"Wait for lightly browned edges and a thin film of juice. If liquid still pools, spread the mushrooms out and cook a little longer."}]
 relatedIngredients:
 - 牛肉
 - 菇類
 - 白飯
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - Scallions
 - Chili

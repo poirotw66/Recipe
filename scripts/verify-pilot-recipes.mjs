@@ -1,3 +1,4 @@
+import { load } from "js-yaml";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 const root = process.cwd();
@@ -26,36 +27,9 @@ function splitFrontmatter(markdown) {
   return match[1];
 }
 
-function countStepsInYaml(yamlText) {
-  const lines = yamlText.split(/\r?\n/);
-  let inSteps = false;
-  let count = 0;
-  for (const line of lines) {
-    if (line.trim() === "steps:") {
-      inSteps = true;
-      continue;
-    }
-    if (!inSteps) {
-      continue;
-    }
-    if (/^\s*-\s/.test(line)) {
-      count += 1;
-      continue;
-    }
-    if (count > 0 && /^\s{2,}\S/.test(line)) {
-      continue;
-    }
-    if (line.trim() !== "" && /^[a-zA-Z]/.test(line.trim())) {
-      break;
-    }
-  }
-  return count;
-}
-
-function parseFrontmatterLoose(yamlText) {
-  const recipeId = yamlText.match(/^recipeId:\s*(\S+)/m)?.[1];
-  const stepCount = countStepsInYaml(yamlText);
-  const coverImage = yamlText.match(/^coverImage:\s*(\S+)/m)?.[1];
+function parseRecipe(yamlText) {
+  const { recipeId, steps, coverImage } = load(yamlText);
+  const stepCount = Array.isArray(steps) ? steps.length : 0;
   return { recipeId, stepCount, coverImage };
 }
 
@@ -63,7 +37,7 @@ function countZhSteps(slug) {
   const zh = readFileSync(join(ZH_RECIPE_DIR, `${slug}.md`), "utf8");
   const yaml = splitFrontmatter(zh);
   if (!yaml) return 0;
-  return countStepsInYaml(yaml);
+  return parseRecipe(yaml).stepCount;
 }
 
 function verifySlugTranslations(slug) {
@@ -91,7 +65,7 @@ function verifySlugTranslations(slug) {
       console.error(`${folder}/${slug}: missing frontmatter`);
       process.exit(1);
     }
-    const meta = parseFrontmatterLoose(yaml);
+    const meta = parseRecipe(yaml);
     if (meta.recipeId !== slug) {
       console.error(`${folder}/${slug}: recipeId must be ${slug}, got ${meta.recipeId}`);
       process.exit(1);

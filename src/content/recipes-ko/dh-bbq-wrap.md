@@ -1,7 +1,7 @@
 ---
 title: 소고기 떡 양배추쌈
 recipeId: dh-bbq-wrap
-description: 소고기 떡 양배추쌈을(를) 가정에서 만드는 레시피입니다. 2인분 기준입니다.
+description: "양배추 잎의 굵은 줄기를 얇게 저며요. 소고기와 짧게 자른 떡을 잎에 얹고 양쪽을 접어 말아 이음새를 아래로 놓아요."
 coverImage: /images/recipes/dh-bbq-wrap.webp
 servings: 2
 prepTime: 25
@@ -48,7 +48,7 @@ faqs:
     answer: 양배추 잎이 질기면 짧게 데친 뒤 물기를 빼면 잘 말립니다.
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 우삼겹 슬라이스
     amount: '180'

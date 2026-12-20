@@ -1,7 +1,7 @@
 ---
 title: 春川風タッカルビ
 recipeId: dh-spicy-stired-fried-chicken
-description: 分量と火加減の目安を示した、家庭で作る春川風タッカルビのレシピです。材料表に沿って順に調理できます。
+description: "鶏もも肉250gを3cm角に切ります。春川風の辛みだれは肉を漬ける前に半量を取り分け、煮込み用に残します。"
 coverImage: /images/recipes/dh-spicy-stired-fried-chicken.webp
 servings: 2
 prepTime: 30
@@ -20,7 +20,7 @@ equipment:
 - ふた
 tags:
 - 鶏肉料理
-intro: 手に入りやすい食材と家庭用の調理器具を使う、2人分の春川風タッカルビレシピです。味付けは好みに合わせて調整してください。
+intro: "たれは大さじ1と1/2ずつ二つの器に分けます。片方は下味に、もう片方は玉ねぎと水を加えて煮るときに使います。"
 steps:
 - 鶏もも肉 250gを約3cm角に切り、玉ねぎ 1/2個を千切り、青ネギ 1本をぶつ切りにする。
 - 鶏肉にタッカルビソース 大さじ1.5とみじん切りニンニク 大さじ1でもみ込み20分漬ける（残りのソースは後で使う）。
@@ -45,7 +45,7 @@ faqs:
   answer: 調味料を量り、食材を切っておくことはできます。傷みやすい食材は早めに冷蔵し、食感を保つため食べる直前に調理してください。
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: 鶏もも肉
   amount: '250'

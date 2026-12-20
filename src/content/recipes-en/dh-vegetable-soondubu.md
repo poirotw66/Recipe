@@ -1,8 +1,7 @@
 ---
 title: Vegetable and Mushroom Soondubu
 recipeId: dh-vegetable-soondubu
-description: A practical home recipe for Vegetable and Mushroom Soondubu, with measured portions, clear heat cues,
-  and an order that matches the ingredients listed.
+description: "Simmer cabbage and fresh shiitakes in spicy vegetable broth. Add the soft tofu in large spoonfuls to keep it intact."
 coverImage: /images/recipes/dh-vegetable-soondubu.webp
 servings: 2
 prepTime: 15
@@ -21,8 +20,7 @@ equipment:
 - Cutting board and knife
 tags:
 - Korean stew
-intro: This two-serving home recipe for Vegetable and Mushroom Soondubu uses common ingredients, clear steps, and
-  standard cookware. Adjust the seasoning to taste.
+intro: "Use the edge of the pot to move the broth around the tofu. Slide the egg in at the side so the spoon never has to cut through the soft curds."
 steps:
 - 'Prep: Cut half an onion into strips and 1 scallion into sections; cut 100 g cabbage into chunks and slice 3 fresh
   shiitake mushrooms. Portion 1 tbsp minced garlic, 1.5 tbsp Korean chili paste (gochujang), 1 tbsp soy sauce, and
@@ -61,7 +59,7 @@ faqs:
 
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
 - name: soft tofu
   amount: '1'

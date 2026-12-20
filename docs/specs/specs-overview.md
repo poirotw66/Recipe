@@ -49,6 +49,7 @@
 | 031 | 搜尋收錄、內部連結、四語審查與核心食譜 | seo/content | 已實作，持續觀察收錄 | prd-007 | 030 | [複查紀錄](031-recipe-discovery/spec.md) |
 | 032 | 多語食譜校正、食材主題與台灣長尾查詢 | seo/content | 已實作，待觀察曝光 | prd-007 | 031 | [選題與驗收](032-topic-clusters/spec.md) |
 | 033 | 圖片搜尋、Core Web Vitals 與社群分享 | seo/performance | 已實作，待觀察成效 | prd-007 | 032 | [量測與發文](033-images-performance-social/spec.md) |
+| 034 | Google 收錄診斷、內容分級與多語修復 | seo/content | 已實作，待追蹤重新檢索 | prd-007 | 033 | [診斷與週報](034-index-recovery/spec.md) |
 
 ## Suggested Order
 

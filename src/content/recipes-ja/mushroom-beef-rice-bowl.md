@@ -66,14 +66,14 @@ tips:
 storage: できたてで食べるのがおすすめ。
 substitutions:
 - エリンギ
-faqs: []
+faqs: [{"question":"しょうゆ大さじ1と1/2はいつ使いますか？","answer":"半量を牛肉の下味に使います。水60mlを加えて煮た後、ふたを外して残りを回しかけます。"},{"question":"きのこの汁が出たら牛肉を入れてもいいですか？","answer":"縁に焼き色がつき、鍋底に薄く汁が残るまで待ちます。水分が多いときはきのこを広げてもう少し炒めます。"}]
 relatedIngredients:
 - 牛肉
 - きのこ
 - ご飯（白米）
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-09-30"
+updatedAt: "2026-12-20"
 customAdditions:
 - 青ねぎ
 - 唐辛子

@@ -1,7 +1,7 @@
 ---
 title: ケイジャンソース韓国風フライドチキン
 recipeId: dh-cajun-korean-fried-chicken
-description: 「ケイジャンソース韓国風フライドチキン」を家庭で作るレシピです。分量は2人分です。
+description: "鶏もも肉を少量ずつ揚げて網に取り、3〜5分休ませてから二度揚げします。はちみつ入りのケイジャンソースを絡め、ごまを振って仕上げます。"
 coverImage: /images/recipes/dh-cajun-korean-fried-chicken.webp
 servings: 2
 prepTime: 35
@@ -31,7 +31,7 @@ steps:
   - 別のフライパンを弱火で熱し、ごま油 大さじ1で玉ねぎ 1/2個の千切りと青ネギ 1本のぶつ切りを約1分炒めて香りを出す。
   - はちみつケイジャンソース
     大さじ3を加え、攪拌；少しとろみがついたら火を止め、揚げ鶏を素早く絡める（火を止めたまま操作すると衣が柔らかくなりにくい）。ごま 少々を振って完成。
-tips: []
+tips: ["ケイジャンソースの半量で揚げた鶏肉をさっと和え、絡んでいない部分に残りを足します。"]
 storage: 残りは調理後2時間以内に浅い容器へ小分けして冷蔵し、再加熱時は中心74°C（165°F）にします。
 substitutions:
   - 鶏もも肉
@@ -46,7 +46,7 @@ customAdditions:
 faqs: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 鶏もも肉
     amount: '250'

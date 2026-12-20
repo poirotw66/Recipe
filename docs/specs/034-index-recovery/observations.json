@@ -1,0 +1,82 @@
+[
+  {
+    "checked": "2026-12-12",
+    "indexAsOf": "2026-12-07",
+    "indexed": 1,
+    "excluded": 1432,
+    "crawledNotIndexed": 1205,
+    "discovered": 147,
+    "through": "2026-12-09",
+    "web": {
+      "28": [
+        0,
+        0
+      ],
+      "90": [
+        0,
+        3
+      ]
+    },
+    "requests": 448,
+    "html": null,
+    "crawlAsOf": "2026-12-10"
+  },
+  {
+    "checked": "2026-12-19",
+    "indexAsOf": "2026-12-14",
+    "indexed": 1,
+    "excluded": 1360,
+    "crawledNotIndexed": 1161,
+    "discovered": 177,
+    "through": "2026-12-17",
+    "web": {
+      "28": [
+        0,
+        0
+      ],
+      "90": [
+        0,
+        3
+      ]
+    },
+    "requests": 523,
+    "html": null,
+    "mapRead": "2026-12-12",
+    "discoveredInMap": 785
+  },
+  {
+    "checked": "2026-12-20",
+    "indexAsOf": "2026-12-14",
+    "indexed": 1,
+    "excluded": 1360,
+    "crawledNotIndexed": 1161,
+    "discovered": 177,
+    "through": "2026-12-18",
+    "web": {
+      "7": [
+        0,
+        0
+      ],
+      "28": [
+        0,
+        0
+      ],
+      "90": [
+        0,
+        3
+      ]
+    },
+    "requests": 522,
+    "html": 48,
+    "mapRead": "2026-12-12",
+    "discoveredInMap": 785,
+    "manualActions": false,
+    "securityIssues": false,
+    "inspected": {
+      "garlic-tomato-tofu-eggs": "2026-12-12",
+      "bento-stir-fried-cabbage": "2026-12-12",
+      "high-protein-egg-white-stirfry": "2026-12-12",
+      "cabbage-tofu-egg-drop-soup": "2026-08-06"
+    }
+  }
+]

@@ -145,12 +145,12 @@ export const buildCollectionPageJsonLd = (title: string, description: string, pa
   url: absolutePageUrl(path)
 });
 
-export const buildDefinedTermJsonLd = (ingredient: IngredientItem, description?: string) => ({
+export const buildDefinedTermJsonLd = (ingredient: IngredientItem, description?: string, locale: Locale = "zh-TW") => ({
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   name: ingredient.name,
   description: description ?? ingredient.description,
-  inDefinedTermSet: absolutePageUrl("/ingredients/"),
+  inDefinedTermSet: absolutePageUrl(localePath(locale, "/ingredients/")),
   termCode: ingredient.slug
 });
 

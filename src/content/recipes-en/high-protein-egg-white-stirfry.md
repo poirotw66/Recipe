@@ -1,7 +1,7 @@
 ---
-title: Cucumber Egg White Stir-Fry | Lean High-Protein Meal
+title: "Cucumber Egg White Stir-Fry"
 recipeId: high-protein-egg-white-stirfry
-description: Stir-fry 180 g egg whites with crisp cucumber and a teaspoon of olive oil for a light, lean, high-protein meal for one.
+description: "Cook the cucumber first and leave the juices on the plate. Fold the cubes into 180 g of egg whites just as the curds form."
 coverImage: /images/recipes/high-protein-egg-white-stirfry.webp
 servings: 1
 prepTime: 8
@@ -51,23 +51,13 @@ seasonings:
 - name: Olive oil
   amount: '1'
   unit: tsp
-intro: Gently set 180 g egg whites over low heat, then briefly stir-fry with half a cucumber to keep the curds tender and the cucumber crisp.
-steps:
-- Pour 180 g egg whites into a bowl, add a pinch of salt, and whisk until fine bubbles appear. Rinse and dry 1/2 cucumber, then cut it into roughly 0.5 cm cubes.
-- Heat a skillet over low and add 1 tsp olive oil; when oil is just warm, pour in whites—do not wait for heavy smoke (low heat keeps them tender).
-- After pouring, let sit about 10 seconds so the bottom sets slightly, then use a spatula to push gently from the outer edge toward the center; about 1 minute to form large soft curds (better texture than scrambling into fine bits).
-- Turn heat to high, add diced cucumber, and stir-fry about 1 minute until bright green and still slightly crisp.
-- Sprinkle a pinch of white pepper, fold quickly 10 seconds, taste, and add a little more salt if needed.
-- "When the whites are set and reach 71°C inside, serve. Spread out thicker curds and keep cooking if any transparent egg remains."
+intro: "For crisp cucumber and tender curds, cook them separately in the same skillet. Divide a teaspoon of olive oil between the two stages."
+steps: ["Dry half a cucumber, scoop out wet seeds and dice into 5 mm cubes. Beat 180 g egg whites with a pinch of salt.","Heat ½ tsp olive oil over medium heat. Stir-fry the cucumber for about a minute until glossy. Transfer to a plate and tilt it to collect the juices.","Reduce to low. Once the pan is dry, add the remaining ½ tsp oil and pour in the whites.","When the base turns opaque, push it toward the center so the liquid runs into the gaps.","As curds form, fold in just the cucumber cubes with a pinch of white pepper. Leave the juice behind.","When the whites are set and reach 71°C inside, serve. Spread out thicker curds and keep cooking if any transparent egg remains."]
 storage: Best eaten immediately. Cool any leftovers promptly, refrigerate in a sealed container, eat within 1 day, and reheat until steaming hot throughout.
-faqs:
-- question: Can I use liquid egg whites?
-  answer: Yes. Weigh out 180 g pasteurized liquid egg whites. If separating whole eggs, seal and refrigerate the yolks immediately and use them promptly in a thoroughly cooked dish.
-- question: Why does cucumber egg white stir-fry turn watery?
-  answer: The cucumber may not have been dried or the whites may have cooked too long. Stir-fry the cucumber briefly over high heat and plate as soon as the whites set.
+faqs: [{"question":"Can I use liquid egg whites?","answer":"Yes. Weigh out 180 g pasteurized liquid egg whites. If separating whole eggs, seal and refrigerate the yolks immediately and use them promptly in a thoroughly cooked dish."},{"question":"Why does cucumber egg white stir-fry turn watery?","answer":"Wet seeds and cooking juices can thin the eggs. Scoop out soft seeds and return the cucumber with a slotted spoon."}]
 featured: false
 publishedAt: '2026-06-03'
-updatedAt: "2026-08-28"
+updatedAt: "2026-12-20"
 ---
 
 Crisp cucumber balances the tender egg whites, making a satisfying single-serving meal with only a small amount of added oil.

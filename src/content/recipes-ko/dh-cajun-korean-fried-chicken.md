@@ -1,7 +1,7 @@
 ---
 title: 케이준 소스 한국식 치킨
 recipeId: dh-cajun-korean-fried-chicken
-description: 케이준 소스 한국식 치킨을(를) 가정에서 만드는 레시피입니다. 2인분 기준입니다.
+description: "닭다리살을 튀겨 망에서 3~5분 쉬게 한 뒤 다시 튀겨요. 양파와 꿀 케이준 소스를 살짝 졸여 불을 끄고 버무려요."
 coverImage: /images/recipes/dh-cajun-korean-fried-chicken.webp
 servings: 2
 prepTime: 35
@@ -33,7 +33,7 @@ steps:
   - 다른 팬에 참기름 1큰술을 약불로 달군 뒤 양파 1/2개 채 썰기와 대파 1대를 약 1분 볶아 향을 냅니다.
   - 꿀 케이준 소스 3큰술을 넣고 저어; 살짝 걸쭉해지면 불을 끄고 튀긴 닭고기를 빠르게 버무려 양념을 입힙니다(불을 끈 상태에서 하면
     바삭함이 유지됩니다). 참깨 약간을 뿌려 냅니다.
-tips: []
+tips: ["케이준 소스를 절반만 넣고 치킨을 두어 번 버무린 뒤 덜 묻은 곳에 더해요."]
 storage: 남은 음식은 조리 후 2시간 안에 얕은 용기에 나눠 냉장하고, 다시 먹을 때는 중심부를 74°C(165°F)까지 가열합니다.
 substitutions:
   - 닭다리살
@@ -48,7 +48,7 @@ customAdditions:
 faqs: []
 featured: false
 publishedAt: "2026-06-03"
-updatedAt: '2026-09-29'
+updatedAt: "2026-12-20"
 ingredients:
   - name: 닭다리살
     amount: '250'
