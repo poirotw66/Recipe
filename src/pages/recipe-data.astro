@@ -71,6 +71,7 @@ const dataset = {
     <h2>資料怎麼算？</h2>
     <p>取本站 {rows.length} 篇繁中食譜，每道只計一次，最近一筆配方更新於 {updated}。時間來自配方估計，沒有真人計時。使用原配方的總分鐘數，不按人份倍增，也不把備料和加熱時間直接相加。{rows.filter(r=>r.minutes!==r.prep+r.cook).length} 道的總時間與兩者合計不同，例如冰淇淋還要等冷凍。</p>
     <p>中位數取排序後居中的值，偶數筆取中間兩筆平均。食材按原名逐道去重，排除調味料欄，不合併同義詞。結果只反映本站選菜，不能推估全台飲食習慣。</p>
+    <p><a href="/resources/">下載 CSV、列印四季採買單與複製出處</a></p>
     <a href="/recipe-data.json" download>下載 {rows.length} 道食譜的統計資料（JSON）</a>
   </section>
 </StaticArticleLayout>

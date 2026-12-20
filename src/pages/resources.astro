@@ -1,0 +1,69 @@
+---
+import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
+import { seasons } from "../data/seasons";
+import { absoluteUrl } from "../lib/seo";
+import { recipeData } from "../lib/recipe-data";
+const rows = await recipeData();
+const resources = [
+  {path:"/recipe-data/", title:"料理時間統計與計算方法", id:"times"},
+  {path:"/seasonal/", title:"四季家常菜單與採買筆記", id:"seasons"}
+];
+---
+<StaticArticleLayout title="料理教學素材與資料引用" description="把採買筆記帶到市場，或用食譜資料練習比較備料與烹調時間。可直接列印、下載，或複製出處。" canonicalPath="/resources/" alternateLocales={["zh-TW"]} eyebrow="小廚房資料室">
+  <section id="sheet">
+    <h2>四季採買單</h2>
+    {seasons.map(s=><div>
+      <h3>{s.title}</h3>
+      {s.foods.map(f=><label><input type="checkbox"/> <strong>{f.name}</strong>　{f.pick}</label>)}
+    </div>)}
+    <small>Bloom Kitchen · {absoluteUrl("/seasonal/")}</small>
+    <button hidden id="print-sheet">列印採買單</button>
+  </section>
+  <section>
+    <h2>{rows.length} 道料理時間表</h2>
+    <p>每列一道中文食譜，含分類、份數、備料與烹調分鐘數、總時間、更新日和來源。課堂練習可以先篩選兩人份，再比較同樣花 20 分鐘的菜，哪道需要更多備料時間。</p>
+    <p>時間取自食譜標示，沒有計入同時煮多道菜的重疊時間。這些數字是編輯估計，未經逐道計時。資料會隨食譜更新，引用時請記下下載日期及篩選條件。</p>
+    <nav class="chip-row"><a download href="/recipe-data.csv">下載 CSV 試算表</a><a download href="/recipe-data.json">下載完整 JSON</a></nav>
+  </section>
+  <section><h2>引用出處</h2>
+    {resources.map(r=><div>
+      <a href={r.path}>{r.title}</a>
+      <p class="citation">Bloom Kitchen《{r.title}》 {absoluteUrl(r.path)}</p>
+      <button hidden data-copy={r.id}>複製出處</button>
+      <span role="status"></span>
+    </div>)}
+  </section>
+</StaticArticleLayout>
+<script>
+  const printButton=document.querySelector<HTMLButtonElement>("#print-sheet")!;
+  printButton.hidden=false;
+  printButton.onclick=()=>window.print();
+  document.querySelectorAll<HTMLButtonElement>("[data-copy]").forEach(button=>{
+    button.hidden=false;
+    button.onclick=async()=>{
+      const source=button.previousElementSibling!;
+      const status=button.nextElementSibling!;
+      try {
+        await navigator.clipboard.writeText(source.textContent!.trim());
+        status.textContent=" 已複製";
+      } catch {
+        window.getSelection()?.selectAllChildren(source);
+        status.textContent=" 請手動複製選取的出處";
+        return;
+      }
+      (window as any).bloomTrack?.("resource_copy",{resource_id:button.dataset.copy});
+    };
+  });
+</script>
+<style>
+  label,small{display:block;padding:.4rem 0}
+  .citation{overflow-wrap:anywhere}
+  button{border:none;border-radius:1.4rem;background:#2f5540;color:white;padding:.75rem 1rem;cursor:pointer}
+  section>div{padding:.6rem 0;border-bottom:1px dashed #d8c8ac}
+  @media print {
+    :global(body *:not(:has(#sheet)):not(#sheet):not(#sheet *)),#print-sheet{display:none!important}
+    :global(body *:has(#sheet)){display:block!important;margin:0!important;padding:0!important}
+    #sheet *{font-size:11pt;line-height:1.4;margin:0}
+    #sheet h2{font-size:16pt}
+  }
+</style>

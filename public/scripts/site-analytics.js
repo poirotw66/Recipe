@@ -1,4 +1,9 @@
 (() => {
+  try {
+    if (new URLSearchParams(window.location.search).get("utm_source") === "qa") {
+      window.sessionStorage.setItem("bloom-qa","1");
+    }
+  } catch { /* Storage may be disabled. */ }
   const locale = document.documentElement.lang || "zh-Hant";
 
   window.bloomTrack = (eventName, parameters = {}) => {

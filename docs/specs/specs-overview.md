@@ -51,6 +51,7 @@
 | 033 | 圖片搜尋、Core Web Vitals 與社群分享 | seo/performance | 已實作，待觀察成效 | prd-007 | 032 | [量測與發文](033-images-performance-social/spec.md) |
 | 034 | Google 收錄診斷、內容分級與多語修復 | seo/content | 已實作，待追蹤重新檢索 | prd-007 | 033 | [診斷與週報](034-index-recovery/spec.md) |
 | 035 | Bing、IndexNow 與料理時間數據 | seo/content | 已實作，待觀察收錄 | prd-007 | 034 | [資料與通知流程](035-recipe-data/spec.md) |
+| 036 | 四季菜單、食材筆記、引用與搜尋需求 | seo/content | 已實作，待觀察引用與搜尋 | prd-007 | 035 | [追蹤與驗收](036-seasonal/spec.md) |
 
 ## Suggested Order
 

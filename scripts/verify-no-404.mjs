@@ -7,7 +7,7 @@ const root = process.cwd();
 const distDir = join(root, "dist");
 const lessons = JSON.parse(readFileSync(join(root, "src/data/cooking-lessons.json"), "utf8"));
 const zhOnlyPaths = new Set([
-  "/recipe-data/", "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path),
+  "/seasonal/", "/resources/", "/recipe-data/", "/guides/", "/tools/compare/", "/tools/cost/", ...lessons.map(lesson => lesson.path),
   "/editorial/", "/tools/substitutions/", "/troubleshooting/",
   ...JSON.parse(readFileSync(join(root, "src/data/kitchen-guides.json"), "utf8")).map(guide => guide.path),
   ...JSON.parse(readFileSync(join(root, "src/data/troubleshooting.json"), "utf8")).map(topic => "/troubleshooting/"+topic.slug+"/")
@@ -50,7 +50,7 @@ function normalizeInternalPath(rawHref) {
     return "/";
   }
 
-  const assetPattern = /\.(png|jpe?g|webp|gif|svg|ico|css|js|mjs|json|xml|txt|woff2?|ttf|map)$/i;
+  const assetPattern = /\.(png|jpe?g|webp|gif|svg|ico|css|js|mjs|json|csv|xml|txt|woff2?|ttf|map)$/i;
   if (assetPattern.test(pathOnly) || pathOnly.startsWith("/_astro/") || pathOnly.startsWith("/scripts/") || pathOnly.startsWith("/images/")) {
     return null;
   }

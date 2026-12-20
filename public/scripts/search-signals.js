@@ -1,6 +1,18 @@
 // Only fixed labels and counts leave this closure. Never emit the term or a URL.
 (() => {
+  if (window.location && new URLSearchParams(window.location.search).get("utm_source") === "qa") return;
+  try {
+    if (window.sessionStorage?.getItem("bloom-qa")) return;
+  } catch { /* Storage may be disabled. */ }
   const topics = [
+    ["broccoli", /青花菜|[青綠]花椰菜|broccoli/i],
+    ["cabbage", /高麗菜|甘藍菜?$|cabbage/i],
+    ["tomato", /[番蕃]茄|tomato/i],
+    ["cucumber", /小黃瓜|cucumber/i],
+    ["bitter_melon", /苦瓜|bitter melon/i],
+    ["onion", /洋蔥|onion/i],
+    ["carrot", /紅蘿蔔|胡蘿蔔|carrot/i],
+    ["mushroom", /菇|mushroom/i],
     ["dessert", /蛋糕|巧克力|布丁|甜點|甜品|cake|dessert|ケーキ|케이크/i],
     ["vegetarian", /素食|全素|vegan|vegetarian|채식/i],
     ["air_fryer", /氣炸|air fryer|エアフライヤー|에어프라이어/i],

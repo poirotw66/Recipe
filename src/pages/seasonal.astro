@@ -1,0 +1,33 @@
+---
+import StaticArticleLayout from "../layouts/StaticArticleLayout.astro";
+import { seasons } from "../data/seasons";
+import { recipeData } from "../lib/recipe-data";
+const dishes = new Map((await recipeData()).map(row=>[row.slug,row]));
+---
+<StaticArticleLayout title="四季家常菜單與採買筆記" description="每季從兩樣蔬菜開始，搭配八道家常菜。依天氣和下廚節奏安排，月份是選單提示，實際供應會隨產地改變。" canonicalPath="/seasonal/" alternateLocales={["zh-TW"]} eyebrow="今天上市場">
+  <nav class="chip-row" aria-label="選季節">{seasons.map((s,i)=><a class="chip note" href={"#"+s.id}>{s.title[0]} · {3*i+1}–{3*i+3}月</a>)}</nav>
+  {seasons.map(s=><section id={s.id}>
+    <h2>{s.title}</h2><p>{s.plan}</p>
+    <div class="foods">{s.foods.map(f=>{
+      const dish=dishes.get(f.dish)!;
+      return <article>
+        <a href={"/recipes/"+dish.slug+"/"}>
+          <img width="400" height="260" loading="lazy" src={"/thumbs/"+dish.slug+".webp"} alt="" />
+          <strong>{dish.title} · {dish.minutes} 分鐘</strong>
+        </a>
+        <p>{f.pick}</p>
+        <a href={"/ingredients/"+f.slug+"/"}>{f.name}怎麼切、怎麼補救 →</a>
+      </article>
+    })}</div>
+  </section>)}
+  <p>分季參考<a href="https://dep.hcchb.gov.tw/uploaddowndoc?file=announcement%2F202603091456531.pdf&amp;filedisplay=%E9%99%84%E4%BB%B65-%E6%AF%8F%E6%97%A5%E9%A3%B2%E9%A3%9F%E6%8C%87%E5%8D%97%28%E8%8D%89%E6%A1%880303%29.pdf&amp;flag=doc#page=30">每日飲食指南草案第 30 頁</a>。例如<a href="https://fae.moa.gov.tw/map/food_item.php?id=81&amp;type=AS03">高麗菜的平地與高山產期</a>不同，其他季節也能買到。</p>
+  <a href="/resources/">列印採買清單、下載資料與引用</a>
+</StaticArticleLayout>
+<style>
+  section{scroll-margin-top:6rem}
+  .foods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
+  article{display:flex;flex-direction:column;background:#fffaf0;padding:1rem;border-radius:1rem;border:1px solid #e6dcc6}
+  article a{color:#2f5540;text-decoration:underline;text-underline-offset:.22em}
+  img{display:block;width:100%;height:auto;aspect-ratio:20/13;object-fit:cover;border-radius:.65rem;margin-bottom:.75rem}
+  article p{flex:1;line-height:1.8}
+</style>

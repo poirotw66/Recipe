@@ -1,4 +1,6 @@
 ---
+import { seasons } from "../../data/seasons";
+import { median } from "../../lib/recipe-data";
 import clusters from "../../data/ingredient-clusters.json";
 import IngredientCluster from "../../components/IngredientCluster.astro";
 import IngredientPoster from "../../components/IngredientPoster.astro";
@@ -47,6 +49,10 @@ if (!ingredient) {
 const recipes = sortRecipesByPublishedDate(await getCollection("recipes"));
 const alternateLocales = await localesWithVisibleIngredient(slug);
 const relatedRecipeEntries = getRecipesByIngredient(recipes, ingredient.slug);
+const season = seasons.find(s=>s.foods.some(f=>f.slug===slug));
+const food = season?.foods.find(f=>f.slug===slug);
+const times = relatedRecipeEntries.map(r=>r.data.totalTime);
+const fastest = [...relatedRecipeEntries].sort((a,b)=>a.data.totalTime-b.data.totalTime)[0];
 const relatedRecipes = relatedRecipeEntries.slice(0, 6);
 const relatedGuides = [...guides, ...lessons].filter(guide => guide.ingredients.includes(slug));
 const recipeCount = relatedRecipeEntries.length;
@@ -124,6 +130,18 @@ const relatedRecipeListJsonLd =
             {relatedGuides.map(guide => <a href={guide.path}>{guide.title}</a>)}
           </nav>
         )}
+        {fastest && <article class="card card-body">
+          <h2>{ingredient.name}要留多少時間？</h2>
+          <p>本站 {times.length} 道相關料理，標示總時間的中位數為 {median(times)} 分鐘。{times.filter(t=>t<=20).length} 道在 20 分鐘內。</p>
+          <p>時間有限可以先看 <a href={"/recipes/"+fastest.slug+"/"}>{fastest.data.title}（{fastest.data.totalTime} 分鐘）</a>。</p>
+          {food && season && <div>
+            <h3>從市場到餐桌</h3>
+            <p><strong>挑選　</strong>{food.pick}</p>
+            <p><strong>備料　</strong>{food.prep}</p>
+            <p><strong>補救　</strong>{food.fix}</p>
+            <a href={"/seasonal/#"+season.id}>{season.title} →</a>
+          </div>}
+        </article>}
         <div class="recipe-content-grid">
           <article class="card">
             <div class="card-body">

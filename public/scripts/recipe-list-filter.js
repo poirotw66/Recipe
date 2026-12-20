@@ -22,7 +22,9 @@ if (
   const labelTime = panel.dataset.filterLabelTime ?? "Time";
   const labelTool = panel.dataset.filterLabelTool ?? "Tool";
 
-  const normalize = (value) => value.trim().toLowerCase();
+  const normalize = (value) => value.trim().toLowerCase()
+    .replaceAll("蕃茄","番茄").replace(/^甘藍菜?$/,"高麗菜")
+    .replace(/(?:青|綠)花椰菜/g,"青花菜").replace(/[番蕃]薯/g,"地瓜");
   const state = {
     keyword: "",
     category: filterAll,
@@ -95,7 +97,7 @@ if (
     let keywordCount = 0;
 
     recipeCards.forEach((card) => {
-      const haystack = (card.getAttribute("data-recipe-search") ?? "").toLowerCase();
+      const haystack = normalize(card.getAttribute("data-recipe-search") ?? "");
       const category = card.getAttribute("data-recipe-category") ?? "";
       const totalTime = Number(card.getAttribute("data-recipe-time") ?? "0");
       const equipment = card.getAttribute("data-recipe-equipment") ?? "";
